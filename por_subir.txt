@@ -1,0 +1,10 @@
+# Comandos para subir de una vez:  python fanning.py lote por_subir.txt
+# Un comando por línea, igual que en COMANDOS.md (con o sin "python fanning.py" adelante).
+# Las líneas que empiezan con # no se ejecutan. Al terminar bien, este archivo se
+# guarda en lotes/hechos/ y queda vacío otra vez.
+#
+# Ejemplos:
+# subir
+# tanda --fecha 16/01/2027 "Cold Pursuit" "Euphoria: T3 EP 5-6"
+# realeza agregar "Florence Pugh" --reina
+# cita "Liam Neeson" "There's always a bigger fish." --titulo "Star Wars Episodio I The Phantom Menace"

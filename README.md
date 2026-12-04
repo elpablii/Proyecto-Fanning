@@ -2,6 +2,8 @@
 
 Registro de inmersión en inglés: películas y series vistas, sus líneas de diálogo y las palabras y frases que no se entendieron. La página (`fanning-dashboard/`) muestra las métricas, el vocabulario de cada título con flashcards y la línea de tiempo de tandas.
 
+> **Para el día a día: [COMANDOS.md](COMANDOS.md).** Ahí están las recetas para copiar y pegar (subir PDFs, tandas, reyes y reinas, citas…). Lo más común es copiar los PDFs y correr `python fanning.py subir` (o doble clic en `subir.bat`).
+
 ## Cómo está organizado
 
 | Carpeta | Qué hay | ¿Se edita a mano? |
@@ -20,7 +22,9 @@ Registro de inmersión en inglés: películas y series vistas, sus líneas de di
 - Node.js para la página (ver `fanning-dashboard/README.md`).
 - Una clave de TMDB en `fanning-dashboard/.env.local` (`TMDB_API_KEY=...`), solo para traer imágenes.
 
-## Agregar una película o serie (4 pasos)
+## Agregar una película o serie
+
+**Lo rápido:** copia los PDFs y corre `python fanning.py subir`. Hace los pasos de abajo en orden, trae de TMDB lo que falte y al final dice qué queda por completar, con el comando exacto (por ejemplo, el id de TMDB con sus candidatos). Los pasos por separado:
 
 Ejemplo: agregar *Intensamente*, vista en 2024.
 
@@ -32,7 +36,7 @@ Ejemplo: agregar *Intensamente*, vista en 2024.
    ```
    python fanning.py nuevo
    ```
-   Crea `contenido/titulos/intensamente.json` con los PDFs. Si el PDF de diálogos tiene otro nombre (como acá, que está en inglés), avisa que no lo pudo asignar: abre la ficha y agrega su ruta en `"pdfs"` → `"dialogos"`.
+   Crea `contenido/titulos/intensamente.json` con los PDFs. Si el PDF de diálogos tiene otro nombre (como acá, que está en inglés), avisa que no lo pudo asignar y muestra el comando para hacerlo: `python fanning.py asignar "Diálogos/…/Dialogues from Inside Out….pdf" "Intensamente"`. El nombre queda en `contenido/alias.txt` y la próxima vez se asigna solo.
 
    En una serie, los PDFs de episodios nuevos se agregan solos a la ficha que ya existe.
 
@@ -64,7 +68,11 @@ Borra la ficha y actualiza la página. Con `--retirar-pdfs`, además mueve sus P
 
 ## Agregar una tanda
 
-Agrega un bloque al final de `contenido/tandas.json`, igual a los anteriores, y corre `python fanning.py tandas` (regenera la línea de tiempo y el diccionario, en segundos). Ejemplo:
+```
+python fanning.py tanda --fecha 16/01/2027 "Barbie" "The Big Bang Theory: T6 EP 1-3"
+```
+
+Calcula el número, el id y el día de la semana, revisa que los títulos y los episodios existan, guarda el bloque en `contenido/tandas.json` y regenera la línea de tiempo y el diccionario. Opciones (`--gala`, `--parte`, `--ciclo`, `--deshacer`…) en [COMANDOS.md](COMANDOS.md). El bloque que escribe es como este (también se puede agregar a mano y correr `python fanning.py tandas`):
 
 ```json
 {
@@ -87,8 +95,11 @@ Agrega un bloque al final de `contenido/tandas.json`, igual a los anteriores, y 
 
 ## Empezar un ciclo nuevo (año)
 
-1. Crea las carpetas `Vocabularios/2027/` y `Diálogos/Diálogos pelis 2027/` (la página toma el año nuevo sola).
-2. Agrega el ciclo a `contenido/ciclos.json` con su nombre y descripción, por ejemplo `{"anio": "2027", "nombre": "Fase …", "descripcion": "…"}`.
+```
+python fanning.py ciclo 2028 --nombre "Fase …" --descripcion "…"
+```
+
+Crea las carpetas `Vocabularios/2028/` y `Diálogos/Diálogos pelis 2028/` (la página toma el año nuevo sola) y agrega el ciclo a `contenido/ciclos.json`.
 
 ## Corregir un error
 
@@ -99,7 +110,19 @@ Agrega un bloque al final de `contenido/tandas.json`, igual a los anteriores, y 
 
 ## Todos los comandos
 
+Con ejemplos y opciones en [COMANDOS.md](COMANDOS.md).
+
 ```
+python fanning.py subir [--probar]
+python fanning.py tanda --fecha DD/MM/AAAA "Título" "Serie: T1 EP 1-3" [--deshacer]
+python fanning.py realeza agregar|cambiar|quitar|papel|lista "Nombre" [--reina|--rey] [--rango …]
+python fanning.py cita "Nombre" "texto" --titulo "Título"
+python fanning.py asignar "ruta.pdf" "Título"
+python fanning.py buscar "Título"
+python fanning.py analisis "Título" [--guardar]
+python fanning.py ciclo AAAA --nombre "…" --descripcion "…"
+python fanning.py agrupar juntar|separar "Palabra" "traducción" …
+python fanning.py lote por_subir.txt [--probar]
 python fanning.py nuevo
 python fanning.py actualizar [--probar]
 python fanning.py tandas

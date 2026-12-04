@@ -22,6 +22,7 @@ from rutas import RAIZ, rel  # noqa: E402
 from conteo import normalizar  # noqa: E402
 from actualizar import base_dialogo  # noqa: E402
 import fichas as F  # noqa: E402
+from editar import cargar_alias, sugerir_pdfs  # noqa: E402
 
 
 def base_vocab(ruta):
@@ -53,6 +54,11 @@ def main():
         nombres |= {base_dialogo(F.ruta_dialogo(d)) for d in f['pdfs'].get('dialogos', [])}
         for n in nombres:
             por_nombre[normalizar(n)] = f
+    # contenido/alias.txt: "Inside Out = Intensamente" (PDFs de diálogos con otro nombre)
+    por_titulo = {f['titulo']: f for f in lista}
+    for alias, titulo in cargar_alias().items():
+        if titulo in por_titulo:
+            por_nombre.setdefault(alias, por_titulo[titulo])
 
     cambiadas, creadas = {}, []
     for ruta in pdfs('Vocabularios'):
@@ -100,10 +106,20 @@ def main():
     for t in sorted(set(cambiadas) - set(creadas)):
         print(f'Ficha actualizada con PDFs nuevos: {t}')
     if sin_ficha:
-        print('\nPDFs de diálogos que no coinciden con ninguna ficha. Agrégalos a mano en "pdfs.dialogos"'
-              ' de la ficha que corresponda (por ejemplo, si el PDF tiene el nombre en inglés):')
+        print(f'\n{len(sin_ficha)} PDFs de diálogos sin ficha. Los de títulos que todavía no ves esperan su'
+              ' vocabulario: se asignan solos cuando subas el PDF de vocabulario con el mismo nombre.')
         for r in sin_ficha:
-            print('   ', r)
+            print('   ', os.path.basename(r))
+        todas = list(por_titulo.values()) + [f for f in cambiadas.values() if f['titulo'] not in por_titulo]
+        sin_dialogos = [f for f in todas if not f['pdfs'].get('dialogos')]
+        if sin_dialogos:
+            print('\nFichas sin diálogos. Si su PDF es uno de los de arriba con otro nombre (en inglés y la ficha en'
+                  ' español), asígnalo con el comando que corresponda; el nombre queda en contenido/alias.txt y'
+                  ' la próxima vez se asigna solo:')
+            for f in sin_dialogos:
+                print(f'\n  {f["titulo"]}')
+                for r in sugerir_pdfs(f, sin_ficha):
+                    print(f'    python fanning.py asignar "{r}" "{f["titulo"]}"')
     print('\nDespués corre: python fanning.py actualizar')
 
 

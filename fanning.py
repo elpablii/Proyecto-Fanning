@@ -1,5 +1,18 @@
 """Comando único del Proyecto Fanning para manejar el contenido de la página.
 
+Recetas para el día a día: COMANDOS.md.
+
+  python fanning.py subir                          TODO lo nuevo de una vez: fichas, TMDB y página
+  python fanning.py tanda --fecha 16/01/2027 "Barbie" "The Big Bang Theory: T6 EP 1-3"
+  python fanning.py realeza agregar "Nombre" --reina [--rango supremo|platonico]
+  python fanning.py cita "Nombre" "texto exacto" --titulo "Título"
+  python fanning.py asignar "Diálogos/…/archivo.pdf" "Título"   PDF a una ficha (y lo recuerda en alias.txt)
+  python fanning.py buscar "Título"                candidatos de TMDB (id) para una ficha
+  python fanning.py ciclo 2028 --nombre "Fase …" --descripcion "…"
+  python fanning.py agrupar juntar|separar "Palabra" "traducción 1" "traducción 2"
+  python fanning.py analisis "Título"              borrador del análisis, armado con las métricas
+  python fanning.py lote por_subir.txt [--probar]  corre los comandos escritos en un .txt
+
   python fanning.py nuevo                          detecta PDFs nuevos y crea o completa fichas
   python fanning.py actualizar [--probar]          cuenta todo y actualiza la página
   python fanning.py tandas                         regenera la línea de tiempo y el diccionario (rápido)
@@ -29,6 +42,7 @@ RAIZ = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(RAIZ, 'scripts', 'metricas'))
 
 import fichas as F  # noqa: E402
+import editar as E  # noqa: E402
 from conteo import normalizar  # noqa: E402
 from rutas import absoluta  # noqa: E402
 
@@ -127,10 +141,173 @@ def cmd_ids(args):
 
 
 def cmd_realeza(args):
+    accion = args.accion
+    if accion != 'actualizar' and accion != 'lista' and not args.nombre:
+        sys.exit(f'Indica el nombre: python fanning.py realeza {accion} "Nombre"')
+    tipo = 'reina' if args.reina else 'rey' if args.rey else None
+    if accion == 'lista':
+        E.listar_realeza()
+        return
+    if accion == 'agregar':
+        if not tipo:
+            sys.exit('Indica si es --reina o --rey.')
+        E.agregar_artista(args.nombre, tipo, args.rango, args.tmdb, buscar=tienes_tmdb())
+    elif accion == 'cambiar':
+        E.cambiar_artista(args.nombre, tipo, args.rango, args.tmdb)
+        if not args.tmdb:
+            return
+    elif accion == 'quitar':
+        E.quitar_artista(args.nombre)
+        print('\nPara verlo en la página: python fanning.py actualizar')
+        return
+    elif accion == 'papel':
+        if not args.extra:
+            sys.exit('Uso: python fanning.py realeza papel "Nombre" "Título" musica [actua …]  (o --quitar)')
+        E.papel_manual(args.nombre, args.extra[0], args.extra[1:], args.quitar)
+        print('\nPara verlo en la página: python fanning.py actualizar')
+        return
+    # 'actualizar', o después de agregar o de cambiar el id: foto, nacimiento, títulos y personajes desde TMDB
+    if not tienes_tmdb():
+        print('\nSin clave de TMDB: la foto, el cumpleaños y sus títulos se completarán cuando corras'
+              ' "python fanning.py realeza" con la clave puesta.')
+        return
     import realeza_tmdb
     correr(realeza_tmdb, *(['--rehacer'] if args.rehacer else []))
     import personajes
     correr(personajes)  # la Galería de Personajes usa los mismos créditos
+
+
+def tienes_tmdb():
+    from subir import hay_clave_tmdb
+    return hay_clave_tmdb()
+
+
+def cmd_subir(args):
+    import subir
+    correr(subir, *[f for f, v in (('--probar', args.probar), ('--sin-tmdb', args.sin_tmdb),
+                                   ('--sin-actualizar', args.sin_actualizar)) if v])
+
+
+def cmd_tanda(args):
+    if args.deshacer:
+        E.deshacer_tanda()
+    else:
+        if not args.fecha or not args.items:
+            sys.exit('Uso: python fanning.py tanda --fecha 16/01/2027 "Título" "Serie: T1 EP 1-3" …')
+        gala = 'gala' if args.gala else 'navidad' if args.navidad else 'fin_de_anio' if args.fin_de_anio else None
+        if not E.agregar_tanda(args.fecha, args.items, gala, args.parte, args.ciclo, args.probar):
+            return
+    cmd_tandas(args)
+
+
+def cmd_cita(args):
+    if args.lista:
+        E.listar_citas(args.nombre)
+    elif args.quitar:
+        E.quitar_cita(args.nombre, args.quitar)
+    else:
+        if not args.texto or not args.titulo:
+            sys.exit('Uso: python fanning.py cita "Nombre" "texto exacto de la línea" --titulo "Título"')
+        E.agregar_cita(args.nombre, args.texto, args.titulo, args.personaje, args.principal)
+
+
+def cmd_asignar(args):
+    E.asignar_pdf(args.pdf, args.titulo, args.episodio)
+    print('\nPara verlo en la página: python fanning.py subir')
+
+
+def cmd_buscar(args):
+    from subir import candidatos_tmdb
+    lista, _, _ = F.cargar(estricto=False)
+    try:
+        ficha = E.buscar_ficha(args.titulo, lista)
+    except E.ErrorFanning:
+        ficha = {'titulo': args.titulo, 'tipo': 'serie' if args.serie else 'pelicula', 'pdfs': {}}
+    if not tienes_tmdb():
+        sys.exit('Falta la clave de TMDB en fanning-dashboard/.env.local (TMDB_API_KEY=...).')
+    cands = candidatos_tmdb(ficha, n=8)
+    if not cands:
+        sys.exit('TMDB no encontró nada con ese nombre. Prueba con el título en inglés.')
+    for tipo, i, nombre, anio in cands:
+        print(f'{nombre} ({anio or "¿?"}) [{"serie" if tipo == "tv" else "película"}]  https://www.themoviedb.org/{tipo}/{i}')
+        print(f'    python fanning.py imagenes "{ficha["titulo"]}" --id {i}')
+
+
+def cmd_ciclo(args):
+    E.agregar_ciclo(args.anio, args.nombre, args.descripcion)
+
+
+def cmd_agrupar(args):
+    E.agrupar(args.accion, args.palabra, args.traducciones, args.quitar)
+    print('\nPara verlo en la página: python fanning.py actualizar')
+
+
+def cmd_analisis(args):
+    import borrador_analisis
+    correr(borrador_analisis, args.titulo, *(['--guardar'] if args.guardar else []))
+
+
+def cmd_lote(args):
+    """Corre, una por una, las líneas de un .txt con comandos de fanning.py."""
+    import datetime
+    import shlex
+    import subprocess
+    ruta = args.archivo
+    if not os.path.exists(ruta):
+        sys.exit(f'No existe "{ruta}".')
+    comandos = []
+    for n, linea in enumerate(open(ruta, encoding='utf-8-sig'), 1):
+        linea = linea.strip()
+        if not linea or linea.startswith('#'):
+            continue
+        for prefijo in ('python fanning.py ', 'python3 fanning.py ', 'py fanning.py ', 'fanning '):
+            if linea.startswith(prefijo):
+                linea = linea[len(prefijo):]
+        try:
+            # las rutas de Windows (con \) se pasan a / para que shlex no las tome como escapes
+            partes = shlex.split(linea.replace('\\', '/'), posix=True)
+        except ValueError as e:
+            sys.exit(f'Línea {n}: {e} (¿falta cerrar unas comillas?)')
+        if partes and partes[0] == 'lote':
+            sys.exit(f'Línea {n}: un lote no puede llamar a otro lote.')
+        comandos.append((n, linea, partes))
+    if not comandos:
+        print(f'"{ruta}" no tiene comandos (las líneas con # son comentarios).')
+        return
+    for n, linea, _ in comandos:
+        print(f'  línea {n}: python fanning.py {linea}')
+    if args.probar:
+        print(f'\n{len(comandos)} comandos (--probar: no se corrió nada).')
+        return
+    for n, linea, partes in comandos:
+        print(f'\n>>> línea {n}: python fanning.py {linea}', flush=True)
+        r = subprocess.run([sys.executable, os.path.join(RAIZ, 'fanning.py'), *partes], cwd=RAIZ)
+        if r.returncode != 0:
+            sys.exit(f'\nSe detuvo en la línea {n} (las anteriores sí se hicieron). Corrígela, borra del archivo las'
+                     ' líneas que ya se hicieron y vuelve a correr el lote.')
+    hechos = os.path.join(RAIZ, 'lotes', 'hechos')
+    os.makedirs(hechos, exist_ok=True)
+    destino = os.path.join(hechos, datetime.datetime.now().strftime('%Y-%m-%d_%H%M') + '.txt')
+    shutil.copyfile(ruta, destino)
+    if not args.conservar:
+        with open(ruta, 'w', encoding='utf-8') as f:
+            f.write(PLANTILLA_LOTE)
+    print(f'\nLote terminado. Copia guardada en {os.path.relpath(destino, RAIZ)}'
+          + ('' if args.conservar else f'; "{ruta}" quedó vacío para la próxima vez.'))
+
+
+PLANTILLA_LOTE = """\
+# Comandos para subir de una vez:  python fanning.py lote por_subir.txt
+# Un comando por línea, igual que en COMANDOS.md (con o sin "python fanning.py" adelante).
+# Las líneas que empiezan con # no se ejecutan. Al terminar bien, este archivo se
+# guarda en lotes/hechos/ y queda vacío otra vez.
+#
+# Ejemplos:
+# subir
+# tanda --fecha 16/01/2027 "Cold Pursuit" "Euphoria: T3 EP 5-6"
+# realeza agregar "Florence Pugh" --reina
+# cita "Liam Neeson" "There's always a bigger fish." --titulo "Star Wars Episodio I The Phantom Menace"
+"""
 
 
 def cmd_personajes(args):
@@ -203,7 +380,9 @@ def cmd_validar(args):
 def cmd_probar(args):
     import test_conteo
     import test_nivel
-    pruebas = [f for modulo in (test_conteo, test_nivel) for n, f in vars(modulo).items() if n.startswith('test_')]
+    import test_editar
+    pruebas = [f for modulo in (test_conteo, test_nivel, test_editar)
+               for n, f in vars(modulo).items() if n.startswith('test_')]
     fallidas = 0
     for prueba in pruebas:
         try:
@@ -248,9 +427,81 @@ def main():
     p.add_argument('--guardar', action='store_true', help='guarda los ids confirmados por el póster')
     p.set_defaults(fn=cmd_ids)
 
-    p = sub.add_parser('realeza', help='fotos de la Realeza y en qué títulos participa cada artista (TMDB)')
+    p = sub.add_parser('realeza', help='la Realeza: agregar, cambiar, quitar, papel, lista; sin acción: datos de TMDB')
+    p.add_argument('accion', nargs='?', default='actualizar',
+                   choices=['actualizar', 'agregar', 'cambiar', 'quitar', 'papel', 'lista'])
+    p.add_argument('nombre', nargs='?')
+    p.add_argument('extra', nargs='*', help='para "papel": el título y los papeles')
+    p.add_argument('--reina', action='store_true')
+    p.add_argument('--rey', action='store_true')
+    p.add_argument('--rango', choices=['supremo', 'platonico', 'ninguno'])
+    p.add_argument('--tmdb', type=int, help='id de la persona en TMDB')
+    p.add_argument('--quitar', action='store_true', help='para "papel": lo quita de "realeza_manual"')
     p.add_argument('--rehacer', action='store_true', help='vuelve a pedir las fotos y las fechas de nacimiento')
     p.set_defaults(fn=cmd_realeza)
+
+    p = sub.add_parser('subir', help='TODO lo nuevo de una vez: PDFs, fichas, TMDB y página')
+    p.add_argument('--probar', action='store_true', help='solo lista los PDFs nuevos')
+    p.add_argument('--sin-tmdb', action='store_true', help='no consulta TMDB')
+    p.add_argument('--sin-actualizar', action='store_true', help='no regenera la página al final')
+    p.set_defaults(fn=cmd_subir)
+
+    p = sub.add_parser('tanda', help='agrega una tanda a la línea de tiempo')
+    p.add_argument('items', nargs='*', help='"Título", "Serie: T1 EP 1-3" o "Título | cómo se muestra"')
+    p.add_argument('--fecha', help='16/01/2027 (o "hoy")')
+    p.add_argument('--gala', action='store_true')
+    p.add_argument('--navidad', action='store_true')
+    p.add_argument('--fin-de-anio', action='store_true')
+    p.add_argument('--parte', action='store_true', help='es la parte siguiente (b, c…) de la última tanda')
+    p.add_argument('--ciclo', help='año del ciclo que cierra (tandas de comienzos de enero)')
+    p.add_argument('--probar', action='store_true', help='muestra la tanda sin guardarla')
+    p.add_argument('--deshacer', action='store_true', help='quita la última tanda')
+    p.set_defaults(fn=cmd_tanda)
+
+    p = sub.add_parser('cita', help='agrega (verificada) o quita una cita de la Realeza')
+    p.add_argument('nombre')
+    p.add_argument('texto', nargs='?')
+    p.add_argument('--titulo')
+    p.add_argument('--personaje', help='si no se indica, se toma de los créditos de TMDB')
+    p.add_argument('--principal', action='store_true', help='la pone primera (la de su página)')
+    p.add_argument('--lista', action='store_true', help='muestra sus citas numeradas')
+    p.add_argument('--quitar', type=int, metavar='N', help='quita la cita número N')
+    p.set_defaults(fn=cmd_cita)
+
+    p = sub.add_parser('asignar', help='agrega un PDF a una ficha (y recuerda el nombre en contenido/alias.txt)')
+    p.add_argument('pdf')
+    p.add_argument('titulo')
+    p.add_argument('--episodio', help='código del episodio si el PDF es uno solo (por ejemplo SP01)')
+    p.set_defaults(fn=cmd_asignar)
+
+    p = sub.add_parser('buscar', help='candidatos de TMDB (id) para un título')
+    p.add_argument('titulo')
+    p.add_argument('--serie', action='store_true', help='si no hay ficha: buscar series primero')
+    p.set_defaults(fn=cmd_buscar)
+
+    p = sub.add_parser('ciclo', help='empieza un año nuevo (carpetas + contenido/ciclos.json)')
+    p.add_argument('anio')
+    p.add_argument('--nombre')
+    p.add_argument('--descripcion')
+    p.set_defaults(fn=cmd_ciclo)
+
+    p = sub.add_parser('agrupar', help='corrige cómo se agrupan las traducciones del diccionario')
+    p.add_argument('accion', choices=['juntar', 'separar'])
+    p.add_argument('palabra')
+    p.add_argument('traducciones', nargs='*')
+    p.add_argument('--quitar', action='store_true', help='quita las agrupaciones de esa palabra')
+    p.set_defaults(fn=cmd_agrupar)
+
+    p = sub.add_parser('analisis', help='borrador del análisis de un título, armado con sus métricas')
+    p.add_argument('titulo')
+    p.add_argument('--guardar', action='store_true', help='lo escribe en la ficha si no tiene análisis')
+    p.set_defaults(fn=cmd_analisis)
+
+    p = sub.add_parser('lote', help='corre los comandos escritos en un .txt (uno por línea)')
+    p.add_argument('archivo', nargs='?', default='por_subir.txt')
+    p.add_argument('--probar', action='store_true', help='solo muestra qué correría')
+    p.add_argument('--conservar', action='store_true', help='no vacía el archivo al terminar')
+    p.set_defaults(fn=cmd_lote)
 
     p = sub.add_parser('personajes', help='a quién interpreta cada artista de la Realeza en cada título (TMDB)')
     p.set_defaults(fn=cmd_personajes)
@@ -282,7 +533,10 @@ def main():
     p.set_defaults(fn=cmd_validar)
 
     args = ap.parse_args()
-    args.fn(args)
+    try:
+        args.fn(args)
+    except E.ErrorFanning as e:
+        sys.exit(f'No se hizo nada: {e}')
 
 
 if __name__ == '__main__':

@@ -14,7 +14,24 @@ Las palabras y las líneas se cuentan con los criterios de `Metodología/`:
 - `Criterio de conteo de líneas de diálogo.txt`
 - `Criterio de conteo de palabras y frases.txt`
 
+## Atajos del día a día (`fanning.py`)
+
+Lo de esta página se hace con un comando; las recetas están en `COMANDOS.md` (raíz). Resumen:
+
+| Comando | Script | Qué hace |
+|---|---|---|
+| `subir` | `subir.py` | `nuevo` + episodios nuevos + TMDB (solo lo que falta) + `actualizar` + resumen de lo pendiente |
+| `tanda`, `realeza agregar/cambiar/quitar/papel`, `cita`, `ciclo`, `agrupar`, `asignar` | `editar.py` | Editan `contenido/` validando y con el formato de siempre (errores: `ErrorFanning`) |
+| `analisis` | `borrador_analisis.py` | Borrador del análisis con las métricas de `data/pelis/` |
+| `lote` | `fanning.py` | Corre los comandos de un `.txt` (`por_subir.txt`) y lo archiva en `lotes/hechos/` |
+
+`contenido/alias.txt` (`Nombre del PDF de diálogos = Título de la ficha`) lo usa `nuevos_titulos.py` para asignar PDFs de diálogos con otro nombre; `asignar` lo completa solo. Las pruebas de `editar.py` están en `test_editar.py` (corren con `python fanning.py probar`).
+
+Lo que sigue explica cada paso por separado.
+
 ## Agregar una película o serie
+
+Lo normal es `python fanning.py subir`, que hace estos pasos en orden. Por separado:
 
 1. Copia los PDFs a `Vocabularios/<año>/` y `Diálogos/...`.
 2. Corre:
@@ -40,7 +57,7 @@ Borra su ficha de `contenido/titulos/` y corre `actualizar.py --escribir`. Sus d
 
 ## La Realeza
 
-La lista está en `contenido/realeza.json` (nombre, `reina` o `rey`, `rango` `supremo` o `platonico` y el id de TMDB). Para sumar a alguien, agrega un bloque y corre:
+La lista está en `contenido/realeza.json` (nombre, `reina` o `rey`, `rango` `supremo` o `platonico` y el id de TMDB). Para sumar a alguien: `python fanning.py realeza agregar "Nombre" --reina` (busca el id en TMDB y corre lo de abajo). Por separado:
 ```
 python fanning.py realeza       # foto, nacimiento y en qué títulos participa (créditos de TMDB)
 python fanning.py personajes    # solo los personajes (realeza ya lo corre)
@@ -48,7 +65,7 @@ python fanning.py actualizar
 ```
 Cada ficha queda con `"realeza": {"Margot Robbie": ["actua", "produce"]}`: quién participa y cómo, según todos sus créditos en TMDB (actuación, voz, apariciones como sí mismo, producción, música, guion, dirección). Ese campo se reescribe en cada corrida. Además deja `fanning-dashboard/data/personajes.json`, con el nombre de cada personaje que interpreta (para la Galería de Personajes, `/realeza/personajes`); lo escribe `personajes.py`.
 
-TMDB casi nunca registra las canciones que suenan en una película. Esas, y cualquier otra cosa que TMDB no sepa, van a mano en `"realeza_manual"` de la ficha, con el mismo formato:
+TMDB casi nunca registra las canciones que suenan en una película. Esas, y cualquier otra cosa que TMDB no sepa, van en `"realeza_manual"` de la ficha (`python fanning.py realeza papel "Eminem" "8 Mile" musica`), con el mismo formato:
 ```json
 "realeza_manual": {"Eminem": ["musica"]}
 ```
@@ -62,12 +79,12 @@ Cada artista puede tener varias citas (líneas de diálogo de sus personajes). L
   {"texto": "We're bad guys. It's what we do.", "titulo": "Escuadrón Suicida", "personaje": "Harley Quinn"}
 ]
 ```
-Los subtítulos no dicen quién habla, así que la frase se elige a mano. Después se corre `python fanning.py citas`, que confirma que la frase está en los subtítulos de ese título (sin importar mayúsculas ni puntuación) y anota `episodio` y `segundo`. Si no la encuentra, lo avisa y termina con error.
+Los subtítulos no dicen quién habla, así que la frase se elige a mano. Lo cómodo es `python fanning.py cita "Nombre" "texto" --titulo "Título"`, que la verifica antes de guardarla y completa personaje, episodio y segundo. Si se escriben a mano, después se corre `python fanning.py citas`, que confirma que la frase está en los subtítulos de ese título (sin importar mayúsculas ni puntuación) y anota `episodio` y `segundo`. Si no la encuentra, lo avisa y termina con error.
 Los papeles posibles son `actua`, `voz`, `aparece`, `musica` (canta, compone o es coautor de una canción que suena), `produce`, `escribe`, `dirige` y `equipo`.
 
 ## Agregar una tanda
 
-Agrega un bloque al final de `contenido/tandas.json` (igual a los anteriores) y corre `actualizar.py --escribir`.
+`python fanning.py tanda --fecha 16/01/2027 "Título" "Serie: T1 EP 1-3"` agrega el bloque al final de `contenido/tandas.json` (número, id y día de la semana se calculan) y regenera la línea de tiempo. A mano: agrega un bloque igual a los anteriores y corre `python fanning.py tandas`.
 
 ## Si algo está mal
 
