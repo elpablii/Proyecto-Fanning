@@ -1,0 +1,37 @@
+# Comandos para subir de una vez:  python fanning.py lote por_subir.txt
+# Un comando por línea, igual que en COMANDOS.md (con o sin "python fanning.py" adelante).
+# Las líneas que empiezan con # no se ejecutan. Al terminar bien, este archivo se
+# guarda en lotes/hechos/ y queda vacío otra vez.
+#
+# Ejemplos:
+# subir
+# tanda --fecha 16/01/2027 "Cold Pursuit" "Euphoria: T3 EP 5-6"
+# realeza agregar "Florence Pugh" --reina
+# cita "Liam Neeson" "There's always a bigger fish." --titulo "Star Wars Episodio I The Phantom Menace"
+
+# Pan Am
+realeza agregar "Karine Vanasse" --reina --tmdb 81418
+realeza agregar "Michael Mosley" --rey --tmdb 72994
+realeza agregar "Mike Vogel" --rey --tmdb 6858
+# Twilight
+realeza agregar "Ashley Greene" --reina --tmdb 45827
+# The Big Bang Theory
+realeza agregar "Kaley Cuoco" --reina --tmdb 53862
+realeza agregar "Melissa Rauch" --reina --tmdb 1221716
+realeza agregar "Kunal Nayyar" --rey --tmdb 208099
+realeza agregar "Jim Parsons" --rey --tmdb 5374
+realeza agregar "Simon Helberg" --rey --tmdb 53863
+realeza agregar "Johnny Galecki" --rey --tmdb 16478
+realeza agregar "Kevin Sussman" --rey --tmdb 60633
+# póstumo (falleció el 01/12/2026)
+realeza agregar "Michael Caine" --rey --tmdb 3895
+# influencias fuera del proyecto
+realeza agregar "Marco Antonio Solís" --rey --tmdb 2068520
+realeza agregar "Luis Miguel" --rey --tmdb 150645
+realeza agregar "Gustavo Cerati" --rey --tmdb 585644
+realeza agregar "Álvaro Salas" --rey --tmdb 1109644
+realeza agregar "Francisca Valenzuela" --reina --tmdb 2550190
+# cambios de rango
+realeza cambiar "Sabrina Carpenter" --rango platonico
+realeza cambiar "Olivia Rodrigo" --rango platonico
+realeza cambiar "Ewan McGregor" --rango supremo

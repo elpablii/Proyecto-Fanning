@@ -92,3 +92,18 @@ def test_fechas():
 def test_tramos():
     assert E.tramos([1, 2, 3, 5, 7, 8]) == ['1-3', '5', '7-8']
     assert E.rangos_texto(['S01E01', 'S01E02', 'S02E05', 'SP01']) == ['S01E01-02', 'S02E05', 'SP01']
+
+
+def test_guardar_clave():
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        ruta = os.path.join(d, '.env.local')
+        # con BOM (como lo deja a veces el Bloc de notas), otra variable y una clave vieja
+        with open(ruta, 'w', encoding='utf-8-sig') as f:
+            f.write('OTRA=1\nNEXT_PUBLIC_TMDB_API_KEY=vieja\n')
+        clave = 'a' * 32
+        E.guardar_clave(f' "{clave}" ', ruta)
+        with open(ruta, 'rb') as f:
+            assert f.read() == f'OTRA=1\nTMDB_API_KEY={clave}\n'.encode()
+        assert falla(E.guardar_clave, 'corta', ruta)
+        assert falla(E.guardar_clave, 'eyJhbGciOiJIUzI1NiJ9.xxxxx', ruta)

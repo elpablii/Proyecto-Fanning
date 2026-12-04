@@ -40,7 +40,7 @@ def _clave_tmdb():
             return os.environ[nombre]
     env = os.path.join(RAIZ, 'fanning-dashboard', '.env.local')
     if os.path.exists(env):
-        for linea in open(env, encoding='utf-8'):
+        for linea in open(env, encoding='utf-8-sig'):  # -sig: el Bloc de notas a veces guarda con BOM
             nombre, _, valor = linea.strip().partition('=')
             if nombre in ('TMDB_API_KEY', 'NEXT_PUBLIC_TMDB_API_KEY') and valor:
                 return valor.strip().strip('"')

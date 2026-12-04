@@ -1211,6 +1211,29 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/euKFiO5M125rpngFRBbSW83beeI.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/rwYvhVv0vwbulMwxOfEsuAr1JrT.jpg",
+        "realeza": {
+          "Jim Parsons": [
+            "actua"
+          ],
+          "Johnny Galecki": [
+            "actua"
+          ],
+          "Kaley Cuoco": [
+            "actua"
+          ],
+          "Kevin Sussman": [
+            "actua"
+          ],
+          "Kunal Nayyar": [
+            "actua"
+          ],
+          "Melissa Rauch": [
+            "actua"
+          ],
+          "Simon Helberg": [
+            "actua"
+          ]
+        },
         "genres": [
           "Comedia"
         ],
@@ -2326,7 +2349,16 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/fmWRWH4CEXzxuMtImHzepWqqfkf.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/l0fIRSyi8QbovnhVYPopF79zGDK.jpg",
         "realeza": {
+          "Karine Vanasse": [
+            "actua"
+          ],
           "Margot Robbie": [
+            "actua"
+          ],
+          "Michael Mosley": [
+            "actua"
+          ],
+          "Mike Vogel": [
             "actua"
           ]
         },
@@ -2628,6 +2660,11 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/fkkpMA6EBCxwVP7niDeJVlRACp3.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/gzoDeOxJ1mvtoBQdk94l5HzVil2.jpg",
+        "realeza": {
+          "Simon Helberg": [
+            "voz"
+          ]
+        },
         "genres": [
           "Animación",
           "Acción",
@@ -3737,6 +3774,11 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/robYRZk9LxJTwD7GlZCginji5k.jpg",
+        "realeza": {
+          "Michael Caine": [
+            "voz"
+          ]
+        },
         "genres": [
           "Animación",
           "Familia",
@@ -3801,6 +3843,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/gbPfvwBqbiHpQkYZQvVwB6MVauV.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/nj84vpuUWdbmYktBzjiWn5Ny1ZF.jpg",
         "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
           "Margot Robbie": [
             "actua"
           ]
@@ -3939,7 +3984,13 @@
           "Samuel L. Jackson": [
             "actua"
           ]
-        }
+        },
+        "genres": [
+          "Suspenso",
+          "Crimen",
+          "Comedia"
+        ],
+        "releaseDate": "1994-09-10"
       },
       {
         "title": "Los Increibles",
@@ -4797,7 +4848,13 @@
           "Elle Fanning": [
             "actua"
           ]
-        }
+        },
+        "genres": [
+          "Crimen",
+          "Drama",
+          "Historia"
+        ],
+        "releaseDate": "2016-12-25"
       },
       {
         "title": "A Good Girl's Guide to Murder",
@@ -5252,6 +5309,11 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+        "realeza": {
+          "Michael Caine": [
+            "actua"
+          ]
+        },
         "genres": [
           "Aventura",
           "Drama",
@@ -6741,7 +6803,14 @@
             "actua",
             "musica"
           ]
-        }
+        },
+        "genres": [
+          "Comedia",
+          "Música",
+          "Romance",
+          "Ciencia ficción"
+        ],
+        "releaseDate": "2017-10-06"
       },
       {
         "title": "Emergency",
@@ -7095,7 +7164,13 @@
           "Liam Neeson": [
             "actua"
           ]
-        }
+        },
+        "genres": [
+          "Crimen",
+          "Acción",
+          "Drama"
+        ],
+        "releaseDate": "2019-02-07"
       },
       {
         "title": "La Bella Durmiente",
@@ -7469,6 +7544,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/3Gkb6jm6962ADUPaCBqzz9CTbn9.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
         "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
           "Hayley Williams": [
             "musica"
           ],
@@ -8080,7 +8158,11 @@
           "Margaret Qualley": [
             "actua"
           ]
-        }
+        },
+        "genres": [
+          "Drama"
+        ],
+        "releaseDate": "2020-02-20"
       },
       {
         "title": "Olivia Rodrigo driving home 2 u",
@@ -8709,6 +8791,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/dK4Gi1UdMiHzHc7r7CZQG4IQ9Sr.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/yiWfT2Bl1Nul3Xie39Ahs3FqSjA.jpg",
         "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
           "Dakota Fanning": [
             "actua"
           ],
@@ -9049,6 +9134,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/k2qTooPlHffgNABNWxeJdGMglPK.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/dF2c20sRDgySZLaLS2OUerL07sz.jpg",
         "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
           "Dakota Fanning": [
             "actua"
           ],
@@ -9250,7 +9338,13 @@
           "Zendaya": [
             "actua"
           ]
-        }
+        },
+        "genres": [
+          "Romance",
+          "Comedia",
+          "Drama"
+        ],
+        "releaseDate": "2026-04-01"
       },
       {
         "title": "The Short History of the Long Road",
@@ -9675,6 +9769,9 @@
         "backdropUrl": "https://image.tmdb.org/t/p/original/geuJmZKo4CxAX4fID9UJxoz5jH9.jpg",
         "realeza": {
           "Dakota Fanning": [
+            "actua"
+          ],
+          "Kunal Nayyar": [
             "actua"
           ]
         },
@@ -10642,6 +10739,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/gbPfvwBqbiHpQkYZQvVwB6MVauV.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/nj84vpuUWdbmYktBzjiWn5Ny1ZF.jpg",
         "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
           "Margot Robbie": [
             "actua"
           ]
@@ -13496,6 +13596,29 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/euKFiO5M125rpngFRBbSW83beeI.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/rwYvhVv0vwbulMwxOfEsuAr1JrT.jpg",
+        "realeza": {
+          "Jim Parsons": [
+            "actua"
+          ],
+          "Johnny Galecki": [
+            "actua"
+          ],
+          "Kaley Cuoco": [
+            "actua"
+          ],
+          "Kevin Sussman": [
+            "actua"
+          ],
+          "Kunal Nayyar": [
+            "actua"
+          ],
+          "Melissa Rauch": [
+            "actua"
+          ],
+          "Simon Helberg": [
+            "actua"
+          ]
+        },
         "genres": [
           "Comedia"
         ],
@@ -13893,6 +14016,11 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/robYRZk9LxJTwD7GlZCginji5k.jpg",
+        "realeza": {
+          "Michael Caine": [
+            "voz"
+          ]
+        },
         "genres": [
           "Animación",
           "Familia",
@@ -16569,6 +16697,29 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/euKFiO5M125rpngFRBbSW83beeI.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/rwYvhVv0vwbulMwxOfEsuAr1JrT.jpg",
+        "realeza": {
+          "Jim Parsons": [
+            "actua"
+          ],
+          "Johnny Galecki": [
+            "actua"
+          ],
+          "Kaley Cuoco": [
+            "actua"
+          ],
+          "Kevin Sussman": [
+            "actua"
+          ],
+          "Kunal Nayyar": [
+            "actua"
+          ],
+          "Melissa Rauch": [
+            "actua"
+          ],
+          "Simon Helberg": [
+            "actua"
+          ]
+        },
         "genres": [
           "Comedia"
         ],
@@ -16923,7 +17074,16 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/fmWRWH4CEXzxuMtImHzepWqqfkf.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/l0fIRSyi8QbovnhVYPopF79zGDK.jpg",
         "realeza": {
+          "Karine Vanasse": [
+            "actua"
+          ],
           "Margot Robbie": [
+            "actua"
+          ],
+          "Michael Mosley": [
+            "actua"
+          ],
+          "Mike Vogel": [
             "actua"
           ]
         },
@@ -17668,6 +17828,11 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
+        "realeza": {
+          "Michael Caine": [
+            "actua"
+          ]
+        },
         "genres": [
           "Aventura",
           "Drama",
@@ -19022,6 +19187,9 @@
         "realeza": {
           "Dakota Fanning": [
             "actua"
+          ],
+          "Kunal Nayyar": [
+            "actua"
           ]
         },
         "genres": [
@@ -19672,6 +19840,29 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/euKFiO5M125rpngFRBbSW83beeI.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/rwYvhVv0vwbulMwxOfEsuAr1JrT.jpg",
+        "realeza": {
+          "Jim Parsons": [
+            "actua"
+          ],
+          "Johnny Galecki": [
+            "actua"
+          ],
+          "Kaley Cuoco": [
+            "actua"
+          ],
+          "Kevin Sussman": [
+            "actua"
+          ],
+          "Kunal Nayyar": [
+            "actua"
+          ],
+          "Melissa Rauch": [
+            "actua"
+          ],
+          "Simon Helberg": [
+            "actua"
+          ]
+        },
         "genres": [
           "Comedia"
         ],
@@ -19978,6 +20169,11 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/fkkpMA6EBCxwVP7niDeJVlRACp3.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/gzoDeOxJ1mvtoBQdk94l5HzVil2.jpg",
+        "realeza": {
+          "Simon Helberg": [
+            "voz"
+          ]
+        },
         "genres": [
           "Animación",
           "Acción",
@@ -20290,7 +20486,13 @@
           "Samuel L. Jackson": [
             "actua"
           ]
-        }
+        },
+        "genres": [
+          "Suspenso",
+          "Crimen",
+          "Comedia"
+        ],
+        "releaseDate": "1994-09-10"
       },
       {
         "title": "The Amazing Digital Circus",
@@ -20437,7 +20639,13 @@
           "Elle Fanning": [
             "actua"
           ]
-        }
+        },
+        "genres": [
+          "Crimen",
+          "Drama",
+          "Historia"
+        ],
+        "releaseDate": "2016-12-25"
       },
       {
         "title": "A Good Girl's Guide to Murder",
@@ -20824,7 +21032,14 @@
             "actua",
             "musica"
           ]
-        }
+        },
+        "genres": [
+          "Comedia",
+          "Música",
+          "Romance",
+          "Ciencia ficción"
+        ],
+        "releaseDate": "2017-10-06"
       },
       {
         "title": "Matilda",
@@ -20922,7 +21137,13 @@
           "Liam Neeson": [
             "actua"
           ]
-        }
+        },
+        "genres": [
+          "Crimen",
+          "Acción",
+          "Drama"
+        ],
+        "releaseDate": "2019-02-07"
       },
       {
         "title": "The Twilight Saga I",
@@ -20949,6 +21170,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/3Gkb6jm6962ADUPaCBqzz9CTbn9.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/weAYfu6FfrNxEDJ3xH1XpgQcqUv.jpg",
         "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
           "Hayley Williams": [
             "musica"
           ],
@@ -21001,7 +21225,11 @@
           "Margaret Qualley": [
             "actua"
           ]
-        }
+        },
+        "genres": [
+          "Drama"
+        ],
+        "releaseDate": "2020-02-20"
       },
       {
         "title": "The Ice Road II Vengeance",
@@ -21124,6 +21352,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/dK4Gi1UdMiHzHc7r7CZQG4IQ9Sr.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/yiWfT2Bl1Nul3Xie39Ahs3FqSjA.jpg",
         "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
           "Dakota Fanning": [
             "actua"
           ],
@@ -21284,6 +21515,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/k2qTooPlHffgNABNWxeJdGMglPK.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/dF2c20sRDgySZLaLS2OUerL07sz.jpg",
         "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
           "Dakota Fanning": [
             "actua"
           ],
@@ -21339,7 +21573,13 @@
           "Zendaya": [
             "actua"
           ]
-        }
+        },
+        "genres": [
+          "Romance",
+          "Comedia",
+          "Drama"
+        ],
+        "releaseDate": "2026-04-01"
       },
       {
         "title": "The Short History of the Long Road",

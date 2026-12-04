@@ -218,6 +218,7 @@
   {
     "nombre": "Olivia Rodrigo",
     "tipo": "reina",
+    "rango": "platonico",
     "tmdb": 1713725,
     "foto": "https://image.tmdb.org/t/p/w500/dLtOE7LHFl5LxDUx5RAz07KqQPX.jpg",
     "nacimiento": "2003-02-20",
@@ -240,6 +241,7 @@
   {
     "nombre": "Sabrina Carpenter",
     "tipo": "reina",
+    "rango": "platonico",
     "tmdb": 1152083,
     "foto": "https://image.tmdb.org/t/p/w500/h2JcSqZ220VXDqb6xKBVcRquGGN.jpg",
     "nacimiento": "1999-05-11",
@@ -487,6 +489,7 @@
   {
     "nombre": "Ewan McGregor",
     "tipo": "rey",
+    "rango": "supremo",
     "tmdb": 3061,
     "foto": "https://image.tmdb.org/t/p/w500/q2UDxfwWnmXTB7khOUF3J9puBVP.jpg",
     "nacimiento": "1971-03-31",
@@ -683,5 +686,126 @@
         "segundo": 302
       }
     ]
+  },
+  {
+    "nombre": "Karine Vanasse",
+    "tipo": "reina",
+    "tmdb": 81418,
+    "foto": "https://image.tmdb.org/t/p/w500/9WAJ7Vgy0M61HNhZiNPOcKSvEgq.jpg",
+    "nacimiento": "1983-11-24"
+  },
+  {
+    "nombre": "Michael Mosley",
+    "tipo": "rey",
+    "tmdb": 72994,
+    "foto": "https://image.tmdb.org/t/p/w500/puRHN4OMPBXKiJdW0yyMIN9ju4r.jpg",
+    "nacimiento": "1978-09-16"
+  },
+  {
+    "nombre": "Mike Vogel",
+    "tipo": "rey",
+    "tmdb": 6858,
+    "foto": "https://image.tmdb.org/t/p/w500/s85Qt8oUJZ3QnUeAmQjh5amq6R6.jpg",
+    "nacimiento": "1979-07-17"
+  },
+  {
+    "nombre": "Ashley Greene",
+    "tipo": "reina",
+    "tmdb": 45827,
+    "foto": "https://image.tmdb.org/t/p/w500/7crsfr0klw5iaYvZ3n9ps6RCIhp.jpg",
+    "nacimiento": "1987-02-21"
+  },
+  {
+    "nombre": "Kaley Cuoco",
+    "tipo": "reina",
+    "tmdb": 53862,
+    "foto": "https://image.tmdb.org/t/p/w500/c01Ma8Jrr2OJ6uoikPwDK34Y8eK.jpg",
+    "nacimiento": "1985-11-30"
+  },
+  {
+    "nombre": "Melissa Rauch",
+    "tipo": "reina",
+    "tmdb": 1221716,
+    "foto": "https://image.tmdb.org/t/p/w500/2gdX9GwWL8ulRSYFv8iQ4ZP69Yp.jpg",
+    "nacimiento": "1980-06-23"
+  },
+  {
+    "nombre": "Kunal Nayyar",
+    "tipo": "rey",
+    "tmdb": 208099,
+    "foto": "https://image.tmdb.org/t/p/w500/oG2dZRzA790XhSoSG7HE7zWH9C1.jpg",
+    "nacimiento": "1981-04-30"
+  },
+  {
+    "nombre": "Jim Parsons",
+    "tipo": "rey",
+    "tmdb": 5374,
+    "foto": "https://image.tmdb.org/t/p/w500/4D5oAUeM2wlejSwJJ6TmKoM9Abn.jpg",
+    "nacimiento": "1973-03-24"
+  },
+  {
+    "nombre": "Simon Helberg",
+    "tipo": "rey",
+    "tmdb": 53863,
+    "foto": "https://image.tmdb.org/t/p/w500/zGrQSfQEw0vO6otWdSXiBHfwv7S.jpg",
+    "nacimiento": "1980-12-09"
+  },
+  {
+    "nombre": "Johnny Galecki",
+    "tipo": "rey",
+    "tmdb": 16478,
+    "foto": "https://image.tmdb.org/t/p/w500/5zTHvvKpR9VUkzHxGnbrdB51Kyc.jpg",
+    "nacimiento": "1975-04-30"
+  },
+  {
+    "nombre": "Kevin Sussman",
+    "tipo": "rey",
+    "tmdb": 60633,
+    "foto": "https://image.tmdb.org/t/p/w500/tLqrE9uz6GKoeoDC7LU7cE6oF2Q.jpg",
+    "nacimiento": "1970-12-04"
+  },
+  {
+    "nombre": "Michael Caine",
+    "tipo": "rey",
+    "tmdb": 3895,
+    "foto": "https://image.tmdb.org/t/p/w500/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg",
+    "nacimiento": "1933-03-14",
+    "fallecimiento": "2026-12-01"
+  },
+  {
+    "nombre": "Marco Antonio Solís",
+    "tipo": "rey",
+    "tmdb": 2068520,
+    "foto": "https://image.tmdb.org/t/p/w500/ya1Kb8Zwvo3Wq28eiVVjUXqDOld.jpg",
+    "nacimiento": "1959-12-29"
+  },
+  {
+    "nombre": "Luis Miguel",
+    "tipo": "rey",
+    "tmdb": 150645,
+    "foto": "https://image.tmdb.org/t/p/w500/vdU5RqzFTzN4kEQ6J1qcY1fMqIc.jpg",
+    "nacimiento": "1970-04-19"
+  },
+  {
+    "nombre": "Gustavo Cerati",
+    "tipo": "rey",
+    "tmdb": 585644,
+    "foto": "https://image.tmdb.org/t/p/w500/CpCGWYwtpvJ4AdWnPI8yVALj30.jpg",
+    "nacimiento": "1959-08-11",
+    "fallecimiento": "2014-09-04"
+  },
+  {
+    "nombre": "Álvaro Salas",
+    "tipo": "rey",
+    "tmdb": 1109644,
+    "foto": "https://image.tmdb.org/t/p/w500/6VUxxlNrChM8EJtI6K9Z45tapy.jpg",
+    "nacimiento": "1952-12-27"
+  },
+  {
+    "nombre": "Francisca Valenzuela",
+    "tipo": "reina",
+    "tmdb": 2550190,
+    "foto": "https://image.tmdb.org/t/p/w500/6XgTx5Ns9Ihkzi1cUfLTsEkKjlR.jpg",
+    "nacimiento": "1987-03-17"
   }
 ]

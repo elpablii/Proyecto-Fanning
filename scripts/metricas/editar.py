@@ -27,8 +27,48 @@ GALAS = {'gala': 'Gala', 'navidad': 'Navidad', 'fin_de_anio': 'Fin de Año'}
 RANGOS = ('supremo', 'platonico')
 
 
+ENV_LOCAL = os.path.join(RAIZ, 'fanning-dashboard', '.env.local')
+NOMBRES_CLAVE = ('TMDB_API_KEY', 'NEXT_PUBLIC_TMDB_API_KEY')
+
+
 class ErrorFanning(Exception):
     """Un dato mal escrito en un comando: el mensaje dice cómo corregirlo."""
+
+
+# ------------------------------------------------------------------ clave de TMDB
+
+def probar_clave(clave):
+    """True si TMDB acepta la clave, False si la rechaza; None si no hay conexión."""
+    import urllib.error
+    import urllib.parse
+    import urllib.request
+    url = 'https://api.themoviedb.org/3/configuration?' + urllib.parse.urlencode({'api_key': clave})
+    try:
+        with urllib.request.urlopen(url, timeout=20):
+            return True
+    except urllib.error.HTTPError as e:
+        return False if e.code in (401, 403) else None
+    except OSError:
+        return None
+
+
+def guardar_clave(clave, ruta=ENV_LOCAL):
+    """Escribe TMDB_API_KEY=clave en .env.local, sin tocar las demás líneas del archivo."""
+    clave = clave.strip().strip('"').strip("'")
+    if clave.startswith('eyJ'):
+        raise ErrorFanning('Esa es el "Token de acceso de lectura" (empieza con eyJ…). '
+                           'Copia la otra, la "Clave de la API" (32 letras y números).')
+    if not re.fullmatch(r'[0-9a-fA-F]{32}', clave):
+        raise ErrorFanning('La clave de TMDB tiene 32 letras y números (0-9, a-f). '
+                           'Revisa que la copiaste entera, sin espacios.')
+    otras = []
+    if os.path.exists(ruta):
+        with open(ruta, encoding='utf-8-sig') as f:
+            otras = [l.rstrip('\r\n') for l in f
+                     if l.strip().partition('=')[0].strip() not in NOMBRES_CLAVE]
+    with open(ruta, 'w', encoding='utf-8', newline='\n') as f:  # sin BOM
+        f.write('\n'.join([*otras, f'TMDB_API_KEY={clave}']) + '\n')
+    return clave
 
 
 def leer_json(ruta):

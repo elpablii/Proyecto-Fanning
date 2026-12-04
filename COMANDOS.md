@@ -233,7 +233,7 @@ python fanning.py validar
 | Qué pasa | Qué hacer |
 |---|---|
 | `python` abre la Microsoft Store | Usa `.\fanning` en vez de `python fanning.py`, o instala Python (abajo) |
-| «Falta la clave de TMDB» | Crea `fanning-dashboard/.env.local` con la línea `TMDB_API_KEY=tu_clave` (se saca gratis en themoviedb.org → Ajustes → API) |
+| «Falta la clave de TMDB» o no llegan fotos | `python fanning.py clave TU_CLAVE` (ver «La clave de TMDB» abajo). `python fanning.py clave` solo revisa la que ya está |
 | Un paso de `subir` dice «falló» | Los demás pasos se hicieron igual. Suele ser internet o TMDB: vuelve a correr `subir` más tarde |
 | Una ficha está mal (JSON roto, PDF que no existe) | `python fanning.py validar` dice cuál y qué corregir |
 | Qué datos faltan en las fichas | `python fanning.py pendientes` |
@@ -247,8 +247,30 @@ python fanning.py validar
 
 1. Instalar Python: `winget install Python.Python.3.13` (o desde python.org, marcando «Add python.exe to PATH»).
 2. Instalar lo que usan los scripts: `python -m pip install -r scripts/requirements.txt`
-3. La clave de TMDB en `fanning-dashboard/.env.local`: `TMDB_API_KEY=…`
+3. La clave de TMDB: `python fanning.py clave TU_CLAVE` (ver abajo).
 4. Para ver la página en tu computador: ver `fanning-dashboard/README.md` (necesita Node.js).
+
+---
+
+## La clave de TMDB
+
+Sin ella todo funciona, pero no llegan fotos, pósters, episodios ni los títulos de los reyes y reinas.
+
+1. Entra a [themoviedb.org](https://www.themoviedb.org) con tu cuenta (si no tienes, créala gratis).
+2. Arriba a la derecha, tu foto → **Ajustes** → **API** (en el menú de la izquierda). Si nunca la pediste: «Crear» → «Developer», acepta y llena el formulario (uso personal, sitio: el de Vercel).
+3. Copia la **Clave de la API** (32 letras y números). **No** el «Token de acceso de lectura», que es largo y empieza con `eyJ`.
+4. Pégala en la terminal:
+   ```
+   python fanning.py clave TU_CLAVE
+   ```
+   La guarda en `fanning-dashboard/.env.local` (Git no sube ese archivo) y le pregunta a TMDB si sirve.
+5. Con la clave puesta, completa lo que faltó mientras no estaba:
+   ```
+   python fanning.py realeza
+   python fanning.py subir
+   ```
+
+Para ver si la clave sigue sirviendo: `python fanning.py clave`. La clave no se comparte ni se escribe en ningún otro archivo.
 
 ---
 
@@ -261,6 +283,7 @@ python fanning.py realeza [agregar|cambiar|quitar|papel|lista] "Nombre" [--reina
 python fanning.py cita "Nombre" "texto" --titulo "Título" [--principal] [--personaje "…"]  |  --lista  |  --quitar N
 python fanning.py asignar "ruta.pdf" "Título" [--episodio SP01]
 python fanning.py buscar "Título"
+python fanning.py clave [TU_CLAVE]
 python fanning.py imagenes "Título" [--id N] [--rehacer]
 python fanning.py analisis "Título" [--guardar]
 python fanning.py ciclo AAAA --nombre "…" --descripcion "…"

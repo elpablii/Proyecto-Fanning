@@ -216,6 +216,27 @@ def cmd_asignar(args):
     print('\nPara verlo en la página: python fanning.py subir')
 
 
+def cmd_clave(args):
+    from episodios_tmdb import _clave_tmdb
+    if args.clave:
+        clave = E.guardar_clave(args.clave)
+        print(f'Guardada en {os.path.relpath(E.ENV_LOCAL, RAIZ)} (Git no la sube).')
+    elif tienes_tmdb():
+        clave = _clave_tmdb()
+    else:
+        sys.exit('No hay clave de TMDB. Pégala así:  python fanning.py clave TU_CLAVE\n'
+                 '(se saca gratis en themoviedb.org: Ajustes → API → "Clave de la API").')
+    ok = E.probar_clave(clave)
+    if ok:
+        print(f'TMDB acepta la clave (…{clave[-4:]}). Ya puedes usar subir, realeza, imagenes y buscar.')
+    elif ok is None:
+        print('No se pudo conectar con TMDB (¿hay internet?). La clave quedó guardada; prueba de nuevo con: '
+              'python fanning.py clave')
+    else:
+        sys.exit(f'TMDB rechazó la clave (…{clave[-4:]}). Cópiala de nuevo desde themoviedb.org → Ajustes → API '
+                 'y vuelve a correr: python fanning.py clave TU_CLAVE')
+
+
 def cmd_buscar(args):
     from subir import candidatos_tmdb
     lista, _, _ = F.cargar(estricto=False)
@@ -478,6 +499,10 @@ def main():
     p.add_argument('titulo')
     p.add_argument('--serie', action='store_true', help='si no hay ficha: buscar series primero')
     p.set_defaults(fn=cmd_buscar)
+
+    p = sub.add_parser('clave', help='guarda la clave de TMDB en .env.local y revisa que funcione')
+    p.add_argument('clave', nargs='?', help='la "Clave de la API" de themoviedb.org (sin ella: revisa la actual)')
+    p.set_defaults(fn=cmd_clave)
 
     p = sub.add_parser('ciclo', help='empieza un año nuevo (carpetas + contenido/ciclos.json)')
     p.add_argument('anio')

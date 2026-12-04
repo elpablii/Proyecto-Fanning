@@ -20,7 +20,7 @@ Registro de inmersión en inglés: películas y series vistas, sus líneas de di
 
 - Python 3 con `pip install -r scripts/requirements.txt`.
 - Node.js para la página (ver `fanning-dashboard/README.md`).
-- Una clave de TMDB en `fanning-dashboard/.env.local` (`TMDB_API_KEY=...`), solo para traer imágenes.
+- Una clave de TMDB, solo para traer imágenes y datos: `python fanning.py clave TU_CLAVE` la guarda en `fanning-dashboard/.env.local` (ver [COMANDOS.md](COMANDOS.md)).
 
 ## Agregar una película o serie
 
@@ -119,6 +119,7 @@ python fanning.py realeza agregar|cambiar|quitar|papel|lista "Nombre" [--reina|-
 python fanning.py cita "Nombre" "texto" --titulo "Título"
 python fanning.py asignar "ruta.pdf" "Título"
 python fanning.py buscar "Título"
+python fanning.py clave [TU_CLAVE]
 python fanning.py analisis "Título" [--guardar]
 python fanning.py ciclo AAAA --nombre "…" --descripcion "…"
 python fanning.py agrupar juntar|separar "Palabra" "traducción" …
