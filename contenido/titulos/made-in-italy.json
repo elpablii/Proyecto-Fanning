@@ -1,0 +1,40 @@
+{
+  "titulo": "Made in Italy",
+  "tipo": "pelicula",
+  "clasificacion": "+18",
+  "duracion": 94,
+  "tmdb": {
+    "tipo": "movie",
+    "id": 659991
+  },
+  "estreno": "2020-07-09",
+  "generos": [
+    "Comedia",
+    "Drama"
+  ],
+  "analisis": "",
+  "sinopsis": "Con Liam Neeson. Años después de la muerte de su esposa, Robert viaja con su hijo a Italia para vender la villa en la que vivieron con ella. Mientras intentan arreglar la casa, reconstruyen su relación de padre e hijo.",
+  "poster": "https://image.tmdb.org/t/p/w500/dKjD3DTZjRI3Ipkf7Oz5zAILnwD.jpg",
+  "fondo": "https://image.tmdb.org/t/p/original/5nRyaVklxyA9OkxqZaPv1KBRqpd.jpg",
+  "fotos": [
+    "https://image.tmdb.org/t/p/w780/5nRyaVklxyA9OkxqZaPv1KBRqpd.jpg",
+    "https://image.tmdb.org/t/p/w780/zs1MBQaTLfMYdYltkwUhkBJBKNK.jpg",
+    "https://image.tmdb.org/t/p/w780/oIUaIrNKdQBex99L8n5eWvB5ETx.jpg",
+    "https://image.tmdb.org/t/p/w780/v57pkcWsPfK8ffiUCbUhjjU03jt.jpg",
+    "https://image.tmdb.org/t/p/w780/fvBrUQaUhslmpQaqy0yLyHaSRgr.jpg",
+    "https://image.tmdb.org/t/p/w780/ooZ2lTxSNY5LgoGopWVA49aqeEX.jpg"
+  ],
+  "realeza": {
+    "Liam Neeson": [
+      "actua"
+    ]
+  },
+  "pdfs": {
+    "vocabulario": [
+      "Vocabularios/2027/Palabras desconocidas de Made in Italy.docx"
+    ],
+    "dialogos": [
+      "Diálogos/Diálogos pelis 2027/Dialogues from Made in Italy to improve the vocabulary in English.pdf"
+    ]
+  }
+}

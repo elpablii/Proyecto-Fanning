@@ -172,7 +172,8 @@ def main():
     for t in catalogo:
         for ruta in t['pdfs']['vocabulario']:
             nombre = os.path.basename(ruta)
-            entradas, _ = leer_vocabulario(leer_lineas(absoluta(ruta)), nombre if t['tipo'] == 'serie' else '')
+            entradas, _ = leer_vocabulario(leer_lineas(absoluta(ruta)), nombre if t['tipo'] == 'serie' else '',
+                                           parrafos=ruta.lower().endswith('.docx'))
             todas += [(t, ruta, e) for e in entradas]
     for _, _, e in todas:
         ingles, notas = nota_y_texto(e['word'])

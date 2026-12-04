@@ -1,0 +1,294 @@
+{
+  "title": "Made in Italy",
+  "level": "B1-B2",
+  "levelDetail": {
+    "nivel": "B1-B2",
+    "puntaje": 3.43,
+    "senales": {
+      "vocabulario": 3.55,
+      "dialogos": 2.89,
+      "temas": 3.89
+    },
+    "vocabulario": {
+      "distribucion": {
+        "A1": 14.8,
+        "A2": 9.8,
+        "B1": 9.8,
+        "B2": 27.9,
+        "C1": 13.1,
+        "C2": 24.6
+      },
+      "densidad": 4.9
+    },
+    "dialogos": {
+      "cobertura95": 3.0,
+      "ppm": 145.9
+    },
+    "temas": [
+      "culinaria"
+    ]
+  },
+  "englishAnalysis": "",
+  "tmdb": {
+    "overview": "Con Liam Neeson. Años después de la muerte de su esposa, Robert viaja con su hijo a Italia para vender la villa en la que vivieron con ella. Mientras intentan arreglar la casa, reconstruyen su relación de padre e hijo.",
+    "photos": [
+      "https://image.tmdb.org/t/p/w780/5nRyaVklxyA9OkxqZaPv1KBRqpd.jpg",
+      "https://image.tmdb.org/t/p/w780/zs1MBQaTLfMYdYltkwUhkBJBKNK.jpg",
+      "https://image.tmdb.org/t/p/w780/oIUaIrNKdQBex99L8n5eWvB5ETx.jpg",
+      "https://image.tmdb.org/t/p/w780/v57pkcWsPfK8ffiUCbUhjjU03jt.jpg",
+      "https://image.tmdb.org/t/p/w780/fvBrUQaUhslmpQaqy0yLyHaSRgr.jpg",
+      "https://image.tmdb.org/t/p/w780/ooZ2lTxSNY5LgoGopWVA49aqeEX.jpg"
+    ]
+  },
+  "posterUrl": "https://image.tmdb.org/t/p/w500/dKjD3DTZjRI3Ipkf7Oz5zAILnwD.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/5nRyaVklxyA9OkxqZaPv1KBRqpd.jpg",
+  "vocabulary": [
+    {
+      "word": "She's a live wild fire",
+      "translation": "Es un fuego forestal en pleno apogeo"
+    },
+    {
+      "word": "Backstreet",
+      "translation": "callejuela"
+    },
+    {
+      "word": "I'm trying to play it cool (frase no literal)",
+      "translation": "estoy tratando de hacerme el indiferente"
+    },
+    {
+      "word": "The deserted barn",
+      "translation": "el granero abandonado"
+    },
+    {
+      "word": "There's no point going over (frase no literal)",
+      "translation": "No tiene sentido volver sobre el tema"
+    },
+    {
+      "word": "an off the peg conversation (parcialmente no literal)",
+      "translation": "una conversación improvisada/espontánea"
+    },
+    {
+      "word": "The grounds might need tending",
+      "translation": "Quizá haya que cuidar el jardín"
+    },
+    {
+      "word": "You can blow your half picking up stray women in bars",
+      "translation": "Puedes gastarte tu mitad ligando con chicas sueltas en los bares"
+    },
+    {
+      "word": "Uplifting music",
+      "translation": "música inspiradora"
+    },
+    {
+      "word": "Critter",
+      "translation": "criatura"
+    },
+    {
+      "word": "Pass me the knifey bit.",
+      "translation": "pásame la parte que corta"
+    },
+    {
+      "word": "propelling the eye",
+      "translation": "atrayendo la mirada"
+    },
+    {
+      "word": "But the potholes down that drive are a serious drawback",
+      "translation": "Pero los baches que hay en ese camino de entrada son un gran inconveniente"
+    },
+    {
+      "word": "I may have whiplash",
+      "translation": "Quizás tenga un latigazo cervical"
+    },
+    {
+      "word": "Bonny",
+      "translation": "linda"
+    },
+    {
+      "word": "shrew",
+      "translation": "arpía, musaraña"
+    },
+    {
+      "word": "Idyll",
+      "translation": "idílio"
+    },
+    {
+      "word": "float off",
+      "translation": "alejarse flotando"
+    },
+    {
+      "word": "If you put your backs into that (frase no literal)",
+      "translation": "Si se esfuerzan de verdad en eso"
+    },
+    {
+      "word": "In the plus column (frase no literal)",
+      "translation": "en el lado positivo"
+    },
+    {
+      "word": "Knock (someone) over",
+      "translation": "derribar"
+    },
+    {
+      "word": "Multitask (verbo)",
+      "translation": "hacer varias cosas a la vez"
+    },
+    {
+      "word": "You're getting way ahead of yourself",
+      "translation": "Te estás adelantando demasiado"
+    },
+    {
+      "word": "Memento",
+      "translation": "recuerdo"
+    },
+    {
+      "word": "If you're so bloody can-do",
+      "translation": "Si eres tan maldito optimista"
+    },
+    {
+      "word": "Despair (verbo)",
+      "translation": "desesperarse"
+    },
+    {
+      "word": "Well timed",
+      "translation": "en el momento justo"
+    },
+    {
+      "word": "Chance encounter",
+      "translation": "encuentro fortuito"
+    },
+    {
+      "word": "I can't do the Foster charm to order",
+      "translation": "No puedo hacer el hechizo de Foster a pedido"
+    },
+    {
+      "word": "Hasty",
+      "translation": "precipitado"
+    },
+    {
+      "word": "lay lines",
+      "translation": "líneas de energía"
+    },
+    {
+      "word": "Toping large splashes",
+      "translation": "Salpicaduras grandes"
+    },
+    {
+      "word": "Down by the lake",
+      "translation": "junto al lago"
+    },
+    {
+      "word": "No one ever wants to cook for a cook (parcialmente no literal)",
+      "translation": "A nadie le gusta cocinar para un cocinero"
+    },
+    {
+      "word": "I know my way around a sun kissed tomato (parcialmente no literal)",
+      "translation": "Sé cómo manejar un tomate madurado al sol"
+    },
+    {
+      "word": "Idle",
+      "translation": "ocioso"
+    },
+    {
+      "word": "shopkeeper",
+      "translation": "comerciante"
+    },
+    {
+      "word": "Keep your hair on (frase no literal)",
+      "translation": "No te enloquezcas"
+    },
+    {
+      "word": "Operatic song",
+      "translation": "canción operística"
+    },
+    {
+      "word": "Stir (verbo)",
+      "translation": "revolver, agitar"
+    },
+    {
+      "word": "clockwise",
+      "translation": "en sentido horario"
+    },
+    {
+      "word": "Simmering and stirring (en cocina)",
+      "translation": "A fuego lento y revolviendo"
+    },
+    {
+      "word": "Give me a hand up",
+      "translation": "ayúdame a levantarme"
+    },
+    {
+      "word": "Up (verbo)",
+      "translation": "subir"
+    },
+    {
+      "word": "This is ticking a lot of boxes for me (frase no literal)",
+      "translation": "Esto me cumple muchos requisitos"
+    },
+    {
+      "word": "And the pool gets the light all day long",
+      "translation": "Y la alberca recibe luz todo el día"
+    },
+    {
+      "word": "Let's crack on then",
+      "translation": "Pues manos a la obra"
+    },
+    {
+      "word": "You locked up all of my memories",
+      "translation": "Encerraste todos mis recuerdos"
+    },
+    {
+      "word": "He ran down from the house",
+      "translation": "él bajó corriendo de la casa"
+    },
+    {
+      "word": "I should have driven to get you",
+      "translation": "Debería haber ido a buscarte en auto"
+    },
+    {
+      "word": "I'm going full asking",
+      "translation": "voy a preguntar sin parar"
+    },
+    {
+      "word": "It's so musty in here",
+      "translation": "Aquí huele mucho a humedad"
+    },
+    {
+      "word": "How dismissive",
+      "translation": "qué despectivo"
+    },
+    {
+      "word": "Musty",
+      "translation": "mohoso, a humedad"
+    },
+    {
+      "word": "Sale's off",
+      "translation": "Se acabaron las rebajas"
+    },
+    {
+      "word": "The toss over a bloody wall",
+      "translation": "El lanzamiento por encima de un muro ensangrentado"
+    },
+    {
+      "word": "Give (something) up (no alusivo a rendirse)",
+      "translation": "renunciar"
+    },
+    {
+      "word": "Enough to buy you out of your share",
+      "translation": "Lo suficiente para comprarte tu parte"
+    },
+    {
+      "word": "To host painting holidays",
+      "translation": "organizar vacaciones/retiros de pintura"
+    },
+    {
+      "word": "Don't knock it (frase no literal)",
+      "translation": "no lo menosprecies"
+    },
+    {
+      "word": "I was aiming for a jungly malaise",
+      "translation": "Mi intención era crear una sensación de malestar selvático"
+    }
+  ],
+  "count": 61,
+  "dialogues": 1249,
+  "duration": 94
+}

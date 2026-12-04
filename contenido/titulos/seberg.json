@@ -1,0 +1,43 @@
+{
+  "titulo": "Seberg",
+  "tipo": "pelicula",
+  "clasificacion": "+18",
+  "duracion": 103,
+  "tmdb": {
+    "tipo": "movie",
+    "id": 510298
+  },
+  "estreno": "2019-12-13",
+  "generos": [
+    "Suspenso",
+    "Drama"
+  ],
+  "analisis": "",
+  "sinopsis": "A un joven y ambicioso agente del FBI, Jack Solomon (Jack O’Connell), le encargan investigar a la estrella de cine francesa Jean Seberg, cuando la actriz se ve envuelta en el tumultuoso movimiento por los derechos civiles a finales de la década de 1960 en Los Ángeles. La relación de Seberg con el activista de los derechos civiles Hakim Jamal (Anthony Mackie) la convirtió en blanco de los despiadados intentos del FBI de interrumpir, desacreditar y exponer el movimiento del Black Power.",
+  "poster": "https://image.tmdb.org/t/p/w500/kv78WJ2YvWyk3c32sbOGFh64xcs.jpg",
+  "fondo": "https://image.tmdb.org/t/p/original/cdMfn0Jr9RGqKkaX9HyR5l1kiYy.jpg",
+  "fotos": [
+    "https://image.tmdb.org/t/p/w780/cdMfn0Jr9RGqKkaX9HyR5l1kiYy.jpg",
+    "https://image.tmdb.org/t/p/w780/oQRxiQb1cB6d2hPyBfuQ4NTDMBX.jpg",
+    "https://image.tmdb.org/t/p/w780/A6qXVdeYD6BMai87tUKFxzSoOFT.jpg",
+    "https://image.tmdb.org/t/p/w780/oY2Qz0aZ9Pi6ftUkMX3tdnCFtOU.jpg",
+    "https://image.tmdb.org/t/p/w780/hsQhuOilh9LkpAYGKWYz65p2pcg.jpg",
+    "https://image.tmdb.org/t/p/w780/nwdCBnwDUqaZSfF9WGDtjSGvt1p.jpg"
+  ],
+  "realeza": {
+    "Kristen Stewart": [
+      "actua"
+    ],
+    "Margaret Qualley": [
+      "actua"
+    ]
+  },
+  "pdfs": {
+    "vocabulario": [
+      "Vocabularios/2027/Palabras desconocidas de Seberg (lista definitiva).pdf"
+    ],
+    "dialogos": [
+      "Diálogos/Diálogos pelis 2027/Dialogues from Seberg to improve the vocabulary in English.pdf"
+    ]
+  }
+}

@@ -19,7 +19,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from rutas import RAIZ, rel  # noqa: E402
-from conteo import normalizar  # noqa: E402
+from conteo import es_archivo_de_texto, normalizar  # noqa: E402
 from actualizar import base_dialogo  # noqa: E402
 import fichas as F  # noqa: E402
 from editar import cargar_alias, sugerir_pdfs  # noqa: E402
@@ -29,6 +29,7 @@ def base_vocab(ruta):
     """Título según el nombre del PDF de vocabulario, sin partes ni episodios."""
     b = os.path.splitext(os.path.basename(ruta))[0]
     b = re.sub(r'^Palabras desconocidas de\s*', '', b)
+    b = re.sub(r'_(?=\s)', '', b)  # Word cambia ":" por "_" al guardar: "Stitch_ The Movie" -> "Stitch The Movie"
     b = re.sub(r'\s*\((Parte \d+ - )?lista def\w*\)', '', b)
     b = re.sub(r'\s*&?\s*\((S\d+)?\s*EP[^)]*\)|\s*\(vocabulario[^)]*\)', '', b)
     return b.strip()
@@ -39,8 +40,15 @@ def es_serie(ruta):
 
 
 def pdfs(carpeta):
+    """Los archivos de una carpeta que se pueden leer: PDF, Word (.docx) y subtítulos (.srt, .txt)."""
     return sorted(rel(os.path.join(r, f)) for r, _, fs in os.walk(os.path.join(RAIZ, carpeta))
-                  for f in fs if f.lower().endswith('.pdf'))
+                  for f in fs if es_archivo_de_texto(f))
+
+
+def misma_lista(ruta):
+    """Clave para reconocer la misma lista en Word y en PDF: 'X (EP 1-2).docx' = 'X (EP 1-2) (lista definitiva).pdf'."""
+    b = os.path.splitext(os.path.basename(ruta))[0]
+    return normalizar(re.sub(r'\s*\((Parte \d+ - )?lista def\w*\)', '', b))
 
 
 def main():
@@ -60,8 +68,9 @@ def main():
         if titulo in por_titulo:
             por_nombre.setdefault(alias, por_titulo[titulo])
 
-    cambiadas, creadas = {}, []
-    for ruta in pdfs('Vocabularios'):
+    cambiadas, creadas, reemplazos = {}, [], []
+    # los PDF primero: si la misma lista está también en Word, se queda el PDF
+    for ruta in sorted(pdfs('Vocabularios'), key=lambda r: not r.lower().endswith('.pdf')):
         if ruta in usados:
             continue
         base = base_vocab(ruta)
@@ -77,6 +86,15 @@ def main():
             creadas.append(ficha['titulo'])
             por_nombre[normalizar(ficha['titulo'])] = ficha
             por_nombre[normalizar(base)] = ficha
+        gemelo = next((v for v in ficha['pdfs']['vocabulario'] if misma_lista(v) == misma_lista(ruta)), None)
+        if gemelo:
+            # la misma lista en Word y en PDF: vale el PDF (la "lista definitiva"); nunca las dos
+            if ruta.lower().endswith('.pdf') and not gemelo.lower().endswith('.pdf'):
+                ficha['pdfs']['vocabulario'].remove(gemelo)
+                reemplazos.append((ficha['titulo'], gemelo, ruta))
+            else:
+                usados.add(ruta)
+                continue
         ficha['pdfs']['vocabulario'] = sorted(ficha['pdfs']['vocabulario'] + [ruta])
         if es_serie(ruta) and ficha['tipo'] != 'serie':
             ficha['tipo'] = 'serie'
@@ -105,6 +123,8 @@ def main():
         print(f'Ficha nueva: contenido/titulos/{F.slug(t)}.json  (completa clasificación, tmdb y análisis; el nivel se calcula solo)')
     for t in sorted(set(cambiadas) - set(creadas)):
         print(f'Ficha actualizada con PDFs nuevos: {t}')
+    for t, viejo, nuevo in reemplazos:
+        print(f'{t}: la lista en Word se cambió por su PDF ({os.path.basename(viejo)} -> {os.path.basename(nuevo)})')
     if sin_ficha:
         print(f'\n{len(sin_ficha)} PDFs de diálogos sin ficha. Los de títulos que todavía no ves esperan su'
               ' vocabulario: se asignan solos cuando subas el PDF de vocabulario con el mismo nombre.')

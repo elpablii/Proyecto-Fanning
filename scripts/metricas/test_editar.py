@@ -94,6 +94,41 @@ def test_tramos():
     assert E.rangos_texto(['S01E01', 'S01E02', 'S02E05', 'SP01']) == ['S01E01-02', 'S02E05', 'SP01']
 
 
+def test_renombrar():
+    import json
+    import tempfile
+    F = E.F
+    antes = (F.CARPETA, F.TANDAS, F.REALEZA, E.ALIAS, E.DATA)
+    with tempfile.TemporaryDirectory() as d:
+        try:
+            F.CARPETA, F.TANDAS, F.REALEZA = os.path.join(d, 'titulos'), os.path.join(d, 't.json'), os.path.join(d, 'r.json')
+            E.ALIAS, E.DATA = os.path.join(d, 'alias.txt'), d
+            F.guardar({'titulo': 'Stitch_ The Movie', 'tipo': 'pelicula', 'pdfs': {'vocabulario': []}})
+            E.escribir_json(F.TANDAS, [{'id': 1, 'items': ['Stitch_ The Movie', 'Otra',
+                                                         {'texto': 'Stitch_ The Movie (parte)', 'titulo': 'Stitch_ The Movie'}]}])
+            E.escribir_json(F.REALEZA, [{'nombre': 'X', 'citas': [{'texto': 'Hi', 'titulo': 'Stitch_ The Movie'}]}])
+            with open(E.ALIAS, 'w', encoding='utf-8') as f:
+                f.write('# comentario\nStitch The Movie = Stitch_ The Movie\n')
+            E.renombrar('Stitch_ The Movie', 'Stitch! The Movie')
+            ficha = json.load(open(os.path.join(d, 'titulos', 'stitch-the-movie.json'), encoding='utf-8'))
+            assert ficha['titulo'] == 'Stitch! The Movie'
+            items = json.load(open(F.TANDAS, encoding='utf-8'))[0]['items']
+            assert items[0] == 'Stitch! The Movie' and items[1] == 'Otra'
+            assert items[2] == {'texto': 'Stitch! The Movie (parte)', 'titulo': 'Stitch! The Movie'}
+            assert json.load(open(F.REALEZA, encoding='utf-8'))[0]['citas'][0]['titulo'] == 'Stitch! The Movie'
+            assert open(E.ALIAS, encoding='utf-8').read().endswith('= Stitch! The Movie\n')
+            assert falla(E.renombrar, 'Stitch! The Movie', 'Stitch! The Movie')
+        finally:
+            F.CARPETA, F.TANDAS, F.REALEZA, E.ALIAS, E.DATA = antes
+
+
+def test_leer_tramo():
+    assert E.leer_tramo('1-1241') == [1, 1241]
+    assert E.leer_tramo(' 1242 - 2488 ') == [1242, 2488]
+    assert falla(E.leer_tramo, '50-10')
+    assert falla(E.leer_tramo, '1241')
+
+
 def test_guardar_clave():
     import tempfile
     with tempfile.TemporaryDirectory() as d:

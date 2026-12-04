@@ -1,0 +1,37 @@
+{
+  "titulo": "Stitch! The Movie",
+  "tipo": "pelicula",
+  "clasificacion": "TE",
+  "duracion": 63,
+  "tmdb": {
+    "tipo": "movie",
+    "id": 15567
+  },
+  "estreno": "2003-09-10",
+  "generos": [
+    "Animación",
+    "Familia",
+    "Comedia",
+    "Ciencia ficción"
+  ],
+  "analisis": "",
+  "sinopsis": "Las aventuras de Lilo (una pequeña niña hawaiana) y Stitch (el extraterrestre más buscado de la galaxia) continuan. Stitch, Pleakley y el Dr. Jumba son parte de la familia ahora. Pero lo que Lilo y Stitch no saben es que el Dr. Jumba trajo otro de sus \"experimentos\" alienígenas a Hawai.",
+  "poster": "https://image.tmdb.org/t/p/w500/flwMGZcOO80lqsnZ6lIwsKja5N.jpg",
+  "fondo": "https://image.tmdb.org/t/p/original/w1SgXiBjpnDICJ4fYw12AY3B5yS.jpg",
+  "fotos": [
+    "https://image.tmdb.org/t/p/w780/w1SgXiBjpnDICJ4fYw12AY3B5yS.jpg",
+    "https://image.tmdb.org/t/p/w780/coEuA9qo7VrgOnt4Eh8E22jyrJc.jpg",
+    "https://image.tmdb.org/t/p/w780/uGBrhUFlfbMbEcW70Z1PtzVy0rZ.jpg",
+    "https://image.tmdb.org/t/p/w780/iEr3i8Qsaun2hRHUy7WH0gmfJBf.jpg",
+    "https://image.tmdb.org/t/p/w780/wO8senhqiZIp6tRYikglpoENDi9.jpg",
+    "https://image.tmdb.org/t/p/w780/sid7rSUHaEBksvawXYXH3FEcOCX.jpg"
+  ],
+  "pdfs": {
+    "vocabulario": [
+      "Vocabularios/2027/Palabras desconocidas de Stitch_ The Movie.docx"
+    ],
+    "dialogos": [
+      "Diálogos/Diálogos pelis 2027/Dialogues from Stitch The Movie to improve the vocabulary in English.pdf"
+    ]
+  }
+}

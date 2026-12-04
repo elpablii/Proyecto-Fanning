@@ -65,12 +65,14 @@ def fotografia():
 
 
 def pdfs_sin_ficha():
-    from nuevos_titulos import pdfs
+    from nuevos_titulos import misma_lista, pdfs
     lista, _, _ = F.cargar(estricto=False)
     usados = set()
     for f in lista:
         usados |= set(f['pdfs']['vocabulario']) | {F.ruta_dialogo(d) for d in f['pdfs'].get('dialogos', [])}
-    return [r for carpeta in ('Vocabularios', 'Diálogos') for r in pdfs(carpeta) if r not in usados]
+    listas = {misma_lista(r) for r in usados if r.startswith('Vocabularios/')}
+    return [r for carpeta in ('Vocabularios', 'Diálogos') for r in pdfs(carpeta)
+            if r not in usados and not (carpeta == 'Vocabularios' and misma_lista(r) in listas)]
 
 
 def episodios_nuevos(titulos):

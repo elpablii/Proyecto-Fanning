@@ -8,8 +8,8 @@ Registro de inmersión en inglés: películas y series vistas, sus líneas de di
 
 | Carpeta | Qué hay | ¿Se edita a mano? |
 |---|---|---|
-| `Vocabularios/<año>/` | PDFs con las palabras y frases desconocidas de cada título | Sí |
-| `Diálogos/` | PDFs con los subtítulos de cada título | Sí |
+| `Vocabularios/<año>/` | PDFs (o Word, `.docx`) con las palabras y frases desconocidas de cada título | Sí |
+| `Diálogos/` | PDFs (o `.srt`) con los subtítulos de cada título | Sí |
 | `contenido/titulos/` | Una **ficha** por película o serie: clasificación, id de TMDB, análisis, imágenes y qué PDFs le corresponden. El nivel de inglés **no** se escribe: se calcula (ver `Metodología/Criterio de nivel de inglés (MCER).txt`) | Sí |
 | `contenido/tandas.json` | La línea de tiempo | Sí |
 | `Metodología/` | Cómo se cuentan las líneas de diálogo y las palabras | Sí |
@@ -120,6 +120,7 @@ python fanning.py cita "Nombre" "texto" --titulo "Título"
 python fanning.py asignar "ruta.pdf" "Título"
 python fanning.py buscar "Título"
 python fanning.py clave [TU_CLAVE]
+python fanning.py renombrar "Título" "Título nuevo"
 python fanning.py analisis "Título" [--guardar]
 python fanning.py ciclo AAAA --nombre "…" --descripcion "…"
 python fanning.py agrupar juntar|separar "Palabra" "traducción" …

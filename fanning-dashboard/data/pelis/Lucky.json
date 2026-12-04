@@ -3,29 +3,30 @@
   "level": "B1-B2",
   "levelDetail": {
     "nivel": "B1-B2",
-    "puntaje": 3.51,
+    "puntaje": 3.53,
     "senales": {
-      "vocabulario": 3.34,
+      "vocabulario": 3.41,
       "dialogos": 3.53,
-      "temas": 3.71
+      "temas": 3.59
     },
     "vocabulario": {
       "distribucion": {
-        "A1": 13.7,
-        "A2": 15.5,
-        "B1": 16.1,
-        "B2": 32.3,
-        "C1": 10.2,
-        "C2": 12.1
+        "A1": 13.2,
+        "A2": 12.8,
+        "B1": 14.4,
+        "B2": 36.6,
+        "C1": 9.2,
+        "C2": 13.8
       },
-      "densidad": 6.7
+      "densidad": 6.3
     },
     "dialogos": {
       "cobertura95": 3.28,
       "ppm": 174.7
     },
     "temas": [
-      "militar y policial"
+      "militar y policial",
+      "crimen, drogas y calle"
     ],
     "rango": [
       "B1",
@@ -63,6 +64,21 @@
         "name": "Too Close to See It",
         "still_path": "https://image.tmdb.org/t/p/w500/wIqlraRAqpeXOKFOFrhFaqv8hYN.jpg",
         "overview": "Mientras confronta una traición, Lucky deja de lado su rencor ante una persecución mortal."
+      },
+      "S01E05": {
+        "name": "Are We Bad People?",
+        "still_path": "https://image.tmdb.org/t/p/w500/77ERj6ODOyWtQaHoZt3VW9xSHu8.jpg",
+        "overview": "Mientras huye de nuevo, Lucky hace un descubrimiento muy lucrativo. La agente Rand traza un plan."
+      },
+      "S01E06": {
+        "name": "Wherever You Go, There You Are",
+        "still_path": "https://image.tmdb.org/t/p/w500/ipUpVlpqI7tsDc37Lc3AOM6Bbef.jpg",
+        "overview": "Lucky debe enfrentar su pasado mientras planea su futuro."
+      },
+      "S01E07": {
+        "name": "All Good Things",
+        "still_path": "https://image.tmdb.org/t/p/w500/bpoGItVaTVUAl3HonErpJwZ65m0.jpg",
+        "overview": "Todo está en juego mientras Lucky encara una confrontación explosiva."
       }
     }
   },
@@ -887,9 +903,546 @@
       "count": 32,
       "dialogues": 623,
       "duration": 40
+    },
+    {
+      "code": "S01E05",
+      "name": "Lucky (Episode 5)",
+      "level": "B1-B2",
+      "levelDetail": {
+        "nivel": "B1-B2",
+        "puntaje": 3.61,
+        "senales": {
+          "vocabulario": 3.4,
+          "dialogos": 3.95,
+          "temas": 3.9
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 14.1,
+            "A2": 14.1,
+            "B1": 6.1,
+            "B2": 32.9,
+            "C1": 9.4,
+            "C2": 23.5
+          },
+          "densidad": 4.4
+        },
+        "dialogos": {
+          "cobertura95": 3.86,
+          "ppm": 162.1
+        },
+        "temas": [
+          "médica y de salud"
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "We got it up to 80",
+          "translation": "llegamos a 80"
+        },
+        {
+          "word": "You catch the people she was after? (pregunta parcialmente no literal)",
+          "translation": "¿Ya atraparon a las personas que ella buscaba?"
+        },
+        {
+          "word": "Rile (someone) up",
+          "translation": "molestar, enojar"
+        },
+        {
+          "word": "It's on the house (expresión en bares)",
+          "translation": "es por cuenta de la casa"
+        },
+        {
+          "word": "Bellman (alusivo a un empleado en hoteles)",
+          "translation": "botones"
+        },
+        {
+          "word": "I pushed him too hard",
+          "translation": "lo presioné demasiado"
+        },
+        {
+          "word": "No good's gonna come out of talking like this (parcialmente no literal)",
+          "translation": "No va a servir de nada hablar así"
+        },
+        {
+          "word": "a warped accounting of sorts",
+          "translation": "una especie de balance distorsionado"
+        },
+        {
+          "word": "You gonna be shooting my piece any more there?",
+          "translation": "¿Vas a seguir disparando mi arma ahí?"
+        },
+        {
+          "word": "We lost all our leads",
+          "translation": "perdimos todos nuestros clientes potenciales"
+        },
+        {
+          "word": "His little nickel-and-dime schemes (frase no literal)",
+          "translation": "sus pequeñas estafas de poca monta"
+        },
+        {
+          "word": "Pledge (sustantivo)",
+          "translation": "promesa, compromiso"
+        },
+        {
+          "word": "Groggy",
+          "translation": "aturdido"
+        },
+        {
+          "word": "Enabler",
+          "translation": "facilitador"
+        },
+        {
+          "word": "We can cowork-relax together",
+          "translation": "Podemos trabajar juntos y relajarnos juntos"
+        },
+        {
+          "word": "She was washing blood off her arm",
+          "translation": "Se estaba lavando la sangre del brazo"
+        },
+        {
+          "word": "One shred of",
+          "translation": "ni una pizca de"
+        },
+        {
+          "word": "Hammer cocks (acotación)",
+          "translation": "se amartilla el martillo"
+        },
+        {
+          "word": "I was just discharged (en contexto carcelario)",
+          "translation": "me acaban de liberar"
+        },
+        {
+          "word": "Neither one of them bode well for me",
+          "translation": "Ninguna de las dos cosas me augura nada bueno"
+        },
+        {
+          "word": "To smoke me out",
+          "translation": "para sacarme de mi escondite"
+        },
+        {
+          "word": "We shouldn't play into her hand (frase no literal)",
+          "translation": "no deberíamos caer en su trampa"
+        }
+      ],
+      "count": 22,
+      "dialogues": 500,
+      "duration": 42
+    },
+    {
+      "code": "S01E06",
+      "name": "Lucky (Episode 6)",
+      "level": "B1-B2",
+      "levelDetail": {
+        "nivel": "B1-B2",
+        "puntaje": 3.56,
+        "senales": {
+          "vocabulario": 3.67,
+          "dialogos": 3.18,
+          "temas": 3.74
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 11.5,
+            "A2": 7.6,
+            "B1": 15.3,
+            "B2": 44.0,
+            "C1": 3.8,
+            "C2": 17.8
+          },
+          "densidad": 7.0
+        },
+        "dialogos": {
+          "cobertura95": 2.78,
+          "ppm": 187.3
+        },
+        "temas": [
+          "legal y judicial"
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "Revivalist",
+          "translation": "revivalista, avivista"
+        },
+        {
+          "word": "They set up shop... big circus tent",
+          "translation": "montaron su negocio... una gran carpa de circo"
+        },
+        {
+          "word": "Once in a while he'd take me along",
+          "translation": "de vez en cuando me llevaba con él"
+        },
+        {
+          "word": "I could already see through this dude's hustle (frase no literal)",
+          "translation": "ya me había dado cuenta de que este tipo estaba tratando de engañarme"
+        },
+        {
+          "word": "By the time it comes down my row (parcielmente no literal)",
+          "translation": "Para cuando llega a mi fila"
+        },
+        {
+          "word": "You couldn't get a broken nickel out of that guy",
+          "translation": "a ese tipo ni un centavo roto se le podía sacar"
+        },
+        {
+          "word": "The cannery",
+          "translation": "la fábrica de conservas"
+        },
+        {
+          "word": "I palm my father's 20",
+          "translation": "Me quedo con el 20 de mi papá"
+        },
+        {
+          "word": "He marches me down to see (parcialmente no literal)",
+          "translation": "me lleva a ver"
+        },
+        {
+          "word": "Chump",
+          "translation": "tonto"
+        },
+        {
+          "word": "My first real haul",
+          "translation": "mi primera captura importante"
+        },
+        {
+          "word": "But your timing",
+          "translation": "pero tu momento"
+        },
+        {
+          "word": "Crypto account checks out",
+          "translation": "la cuenta de criptomonedas está en regla"
+        },
+        {
+          "word": "We're not up to that yet",
+          "translation": "todavía no estamos listos para eso"
+        },
+        {
+          "word": "To lockup",
+          "translation": "a la cárcel"
+        },
+        {
+          "word": "Bluff",
+          "translation": "farol"
+        },
+        {
+          "word": "And think you can come in here and call the shots (parcialmente no literal)",
+          "translation": "y creer que puedes venir aquí y mandar"
+        },
+        {
+          "word": "Like that when you get on stand",
+          "translation": "como cuando te subes al estrado"
+        },
+        {
+          "word": "Wire fraud",
+          "translation": "fraude electrónico"
+        },
+        {
+          "word": "And that's just off the top of my head (frase no literal)",
+          "translation": "y eso es solo lo primero que se me ocurre"
+        },
+        {
+          "word": "Take their bite out of you (parcialmente no literal)",
+          "translation": "te quite una parte de lo que ganas"
+        },
+        {
+          "word": "Force of habit",
+          "translation": "es la fuerza de la costumbre"
+        },
+        {
+          "word": "Convicted felon",
+          "translation": "delincuente condenado, criminal convicto"
+        },
+        {
+          "word": "You went to the justice behind my back again and sprang him",
+          "translation": "te volviste a dirigir al juez a mis espaldas y lo sacaste de la cárcel"
+        },
+        {
+          "word": "To flush her out",
+          "translation": "para sacarla de mi escondite"
+        },
+        {
+          "word": "You really see an endgame here? (pregunta no literal)",
+          "translation": "¿De verdad crees que esto va a terminar así?"
+        },
+        {
+          "word": "Ask (sustantivo)",
+          "translation": "petición"
+        },
+        {
+          "word": "Most people would've caved, taken a lousier deal",
+          "translation": "la mayoría de la gente se habría rendido y habría aceptado un trato peor"
+        },
+        {
+          "word": "We scrounge, we get something good going",
+          "translation": "nos las arreglamos como podemos, y logramos que las cosas salgan bien"
+        },
+        {
+          "word": "All comes tumbling down",
+          "translation": "todo se viene abajo"
+        },
+        {
+          "word": "Come rushing in",
+          "translation": "entrar a toda prisa"
+        },
+        {
+          "word": "You skipped out the rent",
+          "translation": "no pagaste la renta"
+        },
+        {
+          "word": "The ten million dollars that you skimmed from a gangster?",
+          "translation": "¿Los diez millones de dólares que le sacaste a un gánster?"
+        },
+        {
+          "word": "It falls on me to save you",
+          "translation": "me toca a ti salvarte"
+        },
+        {
+          "word": "You were in over your head (frase no literal)",
+          "translation": "te metiste en algo que te superaba"
+        },
+        {
+          "word": "Whittaker was gunning for you",
+          "translation": "Whittaker te tenía en la mira"
+        },
+        {
+          "word": "But Priscilla has been played by you before",
+          "translation": "pero Priscilla ya te ha engañado antes"
+        },
+        {
+          "word": "You two had some catching up to do",
+          "translation": "ustedes dos tenían mucho de qué hablar"
+        },
+        {
+          "word": "Let's not rehash that here",
+          "translation": "no volvamos a sacar ese tema aquí"
+        },
+        {
+          "word": "You pulled your daughter right back in, huh, John?",
+          "translation": "te llevaste a tu hija de vuelta a casa, ¿no, John?"
+        },
+        {
+          "word": "You're sending her into the lion's den (parcialmente no literal)",
+          "translation": "la estás mandando a la boca del lobo"
+        },
+        {
+          "word": "It's the real deal (frase no literal)",
+          "translation": "es auténtico"
+        },
+        {
+          "word": "Deep-seated hate comes from a lifetime of being pushed aside by mom",
+          "translation": "el odio arraigado proviene de toda una vida en la que mi mamá me ha dejado de lado"
+        },
+        {
+          "word": "Commodity",
+          "translation": "mercancía"
+        },
+        {
+          "word": "dull",
+          "translation": "aburrido"
+        },
+        {
+          "word": "Lesser men",
+          "translation": "hombres de menor calibre"
+        },
+        {
+          "word": "he was out of his depth with you (frase no literal)",
+          "translation": "el no estaba a la altura contigo"
+        },
+        {
+          "word": "You thought you were out not that long ago",
+          "translation": "Pensabas que te habías ido hace poco."
+        },
+        {
+          "word": "Blusters (acotación)",
+          "translation": "bramidos"
+        },
+        {
+          "word": "We've got a show wallet loaded up for the transaction",
+          "translation": "Tenemos una cartera de demostración lista para la transacción"
+        },
+        {
+          "word": "Get the lay of the land (frase no literal)",
+          "translation": "para ver cómo está el lugar"
+        },
+        {
+          "word": "Checking in (expresión en comunicaciones)",
+          "translation": "reportándome"
+        },
+        {
+          "word": "Stay put (expresión)",
+          "translation": "no se muevan"
+        }
+      ],
+      "count": 53,
+      "dialogues": 754,
+      "duration": 49
+    },
+    {
+      "code": "S01E07",
+      "name": "Lucky (Episode 7)",
+      "level": "B1-B2",
+      "levelDetail": {
+        "nivel": "B1-B2",
+        "puntaje": 3.51,
+        "senales": {
+          "vocabulario": 3.46,
+          "dialogos": 3.52,
+          "temas": 3.72
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 12.5,
+            "A2": 6.2,
+            "B1": 9.4,
+            "B2": 50.0,
+            "C1": 12.5,
+            "C2": 9.4
+          },
+          "densidad": 5.5
+        },
+        "dialogos": {
+          "cobertura95": 3.43,
+          "ppm": 162.2
+        },
+        "temas": []
+      },
+      "vocabulary": [
+        {
+          "word": "But we've run a bunch just like it (frase no literal)",
+          "translation": "pero ya hemos hecho un montón de eventos como ese"
+        },
+        {
+          "word": "They're wired to help",
+          "translation": "están programados para ayudar"
+        },
+        {
+          "word": "Is she wired up?",
+          "translation": "¿Lleva micrófono oculto?"
+        },
+        {
+          "word": "Let me walk you through this (frase no literal)",
+          "translation": "déjame explicarte esto paso a paso"
+        },
+        {
+          "word": "She's probably gone over a lot of this with you already (frase no literal)",
+          "translation": "probablemente ya te haya explicado gran parte de esto"
+        },
+        {
+          "word": "Clear line of sight to you (forma no literal)",
+          "translation": "Tengo una vista despejada hacia ti"
+        },
+        {
+          "word": "Disembodied",
+          "translation": "sin cuerpo"
+        },
+        {
+          "word": "Cave (verbo no literal)",
+          "translation": "ceder"
+        },
+        {
+          "word": "Your boy was in the mix (parcialmente no literal)",
+          "translation": "tu chico estaba en el meollo de la acción"
+        },
+        {
+          "word": "About how it all shook out (parcialmente no literal)",
+          "translation": "acerca de cómo se desarrollaron las cosas"
+        },
+        {
+          "word": "My father beat every last bit of it out of me",
+          "translation": "mi papá me sacó hasta la última gota de eso a golpes"
+        },
+        {
+          "word": "You knew how I stood on that (parcialmente no literal)",
+          "translation": "ya sabías cuál era mi postura al respecto"
+        },
+        {
+          "word": "She's gonna blow the whole thing up",
+          "translation": "va a arruinarlo todo"
+        },
+        {
+          "word": "Shred",
+          "translation": "pizca, resto"
+        },
+        {
+          "word": "A two-bit hustler",
+          "translation": "un estafador de poca monta"
+        },
+        {
+          "word": "Slipped my mind (expresión)",
+          "translation": "se me había olvidado"
+        },
+        {
+          "word": "Cut (someone) open",
+          "translation": "abrir a alguien"
+        },
+        {
+          "word": "Woefully unprepared",
+          "translation": "totalmente desprevenido"
+        },
+        {
+          "word": "Your money is as good as gone",
+          "translation": "tu dinero ya está prácticamente perdido"
+        },
+        {
+          "word": "She still thinks she's calling the shots",
+          "translation": "ella sigue creyendo que es ella quien toma las decisiones"
+        },
+        {
+          "word": "I just wrote my own ticket (frase no literal)",
+          "translation": "simplemente me la busqué"
+        },
+        {
+          "word": "Let's get a move on",
+          "translation": "vamos, apurémonos"
+        },
+        {
+          "word": "You had a good thing going (parcialmente no literal)",
+          "translation": "tenías algo bueno entre manos"
+        },
+        {
+          "word": "Got a mouth on you (traducción aproximada)",
+          "translation": "eres muy bocazas"
+        },
+        {
+          "word": "It was one hell of a bluff",
+          "translation": "fue un farol de los grandes"
+        },
+        {
+          "word": "You bagged Whittaker and a high-level FBI mole",
+          "translation": "atrapaste a Whittaker y a un informante de alto nivel del FBI"
+        },
+        {
+          "word": "So you were strapped to me",
+          "translation": "para que estuvieras atado a mí"
+        },
+        {
+          "word": "Braid (verbo)",
+          "translation": "trenzar"
+        },
+        {
+          "word": "Tangles",
+          "translation": "enredos"
+        },
+        {
+          "word": "Pull (something) out",
+          "translation": "sacar algo"
+        },
+        {
+          "word": "Moody",
+          "translation": "melancólico"
+        },
+        {
+          "word": "And get our rooms comped",
+          "translation": "y que nos regalen las habitaciones"
+        }
+      ],
+      "count": 32,
+      "dialogues": 579,
+      "duration": 45
     }
   ],
-  "count": 168,
-  "dialogues": 2525,
-  "duration": 182
+  "count": 275,
+  "dialogues": 4358,
+  "duration": 318
 }

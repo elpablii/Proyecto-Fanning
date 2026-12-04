@@ -5,6 +5,7 @@ Implementa al pie de la letra:
   - Metodología/Criterio de conteo de palabras y frases.txt
 Si cambia un criterio, se cambia aquí y en el txt correspondiente.
 """
+import os
 import re
 import unicodedata
 from collections import defaultdict
@@ -16,10 +17,46 @@ def normalizar(texto):
     return re.sub(r'[^a-z0-9]+', ' ', t).strip()
 
 
-def leer_lineas(ruta_pdf):
+EXTENSIONES = ('.pdf', '.docx', '.srt', '.txt')  # lo que se puede usar como vocabulario o diálogos
+
+
+def leer_lineas(ruta):
+    """Renglones de un PDF, un Word (.docx) o un texto (.srt, .txt)."""
+    ext = os.path.splitext(ruta)[1].lower()
+    if ext == '.docx':
+        return _lineas_docx(ruta)
+    if ext in ('.srt', '.txt'):
+        with open(ruta, encoding='utf-8-sig', errors='replace') as f:
+            return f.read().splitlines()
     import fitz  # PyMuPDF
-    with fitz.open(ruta_pdf) as doc:
+    with fitz.open(ruta) as doc:
         return ''.join(p.get_text() for p in doc).split('\n')
+
+
+def _lineas_docx(ruta):
+    """Un renglón por párrafo de Word (sin instalar nada: un .docx es un zip con XML)."""
+    import zipfile
+    from xml.etree import ElementTree as ET
+    w = '{http://schemas.openxmlformats.org/wordprocessingml/2006/main}'
+    with zipfile.ZipFile(ruta) as z:
+        raiz = ET.fromstring(z.read('word/document.xml'))
+    renglones = []
+    for p in raiz.iter(w + 'p'):
+        texto = ''
+        for el in p.iter():
+            if el.tag == w + 't':
+                texto += el.text or ''
+            elif el.tag == w + 'tab':
+                texto += ' '
+            elif el.tag in (w + 'br', w + 'cr'):
+                texto += '\n'
+        renglones += texto.split('\n')
+    return renglones
+
+
+def es_archivo_de_texto(nombre):
+    """True si se puede leer como vocabulario o diálogos (no los temporales de Word, '~$…')."""
+    return nombre.lower().endswith(EXTENSIONES) and not os.path.basename(nombre).startswith('~$')
 
 
 def clave_episodio(temporada, episodio, especial=False):
@@ -237,14 +274,19 @@ def _numero(clave):
     return int(clave[-2:])
 
 
-def leer_vocabulario(lineas, nombre_archivo=''):
+def leer_vocabulario(lineas, nombre_archivo='', parrafos=None):
     """Devuelve (entradas, avisos).
 
     entradas: lista de dicts {'episodio', 'word', 'translation'} en el orden del PDF.
     - El título y los subtítulos de episodio no cuentan (puntos 3 y 5.2).
     - Una entrada puede ocupar varios renglones (punto 2), incluido el caso de
       la frase partida antes de los ':' (renglón siguiente en minúscula con ':').
+    - parrafos=True (un Word): cada renglón es un párrafo entero, así que todo renglón con ':'
+      es una entrada nueva aunque empiece en minúscula ("trog: troglodita"). Si no se indica,
+      se deduce del nombre del archivo (.docx).
     """
+    if parrafos is None:
+        parrafos = nombre_archivo.lower().endswith('.docx')
     i = _saltar_titulo(lineas, TITULO_VOCAB)
     esperados = episodios_de_nombre(nombre_archivo)
     puntero = 0
@@ -286,6 +328,10 @@ def leer_vocabulario(lineas, nombre_archivo=''):
             cabecera = s
             ultimo_sin_dos_puntos = None
             continue
+        if parrafos and ':' in s:
+            entradas.append([episodio, [s]])
+            ultimo_sin_dos_puntos = None
+            continue
         if ':' in s and s[0].islower() and ultimo_sin_dos_puntos is not None:
             # Punto 2, caso especial: el renglón anterior era el comienzo de esta entrada.
             comienzo = entradas[ultimo_sin_dos_puntos][1].pop()
@@ -299,6 +345,8 @@ def leer_vocabulario(lineas, nombre_archivo=''):
             if not entradas:
                 avisos.append(f'renglón antes de la primera entrada: "{s[:60]}"')
                 continue
+            if parrafos:
+                avisos.append(f'párrafo sin ":" (se une a la entrada anterior; ¿faltan los dos puntos?): "{s[:60]}"')
             entradas[-1][1].append(s)
             ultimo_sin_dos_puntos = len(entradas) - 1 if ':' not in s else None
 

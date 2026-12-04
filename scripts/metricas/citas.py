@@ -19,8 +19,8 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import fichas as F  # noqa: E402
-from conteo import contar_dialogos, leer_lineas  # noqa: E402
-from rutas import DATA, absoluta  # noqa: E402
+from conteo import contar_dialogos  # noqa: E402
+from rutas import DATA  # noqa: E402
 
 
 def plano(texto):
@@ -34,7 +34,7 @@ def subtitulos(ficha):
     for d in ficha['pdfs'].get('dialogos', []):
         ruta = F.ruta_dialogo(d)
         m = re.search(r'Season\s*(\d+)', ruta, re.I)
-        r = contar_dialogos(leer_lineas(absoluta(ruta)), es_serie=ficha['tipo'] == 'serie',
+        r = contar_dialogos(F.lineas_dialogo(d), es_serie=ficha['tipo'] == 'serie',
                             temporada=int(m.group(1)) if m else 1, episodio_fijo=F.episodio_fijo(d), con_textos=True)
         salida += [(s[0], s[1], s[3]) for s in r['subtitulos']]
     return salida

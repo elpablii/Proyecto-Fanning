@@ -22,8 +22,10 @@ Una ficha por película o serie, con todo lo que se edita a mano:
   "color": "#e0479e",                      # opcional: el color de la ficha; si no está, sale del póster (colores.py)
   "pdfs": {
     "vocabulario": ["Vocabularios/2024/…pdf"],
-    "dialogos": ["Diálogos/…pdf", {"ruta": "Diálogos/…pdf", "episodio": "SP01"}]
-  },
+    "dialogos": ["Diálogos/…pdf", {"ruta": "Diálogos/…pdf", "episodio": "SP01"},
+                 {"ruta": "Diálogos/…srt", "subtitulos": [1, 1241]}]
+  },                                       # también sirven .docx (vocabulario) y .srt (diálogos);
+                                           # "subtitulos" toma solo esos subtítulos del archivo (por su número)
   "episodios": {                           # solo series; la clave es el código del episodio
     "S01E01": {"nombre": "S01E01 - Pilot", "analisis": "", "duracion": 22,
                "titulo": "Pilot", "foto": "https://…", "sinopsis": "…",
@@ -108,6 +110,48 @@ def episodio_fijo(d):
     return None if isinstance(d, str) else d.get('episodio')
 
 
+def tramo(d):
+    """[desde, hasta]: los subtítulos (por su número en el SRT) que usa la ficha, si toma solo una parte
+    del archivo (un juego con todo el walkthrough en un SRT, repartido en partes). None = el archivo entero."""
+    return None if isinstance(d, str) else d.get('subtitulos')
+
+
+def recortar_subtitulos(lineas, desde, hasta):
+    """Los renglones de los subtítulos numerados desde..hasta (inclusive), según su número de orden."""
+    from conteo import INDICE, TIEMPO
+    inicio = fin = None
+    for k, s in enumerate(lineas):
+        s = s.strip()
+        if not INDICE.match(s):
+            continue
+        siguiente = next((x.strip() for x in lineas[k + 1:k + 4] if x.strip()), '')
+        if not TIEMPO.match(siguiente):
+            continue
+        n = int(s)
+        if inicio is None and n >= desde:
+            if n != desde:
+                break
+            inicio = k
+        elif inicio is not None and n > hasta:
+            fin = k
+            break
+    if inicio is None:
+        raise ValueError(f'no tiene el subtítulo número {desde}')
+    return lineas[inicio:fin]
+
+
+def lineas_dialogo(d):
+    """Renglones del archivo de diálogos de una entrada de "pdfs.dialogos" (solo su tramo, si tiene)."""
+    from conteo import leer_lineas
+    lineas = leer_lineas(absoluta(ruta_dialogo(d)))
+    t = tramo(d)
+    return recortar_subtitulos(lineas, *t) if t else lineas
+
+
+def _tramo_valido(t):
+    return (isinstance(t, list) and len(t) == 2 and all(isinstance(x, int) for x in t) and 1 <= t[0] <= t[1])
+
+
 def ordenar(ficha):
     salida = {k: ficha[k] for k in ORDEN if k in ficha}
     salida.update({k: v for k, v in ficha.items() if k not in salida})
@@ -147,6 +191,9 @@ def validar(ficha, archivo):
     for r in pdfs.get('vocabulario', []) + [ruta_dialogo(d) for d in pdfs.get('dialogos', [])]:
         if not os.path.exists(absoluta(r)):
             errores.append(f'{t}: no existe el PDF "{r}". Corrige la ruta o quítalo de la ficha.')
+    for d in pdfs.get('dialogos', []):
+        if tramo(d) is not None and not _tramo_valido(tramo(d)):
+            errores.append(f'{t}: "subtitulos" de "{ruta_dialogo(d)}" debe ser [desde, hasta], por ejemplo [1, 1241].')
     for k in ficha.get('episodios') or {}:
         if not re.fullmatch(r'S\d{2}E\d{2}|SP\d{2}', k):
             errores.append(f'{t}: el episodio "{k}" debe tener el formato S01E01 (o SP01 para especiales).')
@@ -207,13 +254,21 @@ def cargar(estricto=True):
             errores.append(f'{nombre} y {vistos[t]} tienen el mismo título "{t}".')
         vistos[t] = nombre
         fichas.append(ficha)
-    usados = {}
+    usados = {}  # ruta -> [(título, tramo)]
     for f in fichas:
         pdfs = f.get('pdfs') or {}
-        for r in pdfs.get('vocabulario', []) + [ruta_dialogo(d) for d in pdfs.get('dialogos', [])]:
-            if r in usados and usados[r] != f['titulo']:
-                errores.append(f'El PDF "{r}" está en dos fichas: "{usados[r]}" y "{f["titulo"]}".')
-            usados[r] = f['titulo']
+        for d in pdfs.get('vocabulario', []) + pdfs.get('dialogos', []):
+            r, t = ruta_dialogo(d), tramo(d)
+            for otro, t2 in usados.get(r, []):
+                if otro == f['titulo']:
+                    continue
+                if t and t2 and _tramo_valido(t) and _tramo_valido(t2):
+                    if t[0] <= t2[1] and t2[0] <= t[1]:
+                        errores.append(f'"{r}": los subtítulos {t[0]}-{t[1]} de "{f["titulo"]}" se cruzan con '
+                                       f'los {t2[0]}-{t2[1]} de "{otro}".')
+                else:
+                    errores.append(f'El PDF "{r}" está en dos fichas: "{otro}" y "{f["titulo"]}".')
+            usados.setdefault(r, []).append((f['titulo'], t))
     # Cada ítem de la línea de tiempo apunta a una ficha: "Título" o {"texto": "…", "titulo": "Título"}
     for tanda in cargar_tandas():
         for item in tanda.get('items', []):

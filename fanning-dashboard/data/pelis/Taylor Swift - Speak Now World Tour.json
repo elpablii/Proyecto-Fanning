@@ -1,0 +1,326 @@
+{
+  "title": "Taylor Swift - Speak Now World Tour",
+  "level": "B1",
+  "levelDetail": {
+    "nivel": "B1",
+    "puntaje": 3.02,
+    "senales": {
+      "vocabulario": 3.32,
+      "dialogos": 1.95,
+      "temas": 3.62
+    },
+    "vocabulario": {
+      "distribucion": {
+        "A1": 11.6,
+        "A2": 11.6,
+        "B1": 14.5,
+        "B2": 39.1,
+        "C1": 11.6,
+        "C2": 11.6
+      },
+      "densidad": 5.2
+    },
+    "dialogos": {
+      "cobertura95": 2.44,
+      "ppm": 115.9
+    },
+    "temas": [
+      "musical"
+    ]
+  },
+  "englishAnalysis": "",
+  "tmdb": {
+    "overview": "Recorded during her Speak Now World Tour in 2011, this live recording collects 18 performances from the country-pop starlet, including almost all songs from her 2010 studio album \"Speak Now\".",
+    "photos": [
+      "https://image.tmdb.org/t/p/w780/p6x39a2HlANd6jEcRIG3qWUUIWD.jpg",
+      "https://image.tmdb.org/t/p/w780/68W3Qn9A53EC59FL8eV81a7klFU.jpg",
+      "https://image.tmdb.org/t/p/w780/ySo3DQtA43ByR9Zn4kNH1g5gYf5.jpg",
+      "https://image.tmdb.org/t/p/w780/bE45IGFjddGtHJV9fYZDMaInMei.jpg",
+      "https://image.tmdb.org/t/p/w780/aGy3bir4dVcKmWy1UyEvT5mFvn7.jpg",
+      "https://image.tmdb.org/t/p/w780/tJawyLidwo4d8bWnT4g6FfPaOYZ.jpg"
+    ]
+  },
+  "posterUrl": "https://image.tmdb.org/t/p/w500/wUd3OJoHSIykvA5HlMlP8nnLkAl.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/p6x39a2HlANd6jEcRIG3qWUUIWD.jpg",
+  "vocabulary": [
+    {
+      "word": "speak out",
+      "translation": "alzar la voz"
+    },
+    {
+      "word": "Like a full on rainstorm",
+      "translation": "Como una tormenta en toda regla"
+    },
+    {
+      "word": "the kind of reckless",
+      "translation": "el tipo de persona imprudente"
+    },
+    {
+      "word": "And lead me up the staircase",
+      "translation": "y llévame por la escalera"
+    },
+    {
+      "word": "Of a careless man's careful daughter",
+      "translation": "De la hija cuidadosa de un hombre descuidado"
+    },
+    {
+      "word": "Flash forward (verbo)",
+      "translation": "dar un salto en el tiempo"
+    },
+    {
+      "word": "Everything was slipping right out of our hands",
+      "translation": "Todo se nos estaba escapando de las manos"
+    },
+    {
+      "word": "Run out (no alusivo a agotar algo)",
+      "translation": "salir corriendo"
+    },
+    {
+      "word": "Braced myself for the goodbye",
+      "translation": "me preparé para la despedida"
+    },
+    {
+      "word": "who came all laid up over there",
+      "translation": "que vinieron y están todos tirados por allá"
+    },
+    {
+      "word": "Miscommunications lead to fall out (frase no literal)",
+      "translation": "Los malentendidos provocan desavenencias/desencuentros"
+    },
+    {
+      "word": "When it all broke down",
+      "translation": "Cuando todo se vino abajo"
+    },
+    {
+      "word": "Hold the pride",
+      "translation": "mantener el orgullo"
+    },
+    {
+      "word": "Lay (something) down",
+      "translation": "dejar de lado algo"
+    },
+    {
+      "word": "I was riding shotgun (frase no literal)",
+      "translation": "Iba en el asiento del copiloto"
+    },
+    {
+      "word": "He's got a one-hand feel (frase no literal)",
+      "translation": "Tiene un toque especial con una sola mano"
+    },
+    {
+      "word": "The slamming screen door",
+      "translation": "la puerta de malla que se cierra de golpe"
+    },
+    {
+      "word": "I was walking up the front porch steps after",
+      "translation": "Estaba subiendo los escalones del porche delantero después de"
+    },
+    {
+      "word": "or been trampled on",
+      "translation": "o había sido pisoteado"
+    },
+    {
+      "word": "You have knocked me off my feet (frase no literal)",
+      "translation": "Me has dejado sin palabras"
+    },
+    {
+      "word": "You pickin' on the weaker man",
+      "translation": "Te estás metiendo con el más débil"
+    },
+    {
+      "word": "You with your switching sides",
+      "translation": "tú con lo de cambiar bando"
+    },
+    {
+      "word": "Your wildfire lies (parcialmente no literal)",
+      "translation": "tus mentiras descaradas"
+    },
+    {
+      "word": "You got pushed around",
+      "translation": "te trataron mal"
+    },
+    {
+      "word": "Rumbling (no alusivo a estruendos)",
+      "translation": "divagando, despotricando"
+    },
+    {
+      "word": "Make it alright",
+      "translation": "arreglarlo"
+    },
+    {
+      "word": "Creep into",
+      "translation": "colarse"
+    },
+    {
+      "word": "Maybe this is wishful thinking",
+      "translation": "Quizás esto sea solo una ilusión"
+    },
+    {
+      "word": "Mindless dreaming",
+      "translation": "sueños sin sentido"
+    },
+    {
+      "word": "She came along, got him along",
+      "translation": "Ella se unió a él y lo animó a seguir adelante"
+    },
+    {
+      "word": "I think her ever present frown is a little troubling",
+      "translation": "Creo que su ceño fruncido constante es un poco preocupante"
+    },
+    {
+      "word": "Or push people down",
+      "translation": "o pisotear a los demás"
+    },
+    {
+      "word": "Roll the eyes",
+      "translation": "poner los ojos en blanco"
+    },
+    {
+      "word": "Can't take it back (frase no literal)",
+      "translation": "ya no hay vuelta atrás"
+    },
+    {
+      "word": "Who should be rudely barging in",
+      "translation": "quién debería interrumpir sin miramientos"
+    },
+    {
+      "word": "And her snotty little family all dressed in pastells",
+      "translation": "Y su pequeña familia presumida, toda vestida de colores pastel"
+    },
+    {
+      "word": "Pastry",
+      "translation": "pastel"
+    },
+    {
+      "word": "Bride-to-be",
+      "translation": "futura esposa"
+    },
+    {
+      "word": "Somethin' bout the way",
+      "translation": "Hay algo en la forma en que"
+    },
+    {
+      "word": "Get caught up",
+      "translation": "dejarse llevar"
+    },
+    {
+      "word": "Absent mindedly",
+      "translation": "distraídamente"
+    },
+    {
+      "word": "Hopeless romantics",
+      "translation": "románticos empedernidos"
+    },
+    {
+      "word": "I ran off the plane",
+      "translation": "salir corriendo del avión (literal), bajar corriendo del avión (no literal)"
+    },
+    {
+      "word": "You pull me in",
+      "translation": "me atraes hacia ti"
+    },
+    {
+      "word": "Plain ol' Jane",
+      "translation": "La sencilla Jane"
+    },
+    {
+      "word": "The wind sweep you off your feet (frase no literal)",
+      "translation": "Que el viento te haga perder el equilibrio"
+    },
+    {
+      "word": "Blow the mind (verbo)",
+      "translation": "dejar boquiabierto, sorprender muchísimo"
+    },
+    {
+      "word": "stick up for",
+      "translation": "defender, dar la cara"
+    },
+    {
+      "word": "Freeze dried romance",
+      "translation": "Romance liofilizado"
+    },
+    {
+      "word": "Go off about",
+      "translation": "enojarse por"
+    },
+    {
+      "word": "I might get on the phone (parcialmente no literal)",
+      "translation": "Quizás llame por teléfono"
+    },
+    {
+      "word": "Take (something) away",
+      "translation": "quitar"
+    },
+    {
+      "word": "To be messed with",
+      "translation": "para meterse con"
+    },
+    {
+      "word": "run dry (verbo frasal no literal)",
+      "translation": "dejar sin nada"
+    },
+    {
+      "word": "Because you burned them out",
+      "translation": "porque tú los agotaste"
+    },
+    {
+      "word": "Counter all your quick remarks",
+      "translation": "Responde a todos tus comentarios rápidos"
+    },
+    {
+      "word": "The lingering question",
+      "translation": "La pregunta que no dejaba de rondarme la cabeza"
+    },
+    {
+      "word": "Something keeps me holding on",
+      "translation": "Hay algo que me hace seguir adelante"
+    },
+    {
+      "word": "Our very first headlining tour",
+      "translation": "Nuestra primera gira principal"
+    },
+    {
+      "word": "Crash through",
+      "translation": "derribar, atravesar"
+    },
+    {
+      "word": "In the sidelines",
+      "translation": "al margen"
+    },
+    {
+      "word": "We held them up for our town (parcialmente no literal)",
+      "translation": "Los defendimos por nuestro pueblo"
+    },
+    {
+      "word": "Hold on to spinning around (frase no literal)",
+      "translation": "No te des por vencido"
+    },
+    {
+      "word": "All the candlelight",
+      "translation": "toda la luz de las velas"
+    },
+    {
+      "word": "I can't help but notice that",
+      "translation": "No puedo evitar darme cuenta de que"
+    },
+    {
+      "word": "this is a very sparkly, glittery crowds tonight",
+      "translation": "esta noche el público está muy brillante y lleno de purpurina"
+    },
+    {
+      "word": "Take it in (expresión)",
+      "translation": "asimílalo"
+    },
+    {
+      "word": "We'll make it out of this mess",
+      "translation": "Vamos a salir de este lío"
+    },
+    {
+      "word": "Pull out",
+      "translation": "sacar"
+    }
+  ],
+  "count": 69,
+  "dialogues": 1328,
+  "duration": 129
+}

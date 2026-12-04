@@ -7,6 +7,8 @@ Recetas para el día a día: COMANDOS.md.
   python fanning.py realeza agregar "Nombre" --reina [--rango supremo|platonico]
   python fanning.py cita "Nombre" "texto exacto" --titulo "Título"
   python fanning.py asignar "Diálogos/…/archivo.pdf" "Título"   PDF a una ficha (y lo recuerda en alias.txt)
+  python fanning.py asignar "Diálogos/…/juego.srt" "Título" --subtitulos 1-1241   parte de un SRT
+  python fanning.py renombrar "Título" "Título nuevo"   cambia el título (también en tandas, citas y alias)
   python fanning.py buscar "Título"                candidatos de TMDB (id) para una ficha
   python fanning.py ciclo 2028 --nombre "Fase …" --descripcion "…"
   python fanning.py agrupar juntar|separar "Palabra" "traducción 1" "traducción 2"
@@ -212,7 +214,12 @@ def cmd_cita(args):
 
 
 def cmd_asignar(args):
-    E.asignar_pdf(args.pdf, args.titulo, args.episodio)
+    E.asignar_pdf(args.pdf, args.titulo, args.episodio, args.subtitulos)
+    print('\nPara verlo en la página: python fanning.py subir')
+
+
+def cmd_renombrar(args):
+    E.renombrar(args.titulo, args.nuevo)
     print('\nPara verlo en la página: python fanning.py subir')
 
 
@@ -493,12 +500,19 @@ def main():
     p.add_argument('pdf')
     p.add_argument('titulo')
     p.add_argument('--episodio', help='código del episodio si el PDF es uno solo (por ejemplo SP01)')
+    p.add_argument('--subtitulos', metavar='DESDE-HASTA',
+                   help='solo esos subtítulos de un .srt (por ejemplo 1-1241): un juego repartido en partes')
     p.set_defaults(fn=cmd_asignar)
 
     p = sub.add_parser('buscar', help='candidatos de TMDB (id) para un título')
     p.add_argument('titulo')
     p.add_argument('--serie', action='store_true', help='si no hay ficha: buscar series primero')
     p.set_defaults(fn=cmd_buscar)
+
+    p = sub.add_parser('renombrar', help='cambia el título de una ficha (y en tandas, citas y alias)')
+    p.add_argument('titulo')
+    p.add_argument('nuevo')
+    p.set_defaults(fn=cmd_renombrar)
 
     p = sub.add_parser('clave', help='guarda la clave de TMDB en .env.local y revisa que funcione')
     p.add_argument('clave', nargs='?', help='la "Clave de la API" de themoviedb.org (sin ella: revisa la actual)')

@@ -31,7 +31,8 @@
   },
   "pdfs": {
     "vocabulario": [
-      "Vocabularios/2027/Palabras desconocidas de The Great (S01EP1-2) (lista definitiva).pdf"
+      "Vocabularios/2027/Palabras desconocidas de The Great (S01EP1-2) (lista definitiva).pdf",
+      "Vocabularios/2027/Palabras desconocidas de The Great (S01EP3-4).docx"
     ],
     "dialogos": [
       "Diálogos/Diálogos Series/Dialogues from The Great to improve the vocabulary in English (Season 1).pdf"
@@ -51,6 +52,20 @@
       "foto": "https://image.tmdb.org/t/p/w500/1jkWbcAnRWiYS2jt0MJMfWUSjit.jpg",
       "sinopsis": "Catalina da sus primeros pasos para dar un golpe de estado. Siguiendo el consejo de Marial, intenta seducir y reclutar al Conde Orlo, el intelectual de palacio. Resulta un desastre. Sin embargo, después de ver el trato brutal de Pedro a los nobles locales y su falta de voluntad para escuchar, decide unirse al golpe de Catalina.",
       "duracion": 55
+    },
+    "S01E03": {
+      "nombre": "The Great (Episode 3)",
+      "titulo": "And You Sir, Are No Peter the Great",
+      "foto": "https://image.tmdb.org/t/p/w500/dDlflyx1Ue1c32K4yiKuaaWwWf7.jpg",
+      "sinopsis": "Catalina, Orlo y Marial continúan con su plan de dar un golpe de estado. Intentaran reclutar para su causa a un general militar que no se le ve muy feliz, Velementov, durante las celebraciones que tendrán lugar en palacio en honor al difunto padre de Pedro, Pedro el Grande. Pedro, al percatarse de la infelicidad de Catalina en la corte decide regalarle un amante estéril, Leo. Ella duda al principio, pero Leo se las arregla para encandilarla.",
+      "duracion": 51
+    },
+    "S01E04": {
+      "nombre": "The Great (Episode 4)",
+      "titulo": "Moscow Mule",
+      "foto": "https://image.tmdb.org/t/p/w500/zeg8CbHdTb13tgz3Pso5m5iO3Hr.jpg",
+      "sinopsis": "Catalina intenta tomar las riendas de su reputación en la corte y de su relación con Leo, lo que la va a distraer del plan de golpe de estado. Entretanto, el influyente patriarca de la iglesia muere y deberá ser elegido uno nuevo. Orlo ve la oportunidad de influir en Pedro sobre la decisión, y Archie moverá sus hilos.",
+      "duracion": 52
     }
   }
 }

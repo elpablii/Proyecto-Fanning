@@ -14,7 +14,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from conteo import contar_dialogos  # noqa: E402
+from conteo import contar_dialogos, leer_lineas  # noqa: E402
 from rutas import absoluta  # noqa: E402
 
 
@@ -25,10 +25,13 @@ def main():
     ap.add_argument('--temporada', type=int, default=1)
     args = ap.parse_args()
 
-    import fitz
     ruta = args.pdf if os.path.isabs(args.pdf) else absoluta(args.pdf.replace('\\', '/'))
-    with fitz.open(ruta) as doc:
-        textos = [p.get_text() for p in doc]
+    if ruta.lower().endswith('.pdf'):
+        import fitz
+        with fitz.open(ruta) as doc:
+            textos = [p.get_text() for p in doc]
+    else:  # .srt o .txt: todo es una sola "página"
+        textos = ['\n'.join(leer_lineas(ruta))]
     lineas = ''.join(textos).split('\n')
     pagina_de = []  # número de página de cada línea
     for n, t in enumerate(textos, 1):

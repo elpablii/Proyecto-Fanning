@@ -1,32 +1,30 @@
 {
   "title": "The Amazing Digital Circus",
-  "level": "C1",
+  "level": "B2-C1",
   "levelDetail": {
-    "nivel": "C1",
-    "puntaje": 4.69,
+    "nivel": "B2-C1",
+    "puntaje": 4.43,
     "senales": {
-      "vocabulario": 4.68,
+      "vocabulario": 4.38,
       "dialogos": 4.63,
-      "temas": 4.59
+      "temas": 4.33
     },
     "vocabulario": {
       "distribucion": {
-        "A1": 3.1,
-        "A2": 4.1,
-        "B1": 12.1,
-        "B2": 29.1,
-        "C1": 14.0,
-        "C2": 37.5
+        "A1": 7.6,
+        "A2": 5.3,
+        "B1": 10.6,
+        "B2": 30.0,
+        "C1": 15.8,
+        "C2": 30.6
       },
-      "densidad": 8.3
+      "densidad": 8.0
     },
     "dialogos": {
       "cobertura95": 4.68,
       "ppm": 150.8
     },
-    "temas": [
-      "musical"
-    ],
+    "temas": [],
     "rango": [
       "B2",
       "C1"
@@ -68,6 +66,26 @@
         "name": "Untitled",
         "still_path": "https://image.tmdb.org/t/p/w500/p7QToZAtIUrGtR8AfK1Yrt7MiDc.jpg",
         "overview": "Caine usa las ideas de la caja de sugerencias y guía a la pandilla a través de una serie de aventuras. Pomni está en una posición de poder."
+      },
+      "S01E06": {
+        "name": "They All Get Guns",
+        "still_path": "https://image.tmdb.org/t/p/w500/r3kfaqbwDrhYYG690ix529MJDeE.jpg",
+        "overview": "Caine prepara al grupo para un juego brutal, en el que deben trabajar en parejas para buscar armas y sobrevivir a tres «muertes» para ganar."
+      },
+      "S01E07": {
+        "name": "Beach Episode",
+        "still_path": "https://image.tmdb.org/t/p/w500/nzFQHkaIEKSlwRpFaZIad5wC9uu.jpg",
+        "overview": "La pandilla va a la playa para disfrutar del sol, pero unas inquietantes revelaciones comienzan a revelar grietas en el circo de Caine."
+      },
+      "S01E08": {
+        "name": "hjsakldfhl",
+        "still_path": "https://image.tmdb.org/t/p/w500/qOB3Ke3h3wqqNV6frzzdjzYRIzI.jpg",
+        "overview": "In the aftermath of Caine's latest adventure, the ringmaster's sanity starts to falter..."
+      },
+      "S01E09": {
+        "name": "Remember",
+        "still_path": "https://image.tmdb.org/t/p/w500/hb3mkbH7mlPgXfr430EkLvAof4E.jpg",
+        "overview": "As their reality unravels, the cast uncovers the truth behind the Digital Circus and its history."
       }
     }
   },
@@ -1080,9 +1098,981 @@
       "count": 44,
       "dialogues": 534,
       "duration": 26
+    },
+    {
+      "code": "S01E06",
+      "name": "The Amazing Digital Circus (Episode 6)",
+      "level": "B2",
+      "levelDetail": {
+        "nivel": "B2",
+        "puntaje": 4.14,
+        "senales": {
+          "vocabulario": 4.04,
+          "dialogos": 4.51,
+          "temas": 3.91
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 17.6,
+            "A2": 7.0,
+            "B1": 5.3,
+            "B2": 32.2,
+            "C1": 12.3,
+            "C2": 25.5
+          },
+          "densidad": 8.7
+        },
+        "dialogos": {
+          "cobertura95": 4.55,
+          "ppm": 151.6
+        },
+        "temas": []
+      },
+      "vocabulary": [
+        {
+          "word": "Glitzy",
+          "translation": "llamativo"
+        },
+        {
+          "word": "Making good use of your parts gimmick (frase no literal)",
+          "translation": "Aprovechando bien tu truco de las piezas"
+        },
+        {
+          "word": "creepy",
+          "translation": "espeluznante"
+        },
+        {
+          "word": "The snap-summon thing",
+          "translation": "lo de la invocación instantánea"
+        },
+        {
+          "word": "to showcase your guys' strengths",
+          "translation": "para mostrar las fortalezas de tu equipo"
+        },
+        {
+          "word": "And me no likey",
+          "translation": "y a mi no me gusta"
+        },
+        {
+          "word": "Intense warbling music",
+          "translation": "música con trinos intensos"
+        },
+        {
+          "word": "snap, shwing (acotación)",
+          "translation": "Chasquido, silbido"
+        },
+        {
+          "word": "convoulted",
+          "translation": "enrevesado, complicado"
+        },
+        {
+          "word": "Rewound audio warbling (acotación)",
+          "translation": "Sonido de rebobinado con trinos"
+        },
+        {
+          "word": "Dizzying",
+          "translation": "vertiginoso"
+        },
+        {
+          "word": "aimless",
+          "translation": "sin rumbo"
+        },
+        {
+          "word": "to figure the teams out",
+          "translation": "para entender cómo funcionan los equipos"
+        },
+        {
+          "word": "Once that's up, it's a free-for-all (parcialmente no literal)",
+          "translation": "Una vez que eso termine, será un todos contra todos"
+        },
+        {
+          "word": "saddy",
+          "translation": "triste"
+        },
+        {
+          "word": "Laid-back",
+          "translation": "relajado"
+        },
+        {
+          "word": "Do you wanna hold onto this during today's game?",
+          "translation": "¿Quieres quedarte con esto durante el partido de hoy?"
+        },
+        {
+          "word": "champs",
+          "translation": "campeones"
+        },
+        {
+          "word": "Musical sting",
+          "translation": "fragmento/efecto musical"
+        },
+        {
+          "word": "shimmering",
+          "translation": "resplandor"
+        },
+        {
+          "word": "Ya little devil (expresión)",
+          "translation": "ay diablito"
+        },
+        {
+          "word": "I've got just the thing!",
+          "translation": "¡Tengo justo lo que necesitas!"
+        },
+        {
+          "word": "I'll really be doing much of the killing (frase no literal)",
+          "translation": "De verdad que yo seré quien mate a la mayoría"
+        },
+        {
+          "word": "Taking this moral high ground",
+          "translation": "adoptar esta postura moralista"
+        },
+        {
+          "word": "Hold onto",
+          "translation": "conservar algo"
+        },
+        {
+          "word": "She gets torn up every other adventure",
+          "translation": "Cada dos aventuras la dejan hecha pedazos"
+        },
+        {
+          "word": "work off",
+          "translation": "quitarse de encima"
+        },
+        {
+          "word": "You can pretty much do whatever you want",
+          "translation": "Puedes hacer prácticamente lo que quieras"
+        },
+        {
+          "word": "Just let loose",
+          "translation": "Simplemente déjate llevar"
+        },
+        {
+          "word": "Those other fools better watch their tails (parcialmente no literal)",
+          "translation": "es mejor que esos otros tontos se cuiden las espaldas"
+        },
+        {
+          "word": "shell clatters (acotación)",
+          "translation": "ruido de proyectiles"
+        },
+        {
+          "word": "Rapid gunfire (acotación)",
+          "translation": "ráfaga de disparos"
+        },
+        {
+          "word": "Punchy music",
+          "translation": "música energética"
+        },
+        {
+          "word": "You missed a spot!",
+          "translation": "¡Te faltó un lugar!"
+        },
+        {
+          "word": "But I got him down to one life",
+          "translation": "Pero logré que le quedara solo una vida"
+        },
+        {
+          "word": "But I got us down to one",
+          "translation": "pero logré que nos quedáramos con un solo"
+        },
+        {
+          "word": "How'd you let her take a life off you?",
+          "translation": "¿Cómo dejaste que te quitara una vida?"
+        },
+        {
+          "word": "gimmick",
+          "translation": "tontería, artimaña, truco"
+        },
+        {
+          "word": "Pods",
+          "translation": "vainas"
+        },
+        {
+          "word": "Makes my skin crawl",
+          "translation": "me pone los pelos de punta"
+        },
+        {
+          "word": "pomegranates",
+          "translation": "granadas"
+        },
+        {
+          "word": "Yelps goofily (acotación)",
+          "translation": "grita con tontería"
+        },
+        {
+          "word": "Punchy",
+          "translation": "contundente, energético"
+        },
+        {
+          "word": "flicks",
+          "translation": "chispas"
+        },
+        {
+          "word": "whizzing (acotación)",
+          "translation": "silbido"
+        },
+        {
+          "word": "Pomni could be such a sharpshooter",
+          "translation": "Pomni podría ser una tiradora de primera"
+        },
+        {
+          "word": "Push (someone) away",
+          "translation": "alejar a alguien"
+        },
+        {
+          "word": "We're drifting further apart",
+          "translation": "Nos estamos alejando cada vez más el uno del otro"
+        },
+        {
+          "word": "Outlook (no alusivo a Microsoft)",
+          "translation": "perspectiva"
+        },
+        {
+          "word": "How have you been around for so long?",
+          "translation": "¿Cómo es que llevas tanto tiempo en esto?"
+        },
+        {
+          "word": "Breathtaking",
+          "translation": "impresionante"
+        },
+        {
+          "word": "Stylish",
+          "translation": "elegante, con estilo"
+        },
+        {
+          "word": "Rousing rendition",
+          "translation": "interpretación emocionante"
+        },
+        {
+          "word": "On the flip side (no literal)",
+          "translation": "al otro lado"
+        },
+        {
+          "word": "Not looking forward to (no literal)",
+          "translation": "no me dan ganas de"
+        },
+        {
+          "word": "I'm just a misunderstood little chicken fetus in an egg that needs to be cracked open",
+          "translation": "Solo soy un pequeño embrión de pollo incomprendido dentro de un huevo que necesita que lo rompan"
+        },
+        {
+          "word": "My playthings",
+          "translation": "mis juguetes"
+        },
+        {
+          "word": "If I led you on (frase no literal)",
+          "translation": "si te di falsas esperanzas"
+        },
+        {
+          "word": "ringing",
+          "translation": "zumbido"
+        },
+        {
+          "word": "Fade in",
+          "translation": "entrar gradualmente"
+        },
+        {
+          "word": "glitched feedback blares (traducción aproximada)",
+          "translation": "se oye un sonido distorsionado"
+        }
+      ],
+      "count": 61,
+      "dialogues": 705,
+      "duration": 34
+    },
+    {
+      "code": "S01E07",
+      "name": "The Amazing Digital Circus (Episode 7)",
+      "level": "B2",
+      "levelDetail": {
+        "nivel": "B2",
+        "puntaje": 3.87,
+        "senales": {
+          "vocabulario": 3.82,
+          "dialogos": 4.02,
+          "temas": 3.84
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 18.8,
+            "A2": 4.7,
+            "B1": 9.4,
+            "B2": 28.2,
+            "C1": 18.8,
+            "C2": 20.2
+          },
+          "densidad": 7.4
+        },
+        "dialogos": {
+          "cobertura95": 3.9,
+          "ppm": 164.9
+        },
+        "temas": []
+      },
+      "vocabulary": [
+        {
+          "word": "Don't be a narc (no alusivo a los narcos)",
+          "translation": "No seas soplón"
+        },
+        {
+          "word": "My little rubber baby buggy bumpers",
+          "translation": "mis pequeños protectores de goma para carriolas"
+        },
+        {
+          "word": "My signature casserole",
+          "translation": "my cazuela estrella"
+        },
+        {
+          "word": "Sunken",
+          "translation": "hundido"
+        },
+        {
+          "word": "Plunder (verbo)",
+          "translation": "saquear, robar"
+        },
+        {
+          "word": "Run (someone) over",
+          "translation": "atropellar"
+        },
+        {
+          "word": "Steam holler",
+          "translation": "apisonadora"
+        },
+        {
+          "word": "Anywhere you losers won't yap my ear off",
+          "translation": "en cualquier lugar donde ustedes, perdedores, no me estén dando la lata"
+        },
+        {
+          "word": "Eerie scuttling (acotación)",
+          "translation": "ruido inquietante de pasos rápidos"
+        },
+        {
+          "word": "Door latch",
+          "translation": "cerrojo de la puerta"
+        },
+        {
+          "word": "If Caine catches on",
+          "translation": "si Caine se da cuenta"
+        },
+        {
+          "word": "Keyhole",
+          "translation": "cerradura"
+        },
+        {
+          "word": "We can fill him in later",
+          "translation": "Ya lo pondremos al tanto más tarde"
+        },
+        {
+          "word": "The higher ups",
+          "translation": "los altos mandos"
+        },
+        {
+          "word": "They began forcibly hooking my fellow coworkers up to the computer in special stasis pods",
+          "translation": "empezaron a conectar a la fuerza a mis compañeros de trabajo a la computadora en cápsulas especiales de estasis"
+        },
+        {
+          "word": "Shoot (someone) down",
+          "translation": "rechazar a alguien"
+        },
+        {
+          "word": "stumble into",
+          "translation": "toparse con"
+        },
+        {
+          "word": "But he's just as much of a prisoner as you are",
+          "translation": "Pero él es tan prisionero como tú"
+        },
+        {
+          "word": "Just get to the meat (frase no literal)",
+          "translation": "ve al grano"
+        },
+        {
+          "word": "And forcibly awaken",
+          "translation": "Y despertar a la fuerza"
+        },
+        {
+          "word": "Hooked up",
+          "translation": "conectado"
+        },
+        {
+          "word": "Tell (someone) apart (verbo frasal no literal)",
+          "translation": "distinguir"
+        },
+        {
+          "word": "Musical sting",
+          "translation": "efecto/fragmento musical"
+        },
+        {
+          "word": "After we've loaded up on digital nutrients",
+          "translation": "Después de habernos llenado de nutrientes digitales"
+        },
+        {
+          "word": "Freeze up",
+          "translation": "quedar paralizado"
+        },
+        {
+          "word": "cedar",
+          "translation": "cedro"
+        },
+        {
+          "word": "dial-up tones",
+          "translation": "tonos de conexión"
+        },
+        {
+          "word": "Squelching (acotación no literal)",
+          "translation": "chirrido, chisporroteo"
+        },
+        {
+          "word": "I trust him the most out of everybody",
+          "translation": "De todos, en él es en quien más confío"
+        },
+        {
+          "word": "Too bad they cut me off (frase no literal)",
+          "translation": "qué lástima que me hayan cortado"
+        },
+        {
+          "word": "Takeaway",
+          "translation": "conclusión"
+        },
+        {
+          "word": "ringmaster",
+          "translation": "maestro de ceremonias"
+        },
+        {
+          "word": "Just to get him into the right headspace",
+          "translation": "Solo para que se ponga en el estado de ánimo adecuado"
+        },
+        {
+          "word": "I stopped him from checking up on us",
+          "translation": "le impedí que viniera a ver cómo estábamos"
+        },
+        {
+          "word": "It will be somewhat dim",
+          "translation": "estará un poco oscuro"
+        },
+        {
+          "word": "If this whole thing gets messed up because of you (parcialmente no literal)",
+          "translation": "Si todo esto se echa a perder por tu culpa"
+        },
+        {
+          "word": "Just how we went over it",
+          "translation": "Tal como lo habíamos repasado"
+        },
+        {
+          "word": "Ball me up",
+          "translation": "hazme una bola"
+        },
+        {
+          "word": "I have the right of way in a four-way",
+          "translation": "Tengo el derecho de paso en un cruce de cuatro vías"
+        },
+        {
+          "word": "shimmering",
+          "translation": "brillante, resplandeciente"
+        },
+        {
+          "word": "he's all the way here",
+          "translation": "ya llegó hasta aquí"
+        },
+        {
+          "word": "whistle toots",
+          "translation": "silbidos"
+        },
+        {
+          "word": "My little cattywampus cucumbers",
+          "translation": "Mis pequeños pepinos torcidos"
+        },
+        {
+          "word": "Pesky",
+          "translation": "molesto"
+        }
+      ],
+      "count": 44,
+      "dialogues": 592,
+      "duration": 33
+    },
+    {
+      "code": "S01E08",
+      "name": "The Amazing Digital Circus (Episode 8)",
+      "level": "B2-C1",
+      "levelDetail": {
+        "nivel": "B2-C1",
+        "puntaje": 4.54,
+        "senales": {
+          "vocabulario": 4.58,
+          "dialogos": 4.63,
+          "temas": 4.25
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 3.4,
+            "A2": 6.9,
+            "B1": 10.3,
+            "B2": 41.2,
+            "C1": 17.2,
+            "C2": 21.1
+          },
+          "densidad": 10.2
+        },
+        "dialogos": {
+          "cobertura95": 4.79,
+          "ppm": 142.1
+        },
+        "temas": []
+      },
+      "vocabulary": [
+        {
+          "word": "Warble (verbo)",
+          "translation": "trinar. gorjear"
+        },
+        {
+          "word": "How are you holding up? (pregunta no literal)",
+          "translation": "¿Cómo te va?"
+        },
+        {
+          "word": "I'm so sorry I roped you into this",
+          "translation": "lamento mucho haberte metido en esto"
+        },
+        {
+          "word": "Cellar",
+          "translation": "bodega, sótano"
+        },
+        {
+          "word": "Mournful",
+          "translation": "triste, melancólico"
+        },
+        {
+          "word": "Don't you even!",
+          "translation": "¡Ni se te ocurra!"
+        },
+        {
+          "word": "Get stranded",
+          "translation": "quedarse varado"
+        },
+        {
+          "word": "We got our hopes up and we were let down (parcialmente no literal)",
+          "translation": "Teníamos muchas esperanzas y nos decepcionaron"
+        },
+        {
+          "word": "Despair (sustantivo)",
+          "translation": "desesperación"
+        },
+        {
+          "word": "wander off alone",
+          "translation": "ir por ahí solo"
+        },
+        {
+          "word": "I slave over these adventures for them (frase no literal)",
+          "translation": "Me esfuerzo muchísimo en crear estas aventuras para ellos"
+        },
+        {
+          "word": "Unworthy (expresión)",
+          "translation": "indigno, no lo mereces"
+        },
+        {
+          "word": "The lesser",
+          "translation": "el menor"
+        },
+        {
+          "word": "My little fortuitous fruitcakes",
+          "translation": "Mis pequeños pastelitos de frutas fortuitos"
+        },
+        {
+          "word": "A whole wacky world of hijinks",
+          "translation": "Todo un mundo alocado de travesuras"
+        },
+        {
+          "word": "diddly squat",
+          "translation": "absolutamente nada"
+        },
+        {
+          "word": "Maybe I'm not getting through to you",
+          "translation": "Quizás no te estoy haciendo entender lo que quiero decir"
+        },
+        {
+          "word": "Am I getting through?",
+          "translation": "¿Te estoy haciendo entender?"
+        },
+        {
+          "word": "Marquee",
+          "translation": "carpa"
+        },
+        {
+          "word": "Strap on in and take it on the chin (frase no literal)",
+          "translation": "Prepárate y aguanta el golpe"
+        },
+        {
+          "word": "Bliss",
+          "translation": "felicidad"
+        },
+        {
+          "word": "What a shock!",
+          "translation": "¡qué sorpresa!"
+        },
+        {
+          "word": "Not enthused?",
+          "translation": "¿No te entusiasma?"
+        },
+        {
+          "word": "Get a cleanse (verbo)",
+          "translation": "pasar por una limpieza"
+        },
+        {
+          "word": "Prime the brain (verbo)",
+          "translation": "preparar el cerebro"
+        },
+        {
+          "word": "Pick up on",
+          "translation": "darse cuenta de"
+        },
+        {
+          "word": "It was practically spelled out for you!",
+          "translation": "¡Te lo explicaron prácticamente con todo detalle!"
+        },
+        {
+          "word": "I can't take this anymore! (parcialmente no literal)",
+          "translation": "¡Ya no puedo más!"
+        },
+        {
+          "word": "Gotta brainstorm some new ideas",
+          "translation": "Tengo que pensar en algunas ideas nuevas"
+        },
+        {
+          "word": "Shred someone (verbo)",
+          "translation": "hacer pedazos"
+        },
+        {
+          "word": "We should get out of the open a bit (frase no literal)",
+          "translation": "Deberíamos alejarnos un poco de la luz del sol"
+        },
+        {
+          "word": "we should indulge a little",
+          "translation": "deberíamos darnos un pequeño gusto"
+        },
+        {
+          "word": "We can properly gauge about this",
+          "translation": "Podemos evaluar esto adecuadamente"
+        },
+        {
+          "word": "Make (someone) sane (verbo)",
+          "translation": "hacer que recupere la cordura"
+        },
+        {
+          "word": "It's a little hazy",
+          "translation": "está un poco nublado"
+        },
+        {
+          "word": "Pointers",
+          "translation": "consejos"
+        },
+        {
+          "word": "Caine was pretty rough around the edges (frase no literal)",
+          "translation": "Caine era un tipo bastante rudo"
+        },
+        {
+          "word": "I wasn't quite on Scratch's level of thinking outside of the box (frase no literal)",
+          "translation": "No estaba del todo a la altura de Scratch en cuanto a pensar de manera innovadora"
+        },
+        {
+          "word": "Good groundwork",
+          "translation": "buena base"
+        },
+        {
+          "word": "wrap their heads around (verbo no literal)",
+          "translation": "entender, comprender"
+        },
+        {
+          "word": "I'm getting off track (frase no literal)",
+          "translation": "me estoy yendo por las ramas"
+        },
+        {
+          "word": "Fill me in afterwards",
+          "translation": "cuéntame después"
+        },
+        {
+          "word": "conjure (verbo)",
+          "translation": "invocar, conjurar"
+        },
+        {
+          "word": "I could get back in the right headspace",
+          "translation": "Podría volver a tener la mentalidad adecuada"
+        },
+        {
+          "word": "It's missing relatability",
+          "translation": "le falta cercanía"
+        },
+        {
+          "word": "You're right, scrap it (parcialmente no literal)",
+          "translation": "tienes razón, mejor lo descartamos"
+        },
+        {
+          "word": "Squelching (acotación)",
+          "translation": "chirrido"
+        },
+        {
+          "word": "Humans just aren't a relatable sculpting material",
+          "translation": "Los humanos no son precisamente un material con el que sea fácil identificarse a la hora de esculpir"
+        },
+        {
+          "word": "start-up (en informática)",
+          "translation": "arranque, inicio"
+        },
+        {
+          "word": "Get my bearings",
+          "translation": "orientarme"
+        },
+        {
+          "word": "That's the relatability we've been missing",
+          "translation": "Esa es la cercanía que nos ha estado faltando"
+        },
+        {
+          "word": "Onslaught",
+          "translation": "avalancha"
+        },
+        {
+          "word": "I've come to realize that these rapid-pace ideas are a little half-baked (parcialmente no literal)",
+          "translation": "Me he dado cuenta de que estas ideas, surgidas a toda prisa, están un poco a medio desarrollar"
+        },
+        {
+          "word": "Switch up",
+          "translation": "cambiar"
+        },
+        {
+          "word": "We've gotten over our hang-ups",
+          "translation": "Ya hemos superado nuestros complejos"
+        },
+        {
+          "word": "Bait (verbo aparte de atraer)",
+          "translation": "engañar"
+        },
+        {
+          "word": "Stroking your own ego",
+          "translation": "alimentar tu propio ego"
+        },
+        {
+          "word": "I'm gonna put you freaks in your place!",
+          "translation": "¡Voy a ponerlos en su lugar, bichos raros!"
+        },
+        {
+          "word": "electronic feedbaclk crackling",
+          "translation": "crujido de retroalimentación electrónica"
+        }
+      ],
+      "count": 59,
+      "dialogues": 576,
+      "duration": 32
+    },
+    {
+      "code": "S01E09",
+      "name": "The Amazing Digital Circus (Episode 9)",
+      "level": "B2",
+      "levelDetail": {
+        "nivel": "B2",
+        "puntaje": 4.2,
+        "senales": {
+          "vocabulario": 4.0,
+          "dialogos": 4.65,
+          "temas": 4.28
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 9.7,
+            "A2": 7.3,
+            "B1": 12.1,
+            "B2": 17.0,
+            "C1": 24.3,
+            "C2": 29.6
+          },
+          "densidad": 5.4
+        },
+        "dialogos": {
+          "cobertura95": 4.75,
+          "ppm": 146.9
+        },
+        "temas": []
+      },
+      "vocabulary": [
+        {
+          "word": "Undo (sustantivo)",
+          "translation": "opción de deshacer"
+        },
+        {
+          "word": "Uplift (verbo)",
+          "translation": "animar"
+        },
+        {
+          "word": "Play out (verbo frasal no literal)",
+          "translation": "desarrollar"
+        },
+        {
+          "word": "I was a nervous wreck",
+          "translation": "estaba muy nerviosa"
+        },
+        {
+          "word": "But they'll come around (parcialmente no literal)",
+          "translation": "Pero ya se les pasará"
+        },
+        {
+          "word": "I wish I'd pried a little more (parcialmente no literal)",
+          "translation": "Ojalá hubiera indagado un poco más"
+        },
+        {
+          "word": "Put some gusto into it",
+          "translation": "pónle un poco de entusiasmo"
+        },
+        {
+          "word": "a mourning of death",
+          "translation": "un duelo por la muerte"
+        },
+        {
+          "word": "Wearing something all gender-freaky",
+          "translation": "Llevando algo que rompa con los estereotipos de género"
+        },
+        {
+          "word": "Nostalgic music warbling (acotación parcialmente no literal)",
+          "translation": "se escucha una melodía nostálgica"
+        },
+        {
+          "word": "when you play it put in extremes (frase no literal)",
+          "translation": "cuando lo llevas al extremo"
+        },
+        {
+          "word": "killing off the comic relief character?",
+          "translation": "¿matar al personaje que aporta el toque de humor?"
+        },
+        {
+          "word": "What a freakin' drag! (traducción aproximada)",
+          "translation": "Qué rollo, ¡maldita sea!"
+        },
+        {
+          "word": "Levity",
+          "translation": "sentido del humor"
+        },
+        {
+          "word": "Now, scram, you're messing up my game",
+          "translation": "Ya, lárgate, me estás estropeando el juego"
+        },
+        {
+          "word": "Quit prying",
+          "translation": "dejar de entrometerse"
+        },
+        {
+          "word": "I'm just mad it was you instead of me",
+          "translation": "Simplemente me molesta que hayas sido tú y no yo"
+        },
+        {
+          "word": "Get (someone) to open up",
+          "translation": "hacer abrir (a alguien en lo sentimental)"
+        },
+        {
+          "word": "Lash out",
+          "translation": "enojarse, perder los estribos"
+        },
+        {
+          "word": "I was just kind of fed up with it",
+          "translation": "Simplemente ya estaba un poco harto de eso"
+        },
+        {
+          "word": "I thought would get her of my back",
+          "translation": "Pensé que así me dejaría en paz"
+        },
+        {
+          "word": "Get off on (someone)",
+          "translation": "enojarse con alguien"
+        },
+        {
+          "word": "I pushed her off me",
+          "translation": "la aparté de mi"
+        },
+        {
+          "word": "Overshare (verbo)",
+          "translation": "compartir más de la cuenta"
+        },
+        {
+          "word": "Pry (verbo)",
+          "translation": "entrometerse"
+        },
+        {
+          "word": "That corny backstory out of a Hallmark movie?",
+          "translation": "¿Esa historia de fondo tan cursi, como sacada de una película de Hallmark?"
+        },
+        {
+          "word": "warbling (acotación aparte de gorjeo)",
+          "translation": "trino, chirrido, gorgoteo"
+        },
+        {
+          "word": "rub (verbo aparte de frotar)",
+          "translation": "restregar"
+        },
+        {
+          "word": "subdue (verbo)",
+          "translation": "apagar, atenuar"
+        },
+        {
+          "word": "How are you holding up?",
+          "translation": "¿Cómo te va?"
+        },
+        {
+          "word": "invigorating sting (acotación con traducción aproximada)",
+          "translation": "picada revitalizante, picadura estimulante"
+        },
+        {
+          "word": "Is their free will not what made them alluring in the first place?",
+          "translation": "¿No fue precisamente su libre albedrío lo que los hizo atractivos en primer lugar?"
+        },
+        {
+          "word": "If I leave them unchecked (frase no literal)",
+          "translation": "Si no les pongo freno"
+        },
+        {
+          "word": "Squelches (acotación con traducción aproximada)",
+          "translation": "ruidos de fondo, chirridos"
+        },
+        {
+          "word": "wistful",
+          "translation": "melancólico"
+        },
+        {
+          "word": "Invigorating",
+          "translation": "estimulante, energizante"
+        },
+        {
+          "word": "You really caused a lot of hell for us (frase no literal)",
+          "translation": "De verdad nos causaste un montón de problemas"
+        },
+        {
+          "word": "excel (verbo)",
+          "translation": "destacarse"
+        },
+        {
+          "word": "After hopping arpund with different jobs",
+          "translation": "Después de ir de un trabajo a otro"
+        },
+        {
+          "word": "they've settled a bit",
+          "translation": "se han establecido un poco"
+        },
+        {
+          "word": "As a hip alternative destination",
+          "translation": "Como un destino alternativo de moda"
+        },
+        {
+          "word": "Room (verbo)",
+          "translation": "compartir habitación"
+        },
+        {
+          "word": "And weirdly enough",
+          "translation": "y por extraño que te parezca"
+        },
+        {
+          "word": "Uplifting music",
+          "translation": "música inspiradora"
+        }
+      ],
+      "count": 44,
+      "dialogues": 817,
+      "duration": 59
     }
   ],
-  "count": 207,
-  "dialogues": 2503,
-  "duration": 127
+  "count": 415,
+  "dialogues": 5193,
+  "duration": 285
 }

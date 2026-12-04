@@ -112,7 +112,8 @@ def procesar_titulo(ficha, avisos):
     pdfs = ficha['pdfs']
     entradas = []  # dicts con episodio, word, translation, anio
     for ruta in pdfs['vocabulario']:
-        ents, av = leer_vocabulario(leer_lineas(absoluta(ruta)), os.path.basename(ruta) if es_serie else '')
+        ents, av = leer_vocabulario(leer_lineas(absoluta(ruta)), os.path.basename(ruta) if es_serie else '',
+                                    parrafos=ruta.lower().endswith('.docx'))
         avisos += [f'{titulo}: {os.path.basename(ruta)}: {a}' for a in av]
         for e in ents:
             e['anio'] = anio_de(ruta)
@@ -126,7 +127,7 @@ def procesar_titulo(ficha, avisos):
     for d in pdfs.get('dialogos', []):
         ruta = F.ruta_dialogo(d)
         m = re.search(r'Season\s*(\d+)', ruta, re.I)
-        r = contar_dialogos(leer_lineas(absoluta(ruta)), es_serie=es_serie, temporada=int(m.group(1)) if m else 1,
+        r = contar_dialogos(F.lineas_dialogo(d), es_serie=es_serie, temporada=int(m.group(1)) if m else 1,
                             episodio_fijo=F.episodio_fijo(d), con_textos=True)
         subtitulos += r['subtitulos']
         if r['sin_tiempos']:

@@ -1,17 +1,17 @@
 {
   "all": {
-    "totalWords": 39148,
-    "uniqueMovies": 210,
-    "totalDialogues": 481947,
+    "totalWords": 40767,
+    "uniqueMovies": 219,
+    "totalDialogues": 502738,
     "topWord": {
       "word": "Creepy",
-      "count": 20,
+      "count": 21,
       "translation": "espeluznante"
     },
     "topList": [
       {
         "word": "Creepy",
-        "count": 20,
+        "count": 21,
         "translation": "espeluznante"
       },
       {
@@ -25,6 +25,11 @@
         "translation": "rascar"
       },
       {
+        "word": "Despair",
+        "count": 15,
+        "translation": "desesperación"
+      },
+      {
         "word": "Yelp (verbo)",
         "count": 14,
         "translation": "quejarse"
@@ -33,11 +38,6 @@
         "word": "Come through",
         "count": 13,
         "translation": "pasar, venir"
-      },
-      {
-        "word": "Despair",
-        "count": 13,
-        "translation": "desesperación"
       },
       {
         "word": "Whoop (verbo)",
@@ -63,7 +63,7 @@
     "movieList": [
       {
         "title": "The Big Bang Theory",
-        "count": 5506,
+        "count": 5621,
         "type": "series",
         "episodes": [
           {
@@ -1193,6 +1193,46 @@
             "dialogues": 488,
             "level": "B2",
             "duration": 21
+          },
+          {
+            "code": "S07E07",
+            "name": "S07E07",
+            "count": 18,
+            "dialogues": 450,
+            "level": "B1",
+            "duration": 20
+          },
+          {
+            "code": "S07E08",
+            "name": "S07E08",
+            "count": 20,
+            "dialogues": 460,
+            "level": "B2",
+            "duration": 20
+          },
+          {
+            "code": "S07E09",
+            "name": "S07E09",
+            "count": 29,
+            "dialogues": 420,
+            "level": "B2",
+            "duration": 19
+          },
+          {
+            "code": "S07E10",
+            "name": "S07E10",
+            "count": 31,
+            "dialogues": 503,
+            "level": "B2",
+            "duration": 19
+          },
+          {
+            "code": "S07E11",
+            "name": "S07E11",
+            "count": 17,
+            "dialogues": 445,
+            "level": "B1",
+            "duration": 21
           }
         ],
         "level": "B2",
@@ -1201,8 +1241,8 @@
           "C1"
         ],
         "rating": "+14",
-        "dialogues": 56845,
-        "duration": 2907,
+        "dialogues": 59123,
+        "duration": 3006,
         "aliases": [],
         "years": [
           "2025",
@@ -2349,6 +2389,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/fmWRWH4CEXzxuMtImHzepWqqfkf.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/l0fIRSyi8QbovnhVYPopF79zGDK.jpg",
         "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
           "Karine Vanasse": [
             "actua"
           ],
@@ -2747,6 +2790,107 @@
         "releaseDate": "2013-12-25"
       },
       {
+        "title": "The Amazing Digital Circus",
+        "count": 415,
+        "type": "series",
+        "episodes": [
+          {
+            "code": "S01E01",
+            "name": "The Amazing Digital Circus (Episode 1)",
+            "count": 36,
+            "dialogues": 471,
+            "level": "C1",
+            "duration": 26
+          },
+          {
+            "code": "S01E02",
+            "name": "The Amazing Digital Circus (Episode 2)",
+            "count": 46,
+            "dialogues": 492,
+            "level": "C1",
+            "duration": 26
+          },
+          {
+            "code": "S01E03",
+            "name": "The Amazing Digital Circus (Episode 3)",
+            "count": 38,
+            "dialogues": 537,
+            "level": "C1",
+            "duration": 25
+          },
+          {
+            "code": "S01E04",
+            "name": "The Amazing Digital Circus (Episode 4)",
+            "count": 43,
+            "dialogues": 469,
+            "level": "B2",
+            "duration": 24
+          },
+          {
+            "code": "S01E05",
+            "name": "The Amazing Digital Circus (Episode 5)",
+            "count": 44,
+            "dialogues": 534,
+            "level": "C1",
+            "duration": 26
+          },
+          {
+            "code": "S01E06",
+            "name": "The Amazing Digital Circus (Episode 6)",
+            "count": 61,
+            "dialogues": 705,
+            "level": "B2",
+            "duration": 34
+          },
+          {
+            "code": "S01E07",
+            "name": "The Amazing Digital Circus (Episode 7)",
+            "count": 44,
+            "dialogues": 592,
+            "level": "B2",
+            "duration": 33
+          },
+          {
+            "code": "S01E08",
+            "name": "The Amazing Digital Circus (Episode 8)",
+            "count": 59,
+            "dialogues": 576,
+            "level": "B2-C1",
+            "duration": 32
+          },
+          {
+            "code": "S01E09",
+            "name": "The Amazing Digital Circus (Episode 9)",
+            "count": 44,
+            "dialogues": 817,
+            "level": "B2",
+            "duration": 59
+          }
+        ],
+        "level": "B2-C1",
+        "levelRange": [
+          "B2",
+          "C1"
+        ],
+        "rating": "+14",
+        "dialogues": 5193,
+        "duration": 285,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/lpfrgfomX8uNFxv4VaEzvJGs9TK.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/vPVdWiLUNQyaGMazyZGVAyRcYBG.jpg",
+        "genres": [
+          "Animación",
+          "Comedia",
+          "Drama",
+          "Ciencia ficción",
+          "Fantasía"
+        ],
+        "releaseDate": "2023-10-13"
+      },
+      {
         "title": "Margo's Got Money Troubles",
         "count": 394,
         "type": "series",
@@ -2850,6 +2994,70 @@
           "Comedia"
         ],
         "releaseDate": "2026-04-14"
+      },
+      {
+        "title": "The Great",
+        "count": 393,
+        "type": "series",
+        "episodes": [
+          {
+            "code": "S01E01",
+            "name": "The Great (Episode 1)",
+            "count": 82,
+            "dialogues": 879,
+            "level": "B2-C1",
+            "duration": 52
+          },
+          {
+            "code": "S01E02",
+            "name": "The Great (Episode 2)",
+            "count": 105,
+            "dialogues": 1007,
+            "level": "B2-C1",
+            "duration": 55
+          },
+          {
+            "code": "S01E03",
+            "name": "The Great (Episode 3)",
+            "count": 94,
+            "dialogues": 922,
+            "level": "B2",
+            "duration": 51
+          },
+          {
+            "code": "S01E04",
+            "name": "The Great (Episode 4)",
+            "count": 112,
+            "dialogues": 957,
+            "level": "B2",
+            "duration": 52
+          }
+        ],
+        "level": "B2-C1",
+        "levelRange": [
+          "B2",
+          "B2-C1"
+        ],
+        "rating": "+18",
+        "dialogues": 3765,
+        "duration": 210,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/tpz9UQ3hUwYufNcKWVW00FCjWyc.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/2K84O2cr0jRH7ROeeHJ3zbTR8Uf.jpg",
+        "realeza": {
+          "Elle Fanning": [
+            "actua",
+            "produce"
+          ]
+        },
+        "genres": [
+          "Drama",
+          "Comedia"
+        ],
+        "releaseDate": "2020-05-15"
       },
       {
         "title": "Taylor Swift The Eras Tour Film",
@@ -3116,7 +3324,8 @@
         "aliases": [],
         "years": [
           "2027"
-        ]
+        ],
+        "posterUrl": "/posters/gta-san-andreas.jpg"
       },
       {
         "title": "Aves de Presa",
@@ -3342,6 +3551,94 @@
         "releaseDate": "2016-08-03"
       },
       {
+        "title": "Lucky",
+        "count": 275,
+        "type": "series",
+        "episodes": [
+          {
+            "code": "S01E01",
+            "name": "Lucky (Episode 1)",
+            "count": 40,
+            "dialogues": 556,
+            "level": "B1-B2",
+            "duration": 48
+          },
+          {
+            "code": "S01E02",
+            "name": "Lucky (Episode 2)",
+            "count": 54,
+            "dialogues": 704,
+            "level": "B1-B2",
+            "duration": 48
+          },
+          {
+            "code": "S01E03",
+            "name": "Lucky (Episode 3)",
+            "count": 42,
+            "dialogues": 642,
+            "level": "B1-B2",
+            "duration": 46
+          },
+          {
+            "code": "S01E04",
+            "name": "Lucky (Episode 4)",
+            "count": 32,
+            "dialogues": 623,
+            "level": "B1",
+            "duration": 40
+          },
+          {
+            "code": "S01E05",
+            "name": "Lucky (Episode 5)",
+            "count": 22,
+            "dialogues": 500,
+            "level": "B1-B2",
+            "duration": 42
+          },
+          {
+            "code": "S01E06",
+            "name": "Lucky (Episode 6)",
+            "count": 53,
+            "dialogues": 754,
+            "level": "B1-B2",
+            "duration": 49
+          },
+          {
+            "code": "S01E07",
+            "name": "Lucky (Episode 7)",
+            "count": 32,
+            "dialogues": 579,
+            "level": "B1-B2",
+            "duration": 45
+          }
+        ],
+        "level": "B1-B2",
+        "levelRange": [
+          "B1",
+          "B1-B2"
+        ],
+        "rating": "+18",
+        "dialogues": 4358,
+        "duration": 318,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/xsrkiXg8EuNNtbPtbmvCxg95gK7.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg",
+        "realeza": {
+          "Anya Taylor-Joy": [
+            "actua",
+            "produce"
+          ]
+        },
+        "genres": [
+          "Drama",
+          "Crimen"
+        ],
+        "releaseDate": "2026-07-14"
+      },
+      {
         "title": "Focus",
         "count": 268,
         "type": "movie",
@@ -3503,6 +3800,9 @@
           "Elle Fanning": [
             "actua",
             "produce"
+          ],
+          "Michael Mosley": [
+            "actua"
           ]
         },
         "genres": [
@@ -3679,6 +3979,32 @@
           "Suspenso"
         ],
         "releaseDate": "2019-07-24"
+      },
+      {
+        "title": "GTA San Andreas Part I (In the Beginning - The Green Sabre)",
+        "count": 251,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "GTA San Andreas Part I (In the Beginning - The Green Sabre)",
+            "count": 251,
+            "dialogues": 1241,
+            "level": "B2",
+            "duration": 223
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1241,
+        "duration": 223,
+        "aliases": [
+          "Grand Theft Auto San Andreas Definitive Edition 100% Longplay Walkthrough with Subtitles (1440p) [English] [DownloadYoutubeSubtitles.com]"
+        ],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "/posters/gta-san-andreas.jpg"
       },
       {
         "title": "Rango",
@@ -4254,75 +4580,6 @@
         "releaseDate": "2020-01-31"
       },
       {
-        "title": "The Amazing Digital Circus",
-        "count": 207,
-        "type": "series",
-        "episodes": [
-          {
-            "code": "S01E01",
-            "name": "The Amazing Digital Circus (Episode 1)",
-            "count": 36,
-            "dialogues": 471,
-            "level": "C1",
-            "duration": 26
-          },
-          {
-            "code": "S01E02",
-            "name": "The Amazing Digital Circus (Episode 2)",
-            "count": 46,
-            "dialogues": 492,
-            "level": "C1",
-            "duration": 26
-          },
-          {
-            "code": "S01E03",
-            "name": "The Amazing Digital Circus (Episode 3)",
-            "count": 38,
-            "dialogues": 537,
-            "level": "C1",
-            "duration": 25
-          },
-          {
-            "code": "S01E04",
-            "name": "The Amazing Digital Circus (Episode 4)",
-            "count": 43,
-            "dialogues": 469,
-            "level": "B2",
-            "duration": 24
-          },
-          {
-            "code": "S01E05",
-            "name": "The Amazing Digital Circus (Episode 5)",
-            "count": 44,
-            "dialogues": 534,
-            "level": "C1",
-            "duration": 26
-          }
-        ],
-        "level": "C1",
-        "levelRange": [
-          "B2",
-          "C1"
-        ],
-        "rating": "+14",
-        "dialogues": 2503,
-        "duration": 127,
-        "aliases": [],
-        "years": [
-          "2027"
-        ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/lpfrgfomX8uNFxv4VaEzvJGs9TK.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/original/vPVdWiLUNQyaGMazyZGVAyRcYBG.jpg",
-        "genres": [
-          "Animación",
-          "Comedia",
-          "Drama",
-          "Ciencia ficción",
-          "Fantasía"
-        ],
-        "releaseDate": "2023-10-13"
-      },
-      {
         "title": "A Complete Unknown",
         "count": 205,
         "type": "movie",
@@ -4529,6 +4786,32 @@
         "releaseDate": "1976-12-03"
       },
       {
+        "title": "GTA San Andreas Part II (Badlands - Puncture Wounds)",
+        "count": 191,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "GTA San Andreas Part II (Badlands - Puncture Wounds)",
+            "count": 191,
+            "dialogues": 1247,
+            "level": "B2",
+            "duration": 517
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1247,
+        "duration": 517,
+        "aliases": [
+          "Grand Theft Auto San Andreas Definitive Edition 100% Longplay Walkthrough with Subtitles (1440p) [English] [DownloadYoutubeSubtitles.com]"
+        ],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "/posters/gta-san-andreas.jpg"
+      },
+      {
         "title": "Love Actually",
         "count": 191,
         "type": "movie",
@@ -4597,54 +4880,6 @@
           "Familia"
         ],
         "releaseDate": "2006-06-08"
-      },
-      {
-        "title": "The Great",
-        "count": 187,
-        "type": "series",
-        "episodes": [
-          {
-            "code": "S01E01",
-            "name": "The Great (Episode 1)",
-            "count": 82,
-            "dialogues": 879,
-            "level": "B2-C1",
-            "duration": 52
-          },
-          {
-            "code": "S01E02",
-            "name": "The Great (Episode 2)",
-            "count": 105,
-            "dialogues": 1007,
-            "level": "B2-C1",
-            "duration": 55
-          }
-        ],
-        "level": "B2-C1",
-        "levelRange": [
-          "B2-C1",
-          "B2-C1"
-        ],
-        "rating": "+18",
-        "dialogues": 1886,
-        "duration": 107,
-        "aliases": [],
-        "years": [
-          "2027"
-        ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/tpz9UQ3hUwYufNcKWVW00FCjWyc.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/original/2K84O2cr0jRH7ROeeHJ3zbTR8Uf.jpg",
-        "realeza": {
-          "Elle Fanning": [
-            "actua",
-            "produce"
-          ]
-        },
-        "genres": [
-          "Drama",
-          "Comedia"
-        ],
-        "releaseDate": "2020-05-15"
       },
       {
         "title": "Whiskey Tango Foxtrot",
@@ -5006,70 +5241,6 @@
           "Terror"
         ],
         "releaseDate": "2022-11-17"
-      },
-      {
-        "title": "Lucky",
-        "count": 168,
-        "type": "series",
-        "episodes": [
-          {
-            "code": "S01E01",
-            "name": "Lucky (Episode 1)",
-            "count": 40,
-            "dialogues": 556,
-            "level": "B1-B2",
-            "duration": 48
-          },
-          {
-            "code": "S01E02",
-            "name": "Lucky (Episode 2)",
-            "count": 54,
-            "dialogues": 704,
-            "level": "B1-B2",
-            "duration": 48
-          },
-          {
-            "code": "S01E03",
-            "name": "Lucky (Episode 3)",
-            "count": 42,
-            "dialogues": 642,
-            "level": "B1-B2",
-            "duration": 46
-          },
-          {
-            "code": "S01E04",
-            "name": "Lucky (Episode 4)",
-            "count": 32,
-            "dialogues": 623,
-            "level": "B1",
-            "duration": 40
-          }
-        ],
-        "level": "B1-B2",
-        "levelRange": [
-          "B1",
-          "B1-B2"
-        ],
-        "rating": "+18",
-        "dialogues": 2525,
-        "duration": 182,
-        "aliases": [],
-        "years": [
-          "2027"
-        ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/xsrkiXg8EuNNtbPtbmvCxg95gK7.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/original/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg",
-        "realeza": {
-          "Anya Taylor-Joy": [
-            "actua",
-            "produce"
-          ]
-        },
-        "genres": [
-          "Drama",
-          "Crimen"
-        ],
-        "releaseDate": "2026-07-14"
       },
       {
         "title": "Schindler's List",
@@ -6675,6 +6846,42 @@
         "releaseDate": "2026-02-16"
       },
       {
+        "title": "Mack & Rita",
+        "count": 110,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Mack & Rita",
+            "count": 110,
+            "dialogues": 2151,
+            "level": "B2",
+            "duration": 95
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+14",
+        "dialogues": 2151,
+        "duration": 95,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/rhJDDzGZitrGpW3ELmFhdCEFx9g.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/wVxXFz8VLmUts2dpJ0rK38Mi4Qv.jpg",
+        "realeza": {
+          "Elizabeth Lail": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Comedia",
+          "Fantasía",
+          "Drama"
+        ],
+        "releaseDate": "2022-08-12"
+      },
+      {
         "title": "Monsters Inc",
         "count": 110,
         "type": "movie",
@@ -7096,6 +7303,45 @@
           "Bélica"
         ],
         "releaseDate": "2015-03-12"
+      },
+      {
+        "title": "Assassination Nation",
+        "count": 97,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Assassination Nation",
+            "count": 97,
+            "dialogues": 1583,
+            "level": "B2",
+            "duration": 108
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1583,
+        "duration": 108,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/dMg1wPakqPx54yMzm0OuHn1jl42.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/kDlwxlCzJmmJra99LlIwr4o9nbZ.jpg",
+        "realeza": {
+          "Colman Domingo": [
+            "actua"
+          ],
+          "Maude Apatow": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Suspenso",
+          "Terror",
+          "Comedia"
+        ],
+        "releaseDate": "2018-09-21"
       },
       {
         "title": "Tall Girl II",
@@ -8209,6 +8455,54 @@
         "releaseDate": "2022-03-25"
       },
       {
+        "title": "The Twilight Saga IV Breaking Dawn (Part I)",
+        "count": 78,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "The Twilight Saga IV Breaking Dawn (Part I)",
+            "count": 78,
+            "dialogues": 1169,
+            "level": "B2",
+            "duration": 117
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+14",
+        "dialogues": 1169,
+        "duration": 117,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/iPqoeXEfByDN399PQQ42IJHV2kN.jpg",
+        "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
+          "Kristen Stewart": [
+            "actua"
+          ],
+          "Peter Facinelli": [
+            "actua"
+          ],
+          "Robert Pattinson": [
+            "actua"
+          ],
+          "Taylor Lautner": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Aventura",
+          "Fantasía",
+          "Romance"
+        ],
+        "releaseDate": "2011-11-16"
+      },
+      {
         "title": "Ordinary Love",
         "count": 77,
         "type": "movie",
@@ -8767,6 +9061,44 @@
         "releaseDate": "1985-11-21"
       },
       {
+        "title": "Taylor Swift - Speak Now World Tour",
+        "count": 69,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Taylor Swift - Speak Now World Tour",
+            "count": 69,
+            "dialogues": 1328,
+            "level": "B1",
+            "duration": 129
+          }
+        ],
+        "level": "B1",
+        "levelRange": null,
+        "rating": "TE+7",
+        "dialogues": 1328,
+        "duration": 129,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/wUd3OJoHSIykvA5HlMlP8nnLkAl.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/p6x39a2HlANd6jEcRIG3qWUUIWD.jpg",
+        "realeza": {
+          "Taylor Swift": [
+            "aparece",
+            "musica",
+            "produce",
+            "dirige",
+            "equipo"
+          ]
+        },
+        "genres": [
+          "Música"
+        ],
+        "releaseDate": "2011-11-21"
+      },
+      {
         "title": "The Twilight Saga III Eclipse",
         "count": 69,
         "type": "movie",
@@ -8853,6 +9185,40 @@
           "Drama"
         ],
         "releaseDate": "2016-10-27"
+      },
+      {
+        "title": "Stitch! The Movie",
+        "count": 68,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Stitch! The Movie",
+            "count": 68,
+            "dialogues": 1126,
+            "level": "B2-C1",
+            "duration": 63
+          }
+        ],
+        "level": "B2-C1",
+        "levelRange": null,
+        "rating": "TE",
+        "dialogues": 1126,
+        "duration": 63,
+        "aliases": [
+          "Stitch The Movie"
+        ],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/flwMGZcOO80lqsnZ6lIwsKja5N.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/w1SgXiBjpnDICJ4fYw12AY3B5yS.jpg",
+        "genres": [
+          "Animación",
+          "Familia",
+          "Comedia",
+          "Ciencia ficción"
+        ],
+        "releaseDate": "2003-09-10"
       },
       {
         "title": "Thoroughbreds",
@@ -9072,6 +9438,41 @@
           "Suspenso"
         ],
         "releaseDate": "2019-10-24"
+      },
+      {
+        "title": "Made in Italy",
+        "count": 61,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Made in Italy",
+            "count": 61,
+            "dialogues": 1249,
+            "level": "B1-B2",
+            "duration": 94
+          }
+        ],
+        "level": "B1-B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1249,
+        "duration": 94,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/dKjD3DTZjRI3Ipkf7Oz5zAILnwD.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/5nRyaVklxyA9OkxqZaPv1KBRqpd.jpg",
+        "realeza": {
+          "Liam Neeson": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Comedia",
+          "Drama"
+        ],
+        "releaseDate": "2020-07-09"
       },
       {
         "title": "The Secret Life of Bees",
@@ -9414,6 +9815,44 @@
           "Crimen"
         ],
         "releaseDate": "2023-12-01"
+      },
+      {
+        "title": "Seberg",
+        "count": 58,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Seberg",
+            "count": 58,
+            "dialogues": 1017,
+            "level": "B1-B2",
+            "duration": 103
+          }
+        ],
+        "level": "B1-B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1017,
+        "duration": 103,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/kv78WJ2YvWyk3c32sbOGFh64xcs.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/cdMfn0Jr9RGqKkaX9HyR5l1kiYy.jpg",
+        "realeza": {
+          "Kristen Stewart": [
+            "actua"
+          ],
+          "Margaret Qualley": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Suspenso",
+          "Drama"
+        ],
+        "releaseDate": "2019-12-13"
       },
       {
         "title": "Here Are The Young Men",
@@ -10117,7 +10556,7 @@
         "years": [
           "2026"
         ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/uevrKxTF2l2l4FIouz3OICvqfB6.jpg",
+        "posterUrl": "/posters/gta-san-andreas.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/7pCRhEsZsIBB2xLvruOcyHSmpz.jpg",
         "realeza": {
           "Samuel L. Jackson": [
@@ -17074,6 +17513,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/fmWRWH4CEXzxuMtImHzepWqqfkf.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/l0fIRSyi8QbovnhVYPopF79zGDK.jpg",
         "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
           "Karine Vanasse": [
             "actua"
           ],
@@ -17388,6 +17830,9 @@
           "Elle Fanning": [
             "actua",
             "produce"
+          ],
+          "Michael Mosley": [
+            "actua"
           ]
         },
         "genres": [
@@ -19362,7 +19807,7 @@
         "years": [
           "2026"
         ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/uevrKxTF2l2l4FIouz3OICvqfB6.jpg",
+        "posterUrl": "/posters/gta-san-andreas.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/7pCRhEsZsIBB2xLvruOcyHSmpz.jpg",
         "realeza": {
           "Samuel L. Jackson": [
@@ -19517,29 +19962,49 @@
     ]
   },
   "2027": {
-    "totalWords": 6591,
-    "uniqueMovies": 36,
-    "totalDialogues": 96242,
+    "totalWords": 8210,
+    "uniqueMovies": 45,
+    "totalDialogues": 117033,
     "topWord": {
-      "word": "Rumbling",
+      "word": "Creepy",
       "count": 7,
-      "translation": "retumbante"
+      "translation": "espeluznante"
     },
     "topList": [
+      {
+        "word": "Creepy",
+        "count": 7,
+        "translation": "espeluznante"
+      },
       {
         "word": "Rumbling",
         "count": 7,
         "translation": "retumbante"
       },
       {
-        "word": "Creepy",
-        "count": 6,
-        "translation": "espeluznante"
+        "word": "Dull",
+        "count": 5,
+        "translation": "aburrido"
       },
       {
         "word": "Lingonberry",
         "count": 5,
         "translation": "arándano rojo"
+      },
+      {
+        "word": "Beads",
+        "count": 4,
+        "translation": "cuentas"
+      },
+      {
+        "word": "Bliss",
+        "count": 4,
+        "translation": "felicidad"
+      },
+      {
+        "word": "Cellar",
+        "count": 4,
+        "translation": "sótano"
       },
       {
         "word": "Chomp (verbo)",
@@ -19552,35 +20017,15 @@
         "translation": "callejón sin salida"
       },
       {
-        "word": "Fireplace",
+        "word": "Despair",
         "count": 4,
-        "translation": "chimenea"
-      },
-      {
-        "word": "Junkie",
-        "count": 4,
-        "translation": "adicto, drogadicto"
-      },
-      {
-        "word": "Liability",
-        "count": 4,
-        "translation": "carga, problema"
-      },
-      {
-        "word": "Welfare office",
-        "count": 4,
-        "translation": "oficina de asistencia social"
-      },
-      {
-        "word": "Whooping (acotación)",
-        "count": 4,
-        "translation": "gritos"
+        "translation": "desesperación"
       }
     ],
     "movieList": [
       {
         "title": "The Big Bang Theory",
-        "count": 962,
+        "count": 1077,
         "type": "series",
         "episodes": [
           {
@@ -19822,6 +20267,46 @@
             "dialogues": 488,
             "level": "B2",
             "duration": 21
+          },
+          {
+            "code": "S07E07",
+            "name": "S07E07",
+            "count": 18,
+            "dialogues": 450,
+            "level": "B1",
+            "duration": 20
+          },
+          {
+            "code": "S07E08",
+            "name": "S07E08",
+            "count": 20,
+            "dialogues": 460,
+            "level": "B2",
+            "duration": 20
+          },
+          {
+            "code": "S07E09",
+            "name": "S07E09",
+            "count": 29,
+            "dialogues": 420,
+            "level": "B2",
+            "duration": 19
+          },
+          {
+            "code": "S07E10",
+            "name": "S07E10",
+            "count": 31,
+            "dialogues": 503,
+            "level": "B2",
+            "duration": 19
+          },
+          {
+            "code": "S07E11",
+            "name": "S07E11",
+            "count": 17,
+            "dialogues": 445,
+            "level": "B1",
+            "duration": 21
           }
         ],
         "level": "B2",
@@ -19830,8 +20315,8 @@
           "C1"
         ],
         "rating": "+14",
-        "dialogues": 13687,
-        "duration": 616,
+        "dialogues": 15965,
+        "duration": 715,
         "aliases": [],
         "years": [
           "2025",
@@ -20184,6 +20669,107 @@
         "releaseDate": "2010-02-13"
       },
       {
+        "title": "The Amazing Digital Circus",
+        "count": 415,
+        "type": "series",
+        "episodes": [
+          {
+            "code": "S01E01",
+            "name": "The Amazing Digital Circus (Episode 1)",
+            "count": 36,
+            "dialogues": 471,
+            "level": "C1",
+            "duration": 26
+          },
+          {
+            "code": "S01E02",
+            "name": "The Amazing Digital Circus (Episode 2)",
+            "count": 46,
+            "dialogues": 492,
+            "level": "C1",
+            "duration": 26
+          },
+          {
+            "code": "S01E03",
+            "name": "The Amazing Digital Circus (Episode 3)",
+            "count": 38,
+            "dialogues": 537,
+            "level": "C1",
+            "duration": 25
+          },
+          {
+            "code": "S01E04",
+            "name": "The Amazing Digital Circus (Episode 4)",
+            "count": 43,
+            "dialogues": 469,
+            "level": "B2",
+            "duration": 24
+          },
+          {
+            "code": "S01E05",
+            "name": "The Amazing Digital Circus (Episode 5)",
+            "count": 44,
+            "dialogues": 534,
+            "level": "C1",
+            "duration": 26
+          },
+          {
+            "code": "S01E06",
+            "name": "The Amazing Digital Circus (Episode 6)",
+            "count": 61,
+            "dialogues": 705,
+            "level": "B2",
+            "duration": 34
+          },
+          {
+            "code": "S01E07",
+            "name": "The Amazing Digital Circus (Episode 7)",
+            "count": 44,
+            "dialogues": 592,
+            "level": "B2",
+            "duration": 33
+          },
+          {
+            "code": "S01E08",
+            "name": "The Amazing Digital Circus (Episode 8)",
+            "count": 59,
+            "dialogues": 576,
+            "level": "B2-C1",
+            "duration": 32
+          },
+          {
+            "code": "S01E09",
+            "name": "The Amazing Digital Circus (Episode 9)",
+            "count": 44,
+            "dialogues": 817,
+            "level": "B2",
+            "duration": 59
+          }
+        ],
+        "level": "B2-C1",
+        "levelRange": [
+          "B2",
+          "C1"
+        ],
+        "rating": "+14",
+        "dialogues": 5193,
+        "duration": 285,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/lpfrgfomX8uNFxv4VaEzvJGs9TK.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/vPVdWiLUNQyaGMazyZGVAyRcYBG.jpg",
+        "genres": [
+          "Animación",
+          "Comedia",
+          "Drama",
+          "Ciencia ficción",
+          "Fantasía"
+        ],
+        "releaseDate": "2023-10-13"
+      },
+      {
         "title": "Margo's Got Money Troubles",
         "count": 394,
         "type": "series",
@@ -20289,6 +20875,70 @@
         "releaseDate": "2026-04-14"
       },
       {
+        "title": "The Great",
+        "count": 393,
+        "type": "series",
+        "episodes": [
+          {
+            "code": "S01E01",
+            "name": "The Great (Episode 1)",
+            "count": 82,
+            "dialogues": 879,
+            "level": "B2-C1",
+            "duration": 52
+          },
+          {
+            "code": "S01E02",
+            "name": "The Great (Episode 2)",
+            "count": 105,
+            "dialogues": 1007,
+            "level": "B2-C1",
+            "duration": 55
+          },
+          {
+            "code": "S01E03",
+            "name": "The Great (Episode 3)",
+            "count": 94,
+            "dialogues": 922,
+            "level": "B2",
+            "duration": 51
+          },
+          {
+            "code": "S01E04",
+            "name": "The Great (Episode 4)",
+            "count": 112,
+            "dialogues": 957,
+            "level": "B2",
+            "duration": 52
+          }
+        ],
+        "level": "B2-C1",
+        "levelRange": [
+          "B2",
+          "B2-C1"
+        ],
+        "rating": "+18",
+        "dialogues": 3765,
+        "duration": 210,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/tpz9UQ3hUwYufNcKWVW00FCjWyc.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/2K84O2cr0jRH7ROeeHJ3zbTR8Uf.jpg",
+        "realeza": {
+          "Elle Fanning": [
+            "actua",
+            "produce"
+          ]
+        },
+        "genres": [
+          "Drama",
+          "Comedia"
+        ],
+        "releaseDate": "2020-05-15"
+      },
+      {
         "title": "Taylor Swift - The End of an Era",
         "count": 337,
         "type": "series",
@@ -20390,7 +21040,122 @@
         "aliases": [],
         "years": [
           "2027"
-        ]
+        ],
+        "posterUrl": "/posters/gta-san-andreas.jpg"
+      },
+      {
+        "title": "Lucky",
+        "count": 275,
+        "type": "series",
+        "episodes": [
+          {
+            "code": "S01E01",
+            "name": "Lucky (Episode 1)",
+            "count": 40,
+            "dialogues": 556,
+            "level": "B1-B2",
+            "duration": 48
+          },
+          {
+            "code": "S01E02",
+            "name": "Lucky (Episode 2)",
+            "count": 54,
+            "dialogues": 704,
+            "level": "B1-B2",
+            "duration": 48
+          },
+          {
+            "code": "S01E03",
+            "name": "Lucky (Episode 3)",
+            "count": 42,
+            "dialogues": 642,
+            "level": "B1-B2",
+            "duration": 46
+          },
+          {
+            "code": "S01E04",
+            "name": "Lucky (Episode 4)",
+            "count": 32,
+            "dialogues": 623,
+            "level": "B1",
+            "duration": 40
+          },
+          {
+            "code": "S01E05",
+            "name": "Lucky (Episode 5)",
+            "count": 22,
+            "dialogues": 500,
+            "level": "B1-B2",
+            "duration": 42
+          },
+          {
+            "code": "S01E06",
+            "name": "Lucky (Episode 6)",
+            "count": 53,
+            "dialogues": 754,
+            "level": "B1-B2",
+            "duration": 49
+          },
+          {
+            "code": "S01E07",
+            "name": "Lucky (Episode 7)",
+            "count": 32,
+            "dialogues": 579,
+            "level": "B1-B2",
+            "duration": 45
+          }
+        ],
+        "level": "B1-B2",
+        "levelRange": [
+          "B1",
+          "B1-B2"
+        ],
+        "rating": "+18",
+        "dialogues": 4358,
+        "duration": 318,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/xsrkiXg8EuNNtbPtbmvCxg95gK7.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg",
+        "realeza": {
+          "Anya Taylor-Joy": [
+            "actua",
+            "produce"
+          ]
+        },
+        "genres": [
+          "Drama",
+          "Crimen"
+        ],
+        "releaseDate": "2026-07-14"
+      },
+      {
+        "title": "GTA San Andreas Part I (In the Beginning - The Green Sabre)",
+        "count": 251,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "GTA San Andreas Part I (In the Beginning - The Green Sabre)",
+            "count": 251,
+            "dialogues": 1241,
+            "level": "B2",
+            "duration": 223
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1241,
+        "duration": 223,
+        "aliases": [
+          "Grand Theft Auto San Andreas Definitive Edition 100% Longplay Walkthrough with Subtitles (1440p) [English] [DownloadYoutubeSubtitles.com]"
+        ],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "/posters/gta-san-andreas.jpg"
       },
       {
         "title": "The First Lady",
@@ -20495,121 +21260,30 @@
         "releaseDate": "1994-09-10"
       },
       {
-        "title": "The Amazing Digital Circus",
-        "count": 207,
-        "type": "series",
+        "title": "GTA San Andreas Part II (Badlands - Puncture Wounds)",
+        "count": 191,
+        "type": "movie",
         "episodes": [
           {
-            "code": "S01E01",
-            "name": "The Amazing Digital Circus (Episode 1)",
-            "count": 36,
-            "dialogues": 471,
-            "level": "C1",
-            "duration": 26
-          },
-          {
-            "code": "S01E02",
-            "name": "The Amazing Digital Circus (Episode 2)",
-            "count": 46,
-            "dialogues": 492,
-            "level": "C1",
-            "duration": 26
-          },
-          {
-            "code": "S01E03",
-            "name": "The Amazing Digital Circus (Episode 3)",
-            "count": 38,
-            "dialogues": 537,
-            "level": "C1",
-            "duration": 25
-          },
-          {
-            "code": "S01E04",
-            "name": "The Amazing Digital Circus (Episode 4)",
-            "count": 43,
-            "dialogues": 469,
+            "name": "GTA San Andreas Part II (Badlands - Puncture Wounds)",
+            "count": 191,
+            "dialogues": 1247,
             "level": "B2",
-            "duration": 24
-          },
-          {
-            "code": "S01E05",
-            "name": "The Amazing Digital Circus (Episode 5)",
-            "count": 44,
-            "dialogues": 534,
-            "level": "C1",
-            "duration": 26
+            "duration": 517
           }
         ],
-        "level": "C1",
-        "levelRange": [
-          "B2",
-          "C1"
-        ],
-        "rating": "+14",
-        "dialogues": 2503,
-        "duration": 127,
-        "aliases": [],
-        "years": [
-          "2027"
-        ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/lpfrgfomX8uNFxv4VaEzvJGs9TK.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/original/vPVdWiLUNQyaGMazyZGVAyRcYBG.jpg",
-        "genres": [
-          "Animación",
-          "Comedia",
-          "Drama",
-          "Ciencia ficción",
-          "Fantasía"
-        ],
-        "releaseDate": "2023-10-13"
-      },
-      {
-        "title": "The Great",
-        "count": 187,
-        "type": "series",
-        "episodes": [
-          {
-            "code": "S01E01",
-            "name": "The Great (Episode 1)",
-            "count": 82,
-            "dialogues": 879,
-            "level": "B2-C1",
-            "duration": 52
-          },
-          {
-            "code": "S01E02",
-            "name": "The Great (Episode 2)",
-            "count": 105,
-            "dialogues": 1007,
-            "level": "B2-C1",
-            "duration": 55
-          }
-        ],
-        "level": "B2-C1",
-        "levelRange": [
-          "B2-C1",
-          "B2-C1"
-        ],
+        "level": "B2",
+        "levelRange": null,
         "rating": "+18",
-        "dialogues": 1886,
-        "duration": 107,
-        "aliases": [],
+        "dialogues": 1247,
+        "duration": 517,
+        "aliases": [
+          "Grand Theft Auto San Andreas Definitive Edition 100% Longplay Walkthrough with Subtitles (1440p) [English] [DownloadYoutubeSubtitles.com]"
+        ],
         "years": [
           "2027"
         ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/tpz9UQ3hUwYufNcKWVW00FCjWyc.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/original/2K84O2cr0jRH7ROeeHJ3zbTR8Uf.jpg",
-        "realeza": {
-          "Elle Fanning": [
-            "actua",
-            "produce"
-          ]
-        },
-        "genres": [
-          "Drama",
-          "Comedia"
-        ],
-        "releaseDate": "2020-05-15"
+        "posterUrl": "/posters/gta-san-andreas.jpg"
       },
       {
         "title": "Live by Night",
@@ -20726,70 +21400,6 @@
           "Misterio"
         ],
         "releaseDate": "2024-07-10"
-      },
-      {
-        "title": "Lucky",
-        "count": 168,
-        "type": "series",
-        "episodes": [
-          {
-            "code": "S01E01",
-            "name": "Lucky (Episode 1)",
-            "count": 40,
-            "dialogues": 556,
-            "level": "B1-B2",
-            "duration": 48
-          },
-          {
-            "code": "S01E02",
-            "name": "Lucky (Episode 2)",
-            "count": 54,
-            "dialogues": 704,
-            "level": "B1-B2",
-            "duration": 48
-          },
-          {
-            "code": "S01E03",
-            "name": "Lucky (Episode 3)",
-            "count": 42,
-            "dialogues": 642,
-            "level": "B1-B2",
-            "duration": 46
-          },
-          {
-            "code": "S01E04",
-            "name": "Lucky (Episode 4)",
-            "count": 32,
-            "dialogues": 623,
-            "level": "B1",
-            "duration": 40
-          }
-        ],
-        "level": "B1-B2",
-        "levelRange": [
-          "B1",
-          "B1-B2"
-        ],
-        "rating": "+18",
-        "dialogues": 2525,
-        "duration": 182,
-        "aliases": [],
-        "years": [
-          "2027"
-        ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/xsrkiXg8EuNNtbPtbmvCxg95gK7.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/original/mKrhRPB7rMvy0bIU1l1NYhgh1eI.jpg",
-        "realeza": {
-          "Anya Taylor-Joy": [
-            "actua",
-            "produce"
-          ]
-        },
-        "genres": [
-          "Drama",
-          "Crimen"
-        ],
-        "releaseDate": "2026-07-14"
       },
       {
         "title": "Trumbo",
@@ -21004,6 +21614,42 @@
         "releaseDate": "1985-07-03"
       },
       {
+        "title": "Mack & Rita",
+        "count": 110,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Mack & Rita",
+            "count": 110,
+            "dialogues": 2151,
+            "level": "B2",
+            "duration": 95
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+14",
+        "dialogues": 2151,
+        "duration": 95,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/rhJDDzGZitrGpW3ELmFhdCEFx9g.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/wVxXFz8VLmUts2dpJ0rK38Mi4Qv.jpg",
+        "realeza": {
+          "Elizabeth Lail": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Comedia",
+          "Fantasía",
+          "Drama"
+        ],
+        "releaseDate": "2022-08-12"
+      },
+      {
         "title": "How to Talk to Girls at Parties",
         "count": 105,
         "type": "movie",
@@ -21108,6 +21754,45 @@
           "Historia"
         ],
         "releaseDate": "2020-01-28"
+      },
+      {
+        "title": "Assassination Nation",
+        "count": 97,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Assassination Nation",
+            "count": 97,
+            "dialogues": 1583,
+            "level": "B2",
+            "duration": 108
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1583,
+        "duration": 108,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/dMg1wPakqPx54yMzm0OuHn1jl42.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/kDlwxlCzJmmJra99LlIwr4o9nbZ.jpg",
+        "realeza": {
+          "Colman Domingo": [
+            "actua"
+          ],
+          "Maude Apatow": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Suspenso",
+          "Terror",
+          "Comedia"
+        ],
+        "releaseDate": "2018-09-21"
       },
       {
         "title": "Cold Pursuit",
@@ -21232,6 +21917,54 @@
         "releaseDate": "2020-02-20"
       },
       {
+        "title": "The Twilight Saga IV Breaking Dawn (Part I)",
+        "count": 78,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "The Twilight Saga IV Breaking Dawn (Part I)",
+            "count": 78,
+            "dialogues": 1169,
+            "level": "B2",
+            "duration": 117
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+14",
+        "dialogues": 1169,
+        "duration": 117,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/iPqoeXEfByDN399PQQ42IJHV2kN.jpg",
+        "realeza": {
+          "Ashley Greene": [
+            "actua"
+          ],
+          "Kristen Stewart": [
+            "actua"
+          ],
+          "Peter Facinelli": [
+            "actua"
+          ],
+          "Robert Pattinson": [
+            "actua"
+          ],
+          "Taylor Lautner": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Aventura",
+          "Fantasía",
+          "Romance"
+        ],
+        "releaseDate": "2011-11-16"
+      },
+      {
         "title": "The Ice Road II Vengeance",
         "count": 77,
         "type": "movie",
@@ -21328,6 +22061,44 @@
         ]
       },
       {
+        "title": "Taylor Swift - Speak Now World Tour",
+        "count": 69,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Taylor Swift - Speak Now World Tour",
+            "count": 69,
+            "dialogues": 1328,
+            "level": "B1",
+            "duration": 129
+          }
+        ],
+        "level": "B1",
+        "levelRange": null,
+        "rating": "TE+7",
+        "dialogues": 1328,
+        "duration": 129,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/wUd3OJoHSIykvA5HlMlP8nnLkAl.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/p6x39a2HlANd6jEcRIG3qWUUIWD.jpg",
+        "realeza": {
+          "Taylor Swift": [
+            "aparece",
+            "musica",
+            "produce",
+            "dirige",
+            "equipo"
+          ]
+        },
+        "genres": [
+          "Música"
+        ],
+        "releaseDate": "2011-11-21"
+      },
+      {
         "title": "The Twilight Saga III Eclipse",
         "count": 69,
         "type": "movie",
@@ -21378,6 +22149,40 @@
           "Romance"
         ],
         "releaseDate": "2010-06-23"
+      },
+      {
+        "title": "Stitch! The Movie",
+        "count": 68,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Stitch! The Movie",
+            "count": 68,
+            "dialogues": 1126,
+            "level": "B2-C1",
+            "duration": 63
+          }
+        ],
+        "level": "B2-C1",
+        "levelRange": null,
+        "rating": "TE",
+        "dialogues": 1126,
+        "duration": 63,
+        "aliases": [
+          "Stitch The Movie"
+        ],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/flwMGZcOO80lqsnZ6lIwsKja5N.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/w1SgXiBjpnDICJ4fYw12AY3B5yS.jpg",
+        "genres": [
+          "Animación",
+          "Familia",
+          "Comedia",
+          "Ciencia ficción"
+        ],
+        "releaseDate": "2003-09-10"
       },
       {
         "title": "Absolution",
@@ -21453,6 +22258,41 @@
           "Suspenso"
         ],
         "releaseDate": "2019-10-24"
+      },
+      {
+        "title": "Made in Italy",
+        "count": 61,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Made in Italy",
+            "count": 61,
+            "dialogues": 1249,
+            "level": "B1-B2",
+            "duration": 94
+          }
+        ],
+        "level": "B1-B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1249,
+        "duration": 94,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/dKjD3DTZjRI3Ipkf7Oz5zAILnwD.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/5nRyaVklxyA9OkxqZaPv1KBRqpd.jpg",
+        "realeza": {
+          "Liam Neeson": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Comedia",
+          "Drama"
+        ],
+        "releaseDate": "2020-07-09"
       },
       {
         "title": "The Secret Life of Bees",
@@ -21649,6 +22489,44 @@
           "Crimen"
         ],
         "releaseDate": "2023-12-01"
+      },
+      {
+        "title": "Seberg",
+        "count": 58,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Seberg",
+            "count": 58,
+            "dialogues": 1017,
+            "level": "B1-B2",
+            "duration": 103
+          }
+        ],
+        "level": "B1-B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1017,
+        "duration": 103,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/kv78WJ2YvWyk3c32sbOGFh64xcs.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/cdMfn0Jr9RGqKkaX9HyR5l1kiYy.jpg",
+        "realeza": {
+          "Kristen Stewart": [
+            "actua"
+          ],
+          "Margaret Qualley": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Suspenso",
+          "Drama"
+        ],
+        "releaseDate": "2019-12-13"
       }
     ]
   },
@@ -21675,8 +22553,8 @@
     },
     {
       "year": "2027",
-      "words": 6591,
-      "dialogues": 96242
+      "words": 8210,
+      "dialogues": 117033
     }
   ]
 }

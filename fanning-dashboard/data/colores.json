@@ -63,6 +63,10 @@
     "poster": "https://image.tmdb.org/t/p/w500/wKDmytv25EDY4s59vp8aptio43p.jpg",
     "color": "#d8457f"
   },
+  "Assassination Nation": {
+    "poster": "https://image.tmdb.org/t/p/w500/dMg1wPakqPx54yMzm0OuHn1jl42.jpg",
+    "color": "#e53f38"
+  },
   "Aves de Presa": {
     "poster": "https://image.tmdb.org/t/p/w500/h4VB6m0RwcicVEZvzftYZyKXs6K.jpg",
     "color": "#cd9d51"
@@ -208,9 +212,21 @@
     "poster": "https://image.tmdb.org/t/p/w500/lOzGWjceYTd0kd5HyX7Ch46O9kh.jpg",
     "color": "#c96755"
   },
+  "GTA San Andreas Part I (In the Beginning - The Green Sabre)": {
+    "poster": "/posters/gta-san-andreas.jpg",
+    "color": "#c78157"
+  },
+  "GTA San Andreas Part II (Badlands - Puncture Wounds)": {
+    "poster": "/posters/gta-san-andreas.jpg",
+    "color": "#c78157"
+  },
   "GTA San Andreas The Introduction": {
-    "poster": "https://image.tmdb.org/t/p/w500/uevrKxTF2l2l4FIouz3OICvqfB6.jpg",
-    "color": null
+    "poster": "/posters/gta-san-andreas.jpg",
+    "color": "#c78157"
+  },
+  "GTA San Andreas WCTR Radio": {
+    "poster": "/posters/gta-san-andreas.jpg",
+    "color": "#c78157"
   },
   "Galveston": {
     "poster": "https://image.tmdb.org/t/p/w500/u3hDPc70JEWbrLruk6sni1OcODe.jpg",
@@ -351,6 +367,14 @@
   "Lucky": {
     "poster": "https://image.tmdb.org/t/p/w500/xsrkiXg8EuNNtbPtbmvCxg95gK7.jpg",
     "color": "#ee382f"
+  },
+  "Mack & Rita": {
+    "poster": "https://image.tmdb.org/t/p/w500/rhJDDzGZitrGpW3ELmFhdCEFx9g.jpg",
+    "color": "#a9e737"
+  },
+  "Made in Italy": {
+    "poster": "https://image.tmdb.org/t/p/w500/dKjD3DTZjRI3Ipkf7Oz5zAILnwD.jpg",
+    "color": "#ca8054"
   },
   "Maid": {
     "poster": "https://image.tmdb.org/t/p/w500/4brWcSXdH31BZUTtRTHj2BYFe6M.jpg",
@@ -520,6 +544,10 @@
     "poster": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
     "color": null
   },
+  "Seberg": {
+    "poster": "https://image.tmdb.org/t/p/w500/kv78WJ2YvWyk3c32sbOGFh64xcs.jpg",
+    "color": "#5796c7"
+  },
   "Slaughterhouse Rulez": {
     "poster": "https://image.tmdb.org/t/p/w500/y5VUfaAzRrYXOBKffZG4dfhTSvV.jpg",
     "color": "#5780c7"
@@ -551,6 +579,10 @@
   "Star Wars Episodio VI Return of the Jedi": {
     "poster": "https://image.tmdb.org/t/p/w500/jQYlydvHm3kUix1f8prMucrplhm.jpg",
     "color": "#557fc9"
+  },
+  "Stitch! The Movie": {
+    "poster": "https://image.tmdb.org/t/p/w500/flwMGZcOO80lqsnZ6lIwsKja5N.jpg",
+    "color": "#d2a44b"
   },
   "Suite Francaise": {
     "poster": "https://image.tmdb.org/t/p/w500/mPgijY9f79FfD7K8MmzsynXpq0R.jpg",
@@ -587,6 +619,10 @@
   "Tall Girl II": {
     "poster": "https://image.tmdb.org/t/p/w500/eyKkLdst2vFRjCC89C3NqGCLpNE.jpg",
     "color": "#c78157"
+  },
+  "Taylor Swift - Speak Now World Tour": {
+    "poster": "https://image.tmdb.org/t/p/w500/wUd3OJoHSIykvA5HlMlP8nnLkAl.jpg",
+    "color": "#c78457"
   },
   "Taylor Swift - The End of an Era": {
     "poster": "https://image.tmdb.org/t/p/w500/8qEyRXQMC3L77fjY924qcoxaaVs.jpg",
@@ -731,6 +767,10 @@
   "The Twilight Saga III Eclipse": {
     "poster": "https://image.tmdb.org/t/p/w500/dK4Gi1UdMiHzHc7r7CZQG4IQ9Sr.jpg",
     "color": "#57a1c7"
+  },
+  "The Twilight Saga IV Breaking Dawn (Part I)": {
+    "poster": "https://image.tmdb.org/t/p/w500/qs8LsHKYlVRmJbFUiSUhhRAygwj.jpg",
+    "color": "#c78257"
   },
   "The Vanishing of Sidney Hall": {
     "poster": "https://image.tmdb.org/t/p/w500/e8SJJEliAK9g0EG5agPsbxWoWoI.jpg",

@@ -164,6 +164,49 @@ def test_contexto_frase_anotada_con_otras_palabras():
     assert len(r) == 1 and r[0][3][r[0][4]:r[0][5]] == 'was with her friends' and r[0][7] == 1
 
 
+def test_word_cada_parrafo_es_una_entrada():
+    # En un .docx no hay renglones cortados: "trog: troglodita" es una entrada aunque empiece en minúscula.
+    lineas = ['Unknown words and phrases from Algo (3 words/phrases)', '', 'Ease up: relájate',
+              'trog: troglodita', 'Go forth. adelante']
+    e, avisos = leer_vocabulario(lineas, parrafos=True)
+    assert [x['word'] for x in e] == ['Ease up', 'trog']
+    assert any('sin ":"' in a for a in avisos)  # "Go forth. adelante" no tiene los dos puntos
+    e, _ = leer_vocabulario(lineas, 'Algo.docx')  # se deduce del nombre
+    assert len(e) == 2
+
+
+def test_leer_docx_y_srt():
+    import tempfile
+    import zipfile
+    from conteo import leer_lineas
+    xml = ('<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'
+           '<w:p><w:r><w:t>Ease </w:t></w:r><w:r><w:t>up: relájate</w:t></w:r></w:p>'
+           '<w:p><w:r><w:t>Gun down: disparar</w:t></w:r></w:p></w:body></w:document>')
+    with tempfile.TemporaryDirectory() as d:
+        docx = os.path.join(d, 'a.docx')
+        with zipfile.ZipFile(docx, 'w') as z:
+            z.writestr('word/document.xml', xml)
+        assert leer_lineas(docx) == ['Ease up: relájate', 'Gun down: disparar']
+        srt_ = os.path.join(d, 'a.srt')
+        with open(srt_, 'w', encoding='utf-8-sig') as f:
+            f.write('1\n00:00:01,000 --> 00:00:02,000\nHi.\n')
+        assert leer_lineas(srt_)[0] == '1'  # sin el BOM
+
+
+def test_tramo_de_subtitulos():
+    # Un SRT con todo un juego, repartido en partes por número de subtítulo.
+    import fichas as F
+    lineas = srt(['Uno.'], ['Dos.'], ['Tres.'], ['Cuatro.'], ['Cinco.'], titulo=())
+    assert contar_dialogos(F.recortar_subtitulos(lineas, 1, 2))['total'] == 2
+    parte = F.recortar_subtitulos(lineas, 3, 5)
+    assert contar_dialogos(parte)['total'] == 3 and 'Tres.' in parte and 'Dos.' not in parte
+    try:
+        F.recortar_subtitulos(lineas, 9, 12)
+        assert False
+    except ValueError:
+        pass
+
+
 if __name__ == '__main__':
     for nombre, f in list(globals().items()):
         if nombre.startswith('test_'):

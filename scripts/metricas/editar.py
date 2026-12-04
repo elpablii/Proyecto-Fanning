@@ -628,16 +628,102 @@ def agregar_alias(nombre, titulo):
     print(f'Alias guardado en contenido/alias.txt: {nombre} = {titulo}')
 
 
-def asignar_pdf(ruta, titulo, episodio=None):
+def renombrar(viejo, nuevo):
+    """Cambia el título de una ficha y todo lo que lo nombra: tandas, citas de la Realeza y alias."""
+    nuevo = nuevo.strip()
+    lista, _, _ = F.cargar(estricto=False)
+    ficha = buscar_ficha(viejo, lista)
+    viejo = ficha['titulo']
+    if not nuevo or nuevo == viejo:
+        raise ErrorFanning('El título nuevo es igual al actual.')
+    if any(f['titulo'] == nuevo for f in lista if f is not ficha):
+        raise ErrorFanning(f'Ya hay una ficha con el título "{nuevo}".')
+    archivo_viejo, archivo_nuevo = F.ruta_ficha(viejo), F.ruta_ficha(nuevo)
+    if archivo_nuevo != archivo_viejo and os.path.exists(archivo_nuevo):
+        raise ErrorFanning(f'Ya existe {rel(archivo_nuevo)}.')
+    ficha['titulo'] = nuevo
+    F.guardar(ficha)
+    if archivo_nuevo != archivo_viejo:
+        os.remove(archivo_viejo)
+    print(f'Ficha: {viejo} -> {nuevo} ({rel(archivo_nuevo)})')
+
+    tandas, n = F.cargar_tandas(), 0
+    for tanda in tandas:
+        for i, item in enumerate(tanda.get('items', [])):
+            if item == viejo:
+                tanda['items'][i] = nuevo
+                n += 1
+            elif isinstance(item, dict) and item.get('titulo') == viejo:
+                item['titulo'] = nuevo
+                if item.get('texto', '').startswith(viejo):
+                    item['texto'] = nuevo + item['texto'][len(viejo):]
+                n += 1
+    if n:
+        escribir_json(F.TANDAS, tandas)
+        print(f'   {n} ítems en contenido/tandas.json')
+
+    realeza, n = F.cargar_realeza(), 0
+    for a in realeza:
+        for c in a.get('citas') or []:
+            if c.get('titulo') == viejo:
+                c['titulo'] = nuevo
+                n += 1
+    if n:
+        guardar_realeza(realeza)
+        print(f'   {n} citas en contenido/realeza.json')
+
+    if os.path.exists(ALIAS):
+        with open(ALIAS, encoding='utf-8') as f:
+            lineas = f.read().splitlines()
+        cambiadas = [re.sub(rf'=\s*{re.escape(viejo)}\s*$', f'= {nuevo}', l) if not l.startswith('#') else l
+                     for l in lineas]
+        if cambiadas != lineas:
+            with open(ALIAS, 'w', encoding='utf-8') as f:
+                f.write('\n'.join(cambiadas) + '\n')
+            print('   alias en contenido/alias.txt')
+
+
+def leer_tramo(texto):
+    """'1-1241' -> [1, 1241] (subtítulos de un SRT, por su número)."""
+    m = re.fullmatch(r'\s*(\d+)\s*-\s*(\d+)\s*', texto or '')
+    if not m or not 1 <= int(m.group(1)) <= int(m.group(2)):
+        raise ErrorFanning(f'"{texto}": escribe los subtítulos como desde-hasta, por ejemplo 1-1241.')
+    return [int(m.group(1)), int(m.group(2))]
+
+
+def asignar_pdf(ruta, titulo, episodio=None, subtitulos=None):
     from actualizar import base_dialogo
+    from conteo import contar_dialogos
     ruta = rel(os.path.abspath(ruta)) if os.path.isabs(ruta) or os.path.exists(ruta) else ruta.replace('\\', '/')
     if not os.path.exists(absoluta(ruta)):
-        raise ErrorFanning(f'No existe el PDF "{ruta}".')
+        raise ErrorFanning(f'No existe el archivo "{ruta}".')
     clase = 'vocabulario' if ruta.startswith('Vocabularios/') else 'dialogos' if ruta.startswith('Diálogos/') else None
     if not clase:
-        raise ErrorFanning('El PDF debe estar dentro de Vocabularios/ o de Diálogos/.')
+        raise ErrorFanning('El archivo debe estar dentro de Vocabularios/ o de Diálogos/.')
+    tramo = leer_tramo(subtitulos) if subtitulos else None
+    if tramo and clase != 'dialogos':
+        raise ErrorFanning('--subtitulos es solo para archivos de diálogos (Diálogos/…srt).')
     lista, _, _ = F.cargar(estricto=False)
     ficha = buscar_ficha(titulo, lista)
+    if tramo:
+        # un SRT repartido entre varias fichas (un juego por partes): cada una con su tramo
+        entrada = {'ruta': ruta, 'subtitulos': tramo}
+        try:
+            n = contar_dialogos(F.lineas_dialogo(entrada))['total']
+        except ValueError as e:
+            raise ErrorFanning(f'"{ruta}" {e}.')
+        for otra in lista:
+            for d in otra['pdfs'].get('dialogos', []):
+                t = F.tramo(d)
+                if F.ruta_dialogo(d) == ruta and otra is not ficha and (not t or (t[0] <= tramo[1] and tramo[0] <= t[1])):
+                    raise ErrorFanning(f'Esos subtítulos se cruzan con los de {otra["titulo"]}'
+                                       f' ({"el archivo entero" if not t else f"{t[0]}-{t[1]}"}).')
+        actuales = [d for d in ficha['pdfs'].get('dialogos', []) if F.ruta_dialogo(d) != ruta]
+        ficha['pdfs']['dialogos'] = sorted(actuales + [entrada], key=F.ruta_dialogo)
+        F.guardar(ficha)
+        print(f'{ficha["titulo"]}: subtítulos {tramo[0]}-{tramo[1]} de {os.path.basename(ruta)} '
+              f'({n} líneas de diálogo que cuentan).')
+        return
     for otra in lista:
         if otra is ficha:
             continue

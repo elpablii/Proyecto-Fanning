@@ -81,7 +81,8 @@
       "Vocabularios/2027/Palabras desconocidas de The Big Bang Theory (S06EP21-24 & S07EP1-3) (lista definitiva).pdf",
       "Vocabularios/2027/Palabras desconocidas de The Big Bang Theory (S06EP3-8) (lista definitiva).pdf",
       "Vocabularios/2027/Palabras desconocidas de The Big Bang Theory (S06EP9-13) (lista definitiva).pdf",
-      "Vocabularios/2027/Palabras desconocidas de The Big Bang Theory (S07EP4-6) (lista definitiva).pdf"
+      "Vocabularios/2027/Palabras desconocidas de The Big Bang Theory (S07EP4-6) (lista definitiva).pdf",
+      "Vocabularios/2027/Palabras desconocidas de The Big Bang Theory (S07EP7-11).docx"
     ],
     "dialogos": [
       "Diálogos/Diálogos Series/Dialogues from The Big Bang Theory in English (Season 1).pdf",
@@ -1063,6 +1064,41 @@
       "titulo": "The Romance Resonance",
       "foto": "https://image.tmdb.org/t/p/w500/y6jm6HlK6b2EaOitYUjapVLDQq0.jpg",
       "sinopsis": "El descubrimiento cientifico mas importante de Sheldon lo hace sentir como un fraude. Mientras tanto, el gesto romantico de Howard con Bernadette hace a Penny llevar su juego con Leonard aun mas lejos.",
+      "duracion": 21
+    },
+    "S07E07": {
+      "nombre": "S07E07",
+      "titulo": "The Proton Displacement",
+      "foto": "https://image.tmdb.org/t/p/w500/j1NUVbJ36CaGqjgFJDi0xR47YON.jpg",
+      "sinopsis": "Cuando el profesor Proton le solicita ayuda a Leonard con su experimento, Sheldon se desquita, haciéndose amigo del rival de Proton... Bill Nye.",
+      "duracion": 20
+    },
+    "S07E08": {
+      "nombre": "S07E08",
+      "titulo": "The Itchy Brain Simulation",
+      "foto": "https://image.tmdb.org/t/p/w500/hHU9wgntzMzHneZ8quyVzAsuMa9.jpg",
+      "sinopsis": "Cuando un error sale a la luz, Sheldon hace caminar una milla en sus zapatos, a Leonard. Penny decide enfrentarse a la ex de Raj.",
+      "duracion": 20
+    },
+    "S07E09": {
+      "nombre": "S07E09",
+      "titulo": "The Thanksgiving Decoupling",
+      "foto": "https://image.tmdb.org/t/p/w500/wz5UxaCaHm7cehjD2uqxHLLI29s.jpg",
+      "sinopsis": "Cuando el grupo decide pasar la noche de Acción de Gracias en casa de la señora Wolowitz, Sheldon protesta; Leonard y Penny lidian con un error del pasado.",
+      "duracion": 19
+    },
+    "S07E10": {
+      "nombre": "S07E10",
+      "titulo": "The Discovery Dissipation",
+      "foto": "https://image.tmdb.org/t/p/w500/eNEHrIcKPR62YiXQNxRZ3VRUjIG.jpg",
+      "sinopsis": "Amy y Leonard intentan ayudar a Sheldon a luchar contra su vergüenza. Raj se queda con Bernadette y Howard durante una semana.",
+      "duracion": 19
+    },
+    "S07E11": {
+      "nombre": "S07E11",
+      "titulo": "The Cooper Extraction",
+      "foto": "https://image.tmdb.org/t/p/w500/x5IPGYLsPs2XQVi1jzg7Pk6QYE3.jpg",
+      "sinopsis": "Mientras Sheldon está en Texas, todos se reúnen para decorar el árbol de Navidad del apartamento y cada uno se da cuenta cuánto ha influenciado en sus vidas.",
       "duracion": 21
     }
   }

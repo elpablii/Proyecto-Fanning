@@ -1,0 +1,438 @@
+{
+  "title": "Assassination Nation",
+  "level": "B2",
+  "levelDetail": {
+    "nivel": "B2",
+    "puntaje": 3.79,
+    "senales": {
+      "vocabulario": 3.78,
+      "dialogos": 3.69,
+      "temas": 3.97
+    },
+    "vocabulario": {
+      "distribucion": {
+        "A1": 12.8,
+        "A2": 8.5,
+        "B1": 12.0,
+        "B2": 26.7,
+        "C1": 15.9,
+        "C2": 24.1
+      },
+      "densidad": 6.1
+    },
+    "dialogos": {
+      "cobertura95": 3.46,
+      "ppm": 173.3
+    },
+    "temas": [
+      "deportiva"
+    ]
+  },
+  "englishAnalysis": "",
+  "tmdb": {
+    "overview": "'Nación Asesina' cuenta la historia de cómo el pueblo de Salem es atacado por un hacker anónimo que filtra la información privada de todos sus habitantes. Llevando al pequeño pueblo a una salvaje cacería para encontrar al culpable. Cuando las cosas se ponen verdaderamente siniestras, Lily y sus amigas se verán rodeadas de una multitud enfurecida, preguntándose si lograrán sobrevivir la noche.",
+    "photos": [
+      "https://image.tmdb.org/t/p/w780/kDlwxlCzJmmJra99LlIwr4o9nbZ.jpg",
+      "https://image.tmdb.org/t/p/w780/6HkDnFeJ51UcTQ8Of5i2Acc7x3t.jpg",
+      "https://image.tmdb.org/t/p/w780/cuAtzFi9uWIsBGGFHyRht7WVKxN.jpg",
+      "https://image.tmdb.org/t/p/w780/eLIj9sMfZcwNFkhrrvPr7fvfZlB.jpg",
+      "https://image.tmdb.org/t/p/w780/ymtTloG2d4NgucsOagX3ICzMxlf.jpg",
+      "https://image.tmdb.org/t/p/w780/kVoFtYwp40Kp7oa1DUP1tieDXAr.jpg"
+    ]
+  },
+  "posterUrl": "https://image.tmdb.org/t/p/w500/dMg1wPakqPx54yMzm0OuHn1jl42.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/kDlwxlCzJmmJra99LlIwr4o9nbZ.jpg",
+  "vocabulary": [
+    {
+      "word": "I’m being hyperbolic",
+      "translation": "estoy exagerando"
+    },
+    {
+      "word": "Siren warbling (acotación)",
+      "translation": "suena una sirena"
+    },
+    {
+      "word": "Blast",
+      "translation": "disparo"
+    },
+    {
+      "word": "Taste of your tongue got me feeling never sicker",
+      "translation": "el sabor de tu lengua me hizo sentir peor que nunca"
+    },
+    {
+      "word": "It's like mace first",
+      "translation": "es como usar el gas lacrimógeno primero"
+    },
+    {
+      "word": "Quivering inhale (acotación)",
+      "translation": "inspiración temblorosa"
+    },
+    {
+      "word": "Fuck-boy hours (traducción aproximada)",
+      "translation": "horario de chico de mala vida"
+    },
+    {
+      "word": "Has Mark gone down on you yet? (pregunta sugerente y no literal)",
+      "translation": "¿Ya te ha hecho sexo oral Mark?"
+    },
+    {
+      "word": "Go down on (verbo en sentido sugerente)",
+      "translation": "hacer/practicar sexo oral con"
+    },
+    {
+      "word": "Let me just break it down to you like this",
+      "translation": "déjame explicártelo así"
+    },
+    {
+      "word": "Men who don't eat pussy in this day and age are straight-up sociopathic",
+      "translation": "los hombres que hoy en día no le hacen sexo oral a una mujer son, sin duda, sociópatas"
+    },
+    {
+      "word": "Eat pussy (verbo en sentido sugerente)",
+      "translation": "hacer sexo oral a una chica"
+    },
+    {
+      "word": "Spread the good Word",
+      "translation": "difunde/corre la buena noticia"
+    },
+    {
+      "word": "Lanky",
+      "translation": "desgarbado, delgado"
+    },
+    {
+      "word": "She can catfish my man with her fucking wack-ass finsta",
+      "translation": "ella puede engañar a mi chico con su maldita cuenta secreta de mierda"
+    },
+    {
+      "word": "This pussy whips!",
+      "translation": "¡Esta vagina es lo más!"
+    },
+    {
+      "word": "Trigger warning",
+      "translation": "advertencia de contenido sensible"
+    },
+    {
+      "word": "Diamond is eye-fucking me so hard",
+      "translation": "Diamond me está mirando de una forma tan intensa que me está volviendo loco"
+    },
+    {
+      "word": "Willingness",
+      "translation": "disposición"
+    },
+    {
+      "word": "Extended honk (acotación)",
+      "translation": "bocina prolongada"
+    },
+    {
+      "word": "Embodiment",
+      "translation": "encarnación"
+    },
+    {
+      "word": "Gritting teeth",
+      "translation": "apretar los dientes"
+    },
+    {
+      "word": "Libel",
+      "translation": "difamación"
+    },
+    {
+      "word": "Draft",
+      "translation": "borrador"
+    },
+    {
+      "word": "You just pull up some shit (frase no literal)",
+      "translation": "simplemente sacas alguna tontería"
+    },
+    {
+      "word": "The endless mindfuck",
+      "translation": "el lío mental sin fin"
+    },
+    {
+      "word": "Labia",
+      "translation": "labios vaginales"
+    },
+    {
+      "word": "Low-light setting",
+      "translation": "entorno con poca luz"
+    },
+    {
+      "word": "Square one (no literal)",
+      "translation": "punto de partida"
+    },
+    {
+      "word": "Wave of student chatter (acotación parcialmente no literal)",
+      "translation": "ruido de fondo de las conversaciones de los estudiantes"
+    },
+    {
+      "word": "I got City Council breathing down my neck",
+      "translation": "tengo al Ayuntamiento pisándome los talons"
+    },
+    {
+      "word": "Tranny",
+      "translation": "transgénero"
+    },
+    {
+      "word": "Everybody's in an uproar over this",
+      "translation": "todo el mundo está alborotado por esto"
+    },
+    {
+      "word": "Hammer cocks (acotación)",
+      "translation": "amartillamientos"
+    },
+    {
+      "word": "Gun clatters away (acotación)",
+      "translation": "el arma dispara sin parar"
+    },
+    {
+      "word": "Cry me a fucking river (frase no literal)",
+      "translation": "ya basta de lloriqueos"
+    },
+    {
+      "word": "Bigots like him aren't shedding tears",
+      "translation": "los intolerantes como él no están derramando lágrimas"
+    },
+    {
+      "word": "Whooping alarm (acotación)",
+      "translation": "alarma estridente"
+    },
+    {
+      "word": "Be weirded out",
+      "translation": "sentirse incómodo"
+    },
+    {
+      "word": "Or creepy or pervy",
+      "translation": "o espeluznante o pervertido"
+    },
+    {
+      "word": "Mantelpiece",
+      "translation": "repisa de la chimenea"
+    },
+    {
+      "word": "Get mauled",
+      "translation": "atacar, ser atacado"
+    },
+    {
+      "word": "Life-altering shit-talk",
+      "translation": "chismes que te cambian la vida"
+    },
+    {
+      "word": "Snuff film",
+      "translation": "película pornográfica"
+    },
+    {
+      "word": "Girls stifling laughter (acotación)",
+      "translation": "chicas que se contienen la risa"
+    },
+    {
+      "word": "Unfulfilling",
+      "translation": "insatisfactorio"
+    },
+    {
+      "word": "Have some people over (verbo)",
+      "translation": "inviter a algunas personas a casa"
+    },
+    {
+      "word": "The schools were underfunded",
+      "translation": "las escuelas no contaban con fondos suficientes"
+    },
+    {
+      "word": "To a certain extent (adverbio)",
+      "translation": "hasta cierto punto"
+    },
+    {
+      "word": "Crowd takes up chant (acotación)",
+      "translation": "la multitud comienza a corear"
+    },
+    {
+      "word": "Salacious",
+      "translation": "lascivo, escandaloso"
+    },
+    {
+      "word": "Some like 20-something disgruntled-ass loner IT dude",
+      "translation": "un tipo de la informática, solitario y malhumorado, de unos 20 y tantos años"
+    },
+    {
+      "word": "Jack off to",
+      "translation": "masturbarse viendo"
+    },
+    {
+      "word": "Burn out",
+      "translation": "agotarse"
+    },
+    {
+      "word": "They're bad-ass",
+      "translation": "son unos genios"
+    },
+    {
+      "word": "Do you get your kicks from this? (pregunta no literal)",
+      "translation": "¿Esto te emociona?"
+    },
+    {
+      "word": "I'm just playing this out (frase no literal)",
+      "translation": "solo estoy imaginándome cómo sería esto"
+    },
+    {
+      "word": "Be swayed in either direction",
+      "translation": "inclinarse hacia cualquier lado"
+    },
+    {
+      "word": "And in turn",
+      "translation": "y a su vez"
+    },
+    {
+      "word": "Be swayed",
+      "translation": "dejarse infuir/convencer, inclinarse"
+    },
+    {
+      "word": "Sharp clang (acotación)",
+      "translation": "ruido metálico agudo"
+    },
+    {
+      "word": "Hold her down",
+      "translation": "sujétala"
+    },
+    {
+      "word": "You brought this on your fucking self",
+      "translation": "tú te lo buscaste, carajo"
+    },
+    {
+      "word": "Sinking feeling",
+      "translation": "sensación de nudo"
+    },
+    {
+      "word": "Blow a kiss (verbo)",
+      "translation": "lanzar un beso"
+    },
+    {
+      "word": "On the motherfucking run",
+      "translation": "en plena huida, carajo"
+    },
+    {
+      "word": "Vicious clang (acotación no literal)",
+      "translation": "ruido metálico estridente"
+    },
+    {
+      "word": "A little desensitized",
+      "translation": "un poco insensibles"
+    },
+    {
+      "word": "Mobs (no alusivo a videojuegos)",
+      "translation": "turbas"
+    },
+    {
+      "word": "Slay'em high",
+      "translation": "acaba con ellos"
+    },
+    {
+      "word": "They are powerless",
+      "translation": "no tienen poder"
+    },
+    {
+      "word": "Root out",
+      "translation": "acabar, erradicar"
+    },
+    {
+      "word": "Clinking (acotación)",
+      "translation": "tintineo"
+    },
+    {
+      "word": "Data was off the charts",
+      "translation": "los datos se salieron de lo normal"
+    },
+    {
+      "word": "Def (expresión)",
+      "translation": "sin duda"
+    },
+    {
+      "word": "In and around",
+      "translation": "en y alrededor de"
+    },
+    {
+      "word": "Gunman",
+      "translation": "hombre armado, pistolero"
+    },
+    {
+      "word": "Hiss of nail gun firing (acotación)",
+      "translation": "silbido de la pistola de clavos al disparar"
+    },
+    {
+      "word": "Pinging (acotación)",
+      "translation": "hace pitidos"
+    },
+    {
+      "word": "Lock pops (acotación)",
+      "translation": "chasquido de la cerradura"
+    },
+    {
+      "word": "Knife slashes (acotación)",
+      "translation": "cuchilladas"
+    },
+    {
+      "word": "It will be most handsomely rewarded",
+      "translation": "será recompensado generosamente"
+    },
+    {
+      "word": "Make it easy on yourself (frase no literal)",
+      "translation": "no te compliques la vida"
+    },
+    {
+      "word": "Spin those tires",
+      "translation": "haz que esas llantas patinen"
+    },
+    {
+      "word": "Don't fuck around!",
+      "translation": "¡No te andes con tonterías!"
+    },
+    {
+      "word": "Live through the night (verbo parcialmente no literal)",
+      "translation": "sobrevivir/salir vivo de la noche"
+    },
+    {
+      "word": "Homewrecker",
+      "translation": "rompehogares, rompefamilias"
+    },
+    {
+      "word": "It doesn't hold a fucking candle to your righteousness (frase no literal)",
+      "translation": "no se le compara ni de lejos con tu santurronería"
+    },
+    {
+      "word": "The real sickness",
+      "translation": "la verdadera enfermedad"
+    },
+    {
+      "word": "Righteousness",
+      "translation": "santurronería"
+    },
+    {
+      "word": "Tear it the fuck down",
+      "translation": "derríbalo de una vez"
+    },
+    {
+      "word": "Don't take your hate out on me",
+      "translation": "no descargues tu odio conmigo"
+    },
+    {
+      "word": "Spread your pussy (frase no literal en sentido sugerente)",
+      "translation": "abre las piernas"
+    },
+    {
+      "word": "Fade in",
+      "translation": "entrar/aparecer gradualmente"
+    },
+    {
+      "word": "Rally your fucking crew",
+      "translation": "reúne a tu maldita pandilla"
+    },
+    {
+      "word": "Give it your best shot",
+      "translation": "da lo mejor de ti"
+    },
+    {
+      "word": "For the lulz",
+      "translation": "por diversión"
+    }
+  ],
+  "count": 97,
+  "dialogues": 1583,
+  "duration": 108
+}

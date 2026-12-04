@@ -1,0 +1,282 @@
+{
+  "title": "Seberg",
+  "level": "B1-B2",
+  "levelDetail": {
+    "nivel": "B1-B2",
+    "puntaje": 3.36,
+    "senales": {
+      "vocabulario": 3.41,
+      "dialogos": 3.06,
+      "temas": 3.65
+    },
+    "vocabulario": {
+      "distribucion": {
+        "A1": 12.4,
+        "A2": 14.7,
+        "B1": 17.8,
+        "B2": 26.6,
+        "C1": 7.1,
+        "C2": 21.3
+      },
+      "densidad": 5.7
+    },
+    "dialogos": {
+      "cobertura95": 2.96,
+      "ppm": 163.2
+    },
+    "temas": [
+      "cine y espectáculo"
+    ]
+  },
+  "englishAnalysis": "",
+  "tmdb": {
+    "overview": "A un joven y ambicioso agente del FBI, Jack Solomon (Jack O’Connell), le encargan investigar a la estrella de cine francesa Jean Seberg, cuando la actriz se ve envuelta en el tumultuoso movimiento por los derechos civiles a finales de la década de 1960 en Los Ángeles. La relación de Seberg con el activista de los derechos civiles Hakim Jamal (Anthony Mackie) la convirtió en blanco de los despiadados intentos del FBI de interrumpir, desacreditar y exponer el movimiento del Black Power.",
+    "photos": [
+      "https://image.tmdb.org/t/p/w780/cdMfn0Jr9RGqKkaX9HyR5l1kiYy.jpg",
+      "https://image.tmdb.org/t/p/w780/oQRxiQb1cB6d2hPyBfuQ4NTDMBX.jpg",
+      "https://image.tmdb.org/t/p/w780/A6qXVdeYD6BMai87tUKFxzSoOFT.jpg",
+      "https://image.tmdb.org/t/p/w780/oY2Qz0aZ9Pi6ftUkMX3tdnCFtOU.jpg",
+      "https://image.tmdb.org/t/p/w780/hsQhuOilh9LkpAYGKWYz65p2pcg.jpg",
+      "https://image.tmdb.org/t/p/w780/nwdCBnwDUqaZSfF9WGDtjSGvt1p.jpg"
+    ]
+  },
+  "posterUrl": "https://image.tmdb.org/t/p/w500/kv78WJ2YvWyk3c32sbOGFh64xcs.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/cdMfn0Jr9RGqKkaX9HyR5l1kiYy.jpg",
+  "vocabulary": [
+    {
+      "word": "Barricade (verbo)",
+      "translation": "hacer/levantar barricadas"
+    },
+    {
+      "word": "Put gray (verbo parcialmente no literal)",
+      "translation": "poner canas"
+    },
+    {
+      "word": "Racial tensions flared over the weekend",
+      "translation": "las tensiones raciales se recrudecieron durante el fin de semana"
+    },
+    {
+      "word": "Junk (verbo)",
+      "translation": "deshacerse"
+    },
+    {
+      "word": "They had me in technical there",
+      "translation": "ahí me pusieron en la clase de tecnología"
+    },
+    {
+      "word": "Cocksucker (despectivo)",
+      "translation": "cabrón"
+    },
+    {
+      "word": "Doper",
+      "translation": "drogadicto"
+    },
+    {
+      "word": "For a short spell",
+      "translation": "durante un breve periodo"
+    },
+    {
+      "word": "Nut house",
+      "translation": "manicomio"
+    },
+    {
+      "word": "Who put this wire in?",
+      "translation": "¿Quién instaló/puso este cable?"
+    },
+    {
+      "word": "Can you bring the middle up any?",
+      "translation": "¿Podrías subir un poco la parte del medio?"
+    },
+    {
+      "word": "Top-range frequencies",
+      "translation": "frecuencias más altas"
+    },
+    {
+      "word": "A great turn-out",
+      "translation": "una gran participación/asistencia"
+    },
+    {
+      "word": "Patch it through",
+      "translation": "conéctalo"
+    },
+    {
+      "word": "Lunks",
+      "translation": "torpes, tontos, patanes"
+    },
+    {
+      "word": "An itty-bitty seat",
+      "translation": "un asiento bien chiquito"
+    },
+    {
+      "word": "Honky (semidespectivo)",
+      "translation": "blanco, gringo"
+    },
+    {
+      "word": "In step with",
+      "translation": "en sintonía con"
+    },
+    {
+      "word": "Talent drive",
+      "translation": "campaña de reclutamiento de talentos"
+    },
+    {
+      "word": "Maybe she's got a taste for",
+      "translation": "quizás a ella le guste"
+    },
+    {
+      "word": "Behind a billy club (no literal)",
+      "translation": "detrás de una porra"
+    },
+    {
+      "word": "The wee hours of the night",
+      "translation": "las primeras horas de la noche"
+    },
+    {
+      "word": "Clicks off (acotación)",
+      "translation": "se apaga"
+    },
+    {
+      "word": "For bug and wire",
+      "translation": "para colocar micrófonos ocultos y dispositivos de escucha"
+    },
+    {
+      "word": "Very badly (no literal)",
+      "translation": "muchísimo, con todas mis fuerzas"
+    },
+    {
+      "word": "The emotional toll",
+      "translation": "el impacto emocional"
+    },
+    {
+      "word": "Grit and steel",
+      "translation": "determinación y fortaleza"
+    },
+    {
+      "word": "Wager (verbo)",
+      "translation": "apostar (sobre algo que es así)"
+    },
+    {
+      "word": "Wave a shotgun (verbo)",
+      "translation": "agitar una escopeta"
+    },
+    {
+      "word": "They get me instead",
+      "translation": "pero en su lugar se quedan conmigo"
+    },
+    {
+      "word": "It's a real firecracker",
+      "translation": "es una verdadera maravilla"
+    },
+    {
+      "word": "Take a toke (parcialmente no literal)",
+      "translation": "date una calada"
+    },
+    {
+      "word": "A little reefer would take the edge off him",
+      "translation": "un poco de marihuana lo relajaría un poco"
+    },
+    {
+      "word": "Hors d'oeuvres (en francés)",
+      "translation": "aperitivos Jive (verbo) encajar, identificar"
+    },
+    {
+      "word": "In the crosshairs",
+      "translation": "en la mira"
+    },
+    {
+      "word": "Float the affair down the river",
+      "translation": "deja que el asunto se deslice río abajo"
+    },
+    {
+      "word": "See what it hits",
+      "translation": "a ver con qué se topa"
+    },
+    {
+      "word": "You swing by in your limousine",
+      "translation": "te pasas por aquí en tu limusina"
+    },
+    {
+      "word": "Looking sharp (expresión)",
+      "translation": "te ves muy bien"
+    },
+    {
+      "word": "Knuckle",
+      "translation": "nudillo"
+    },
+    {
+      "word": "Whir (sustantivo aparte de chirrido)",
+      "translation": "zumbido"
+    },
+    {
+      "word": "Bedsprings",
+      "translation": "resortes de la cama"
+    },
+    {
+      "word": "They've tapped our phones",
+      "translation": "nos han puesto los teléfonos bajo escucha"
+    },
+    {
+      "word": "Don't make a big deal (frase no literal)",
+      "translation": "no le des tanta importancia"
+    },
+    {
+      "word": "Pretty close call",
+      "translation": "estuvo muy cerca"
+    },
+    {
+      "word": "That's so completely messed up",
+      "translation": "eso está completamente mal"
+    },
+    {
+      "word": "Pick (something) up (no alusivo a recoger)",
+      "translation": "retomar algo"
+    },
+    {
+      "word": "Come apart",
+      "translation": "desmoronarse"
+    },
+    {
+      "word": "They wouldn't let up",
+      "translation": "no se daban por vencidos"
+    },
+    {
+      "word": "I had the phones taken out months ago",
+      "translation": "hace meses que me quitaron los teléfonos"
+    },
+    {
+      "word": "You just got caught in the crossfire",
+      "translation": "te acabas de ver envuelto en un fuego cruzado"
+    },
+    {
+      "word": "You're out of line (frase no literal)",
+      "translation": "te estás pasando de la raya"
+    },
+    {
+      "word": "Before I bust you down a pay grade!",
+      "translation": "¡Antes de que te baje un nivel salarial!"
+    },
+    {
+      "word": "S'il te plait (en francés)",
+      "translation": "por favor"
+    },
+    {
+      "word": "Bug (sustantivo alusivo a un objeto de grabación)",
+      "translation": "micrófono oculto"
+    },
+    {
+      "word": "Libelous piece (parcialmente no literal)",
+      "translation": "artículo difamatorio"
+    },
+    {
+      "word": "Log (verbo)",
+      "translation": "registrar"
+    },
+    {
+      "word": "Preclude (verbo)",
+      "translation": "evitar, impedir"
+    }
+  ],
+  "count": 58,
+  "dialogues": 1017,
+  "duration": 103
+}

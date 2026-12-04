@@ -249,8 +249,8 @@ def contextos(subtitulos, entradas):
 def main():
     """Relee los diálogos de todas las fichas y rehace data/contextos.json con el vocabulario de data/pelis/."""
     import fichas as F
-    from conteo import contar_dialogos, leer_lineas
-    from rutas import DATA, absoluta
+    from conteo import contar_dialogos
+    from rutas import DATA
     salida, encontradas, total = {}, 0, 0
     for ficha in F.cargar(estricto=False)[0]:
         ruta = os.path.join(DATA, 'pelis', f"{ficha['titulo']}.json")
@@ -261,7 +261,7 @@ def main():
         for d in ficha['pdfs'].get('dialogos', []):
             r_pdf = F.ruta_dialogo(d)
             m = re.search(r'Season\s*(\d+)', r_pdf, re.I)
-            subtitulos += contar_dialogos(leer_lineas(absoluta(r_pdf)), es_serie=ficha['tipo'] == 'serie',
+            subtitulos += contar_dialogos(F.lineas_dialogo(d), es_serie=ficha['tipo'] == 'serie',
                                           temporada=int(m.group(1)) if m else 1, episodio_fijo=F.episodio_fijo(d),
                                           con_textos=True)['subtitulos']
         datos = json.load(open(ruta, encoding='utf-8'))

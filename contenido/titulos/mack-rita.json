@@ -1,0 +1,41 @@
+{
+  "titulo": "Mack & Rita",
+  "tipo": "pelicula",
+  "clasificacion": "+14",
+  "duracion": 95,
+  "tmdb": {
+    "tipo": "movie",
+    "id": 808087
+  },
+  "estreno": "2022-08-12",
+  "generos": [
+    "Comedia",
+    "Fantasía",
+    "Drama"
+  ],
+  "analisis": "",
+  "sinopsis": "Una joven escritora en busca de inspiración despierta mágicamente atrapada en el cuerpo de una mujer de 70 años. Experimentará por primera vez la libertad de ser quien es sin los miedos de la juventud.",
+  "poster": "https://image.tmdb.org/t/p/w500/rhJDDzGZitrGpW3ELmFhdCEFx9g.jpg",
+  "fondo": "https://image.tmdb.org/t/p/original/wVxXFz8VLmUts2dpJ0rK38Mi4Qv.jpg",
+  "fotos": [
+    "https://image.tmdb.org/t/p/w780/wVxXFz8VLmUts2dpJ0rK38Mi4Qv.jpg",
+    "https://image.tmdb.org/t/p/w780/3MF4KQpDEZEKxAyOFxFFP64Q70Y.jpg",
+    "https://image.tmdb.org/t/p/w780/4wsHwNphr7g3oAgzmy0PzikEUp6.jpg",
+    "https://image.tmdb.org/t/p/w780/jYFdcKyHKOPPiewWr7DykzswbV8.jpg",
+    "https://image.tmdb.org/t/p/w780/tmVqfgy7DI0EZhpoaweLi2wcIN9.jpg",
+    "https://image.tmdb.org/t/p/w780/5S0acOe0xV6cGw9Ae44MQMC8myH.jpg"
+  ],
+  "realeza": {
+    "Elizabeth Lail": [
+      "actua"
+    ]
+  },
+  "pdfs": {
+    "vocabulario": [
+      "Vocabularios/2027/Palabras desconocidas de Mack & Rita (lista definitiva).pdf"
+    ],
+    "dialogos": [
+      "Diálogos/Diálogos pelis 2027/Dialogues from Mack & Rita to improve the vocabulary in English.pdf"
+    ]
+  }
+}

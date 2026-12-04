@@ -3,22 +3,22 @@
   "level": "B2",
   "levelDetail": {
     "nivel": "B2",
-    "puntaje": 4.24,
+    "puntaje": 4.22,
     "senales": {
-      "vocabulario": 4.58,
+      "vocabulario": 4.55,
       "dialogos": 3.35,
-      "temas": 4.32
+      "temas": 4.31
     },
     "vocabulario": {
       "distribucion": {
-        "A1": 6.7,
-        "A2": 6.7,
+        "A1": 6.8,
+        "A2": 6.6,
         "B1": 11.4,
-        "B2": 27.9,
-        "C1": 18.0,
-        "C2": 29.3
+        "B2": 28.0,
+        "C1": 18.1,
+        "C2": 29.1
       },
-      "densidad": 9.7
+      "densidad": 9.5
     },
     "dialogos": {
       "cobertura95": 3.25,
@@ -731,6 +731,31 @@
         "name": "The Romance Resonance",
         "still_path": "https://image.tmdb.org/t/p/w500/y6jm6HlK6b2EaOitYUjapVLDQq0.jpg",
         "overview": "El descubrimiento cientifico mas importante de Sheldon lo hace sentir como un fraude. Mientras tanto, el gesto romantico de Howard con Bernadette hace a Penny llevar su juego con Leonard aun mas lejos."
+      },
+      "S07E07": {
+        "name": "The Proton Displacement",
+        "still_path": "https://image.tmdb.org/t/p/w500/j1NUVbJ36CaGqjgFJDi0xR47YON.jpg",
+        "overview": "Cuando el profesor Proton le solicita ayuda a Leonard con su experimento, Sheldon se desquita, haciéndose amigo del rival de Proton... Bill Nye."
+      },
+      "S07E08": {
+        "name": "The Itchy Brain Simulation",
+        "still_path": "https://image.tmdb.org/t/p/w500/hHU9wgntzMzHneZ8quyVzAsuMa9.jpg",
+        "overview": "Cuando un error sale a la luz, Sheldon hace caminar una milla en sus zapatos, a Leonard. Penny decide enfrentarse a la ex de Raj."
+      },
+      "S07E09": {
+        "name": "The Thanksgiving Decoupling",
+        "still_path": "https://image.tmdb.org/t/p/w500/wz5UxaCaHm7cehjD2uqxHLLI29s.jpg",
+        "overview": "Cuando el grupo decide pasar la noche de Acción de Gracias en casa de la señora Wolowitz, Sheldon protesta; Leonard y Penny lidian con un error del pasado."
+      },
+      "S07E10": {
+        "name": "The Discovery Dissipation",
+        "still_path": "https://image.tmdb.org/t/p/w500/eNEHrIcKPR62YiXQNxRZ3VRUjIG.jpg",
+        "overview": "Amy y Leonard intentan ayudar a Sheldon a luchar contra su vergüenza. Raj se queda con Bernadette y Howard durante una semana."
+      },
+      "S07E11": {
+        "name": "The Cooper Extraction",
+        "still_path": "https://image.tmdb.org/t/p/w500/x5IPGYLsPs2XQVi1jzg7Pk6QYE3.jpg",
+        "overview": "Mientras Sheldon está en Texas, todos se reúnen para decorar el árbol de Navidad del apartamento y cada uno se da cuenta cuánto ha influenciado en sus vidas."
       }
     }
   },
@@ -27911,9 +27936,648 @@
       "count": 39,
       "dialogues": 488,
       "duration": 21
+    },
+    {
+      "code": "S07E07",
+      "name": "S07E07",
+      "level": "B1",
+      "levelDetail": {
+        "nivel": "B1",
+        "puntaje": 3.3,
+        "senales": {
+          "vocabulario": 3.27,
+          "dialogos": 3.04,
+          "temas": 3.85
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 11.1,
+            "A2": 0.0,
+            "B1": 22.2,
+            "B2": 44.4,
+            "C1": 16.7,
+            "C2": 5.6
+          },
+          "densidad": 4.0
+        },
+        "dialogos": {
+          "cobertura95": 2.99,
+          "ppm": 158.7
+        },
+        "temas": [
+          "médica y de salud"
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "What prescription are you getting filled?",
+          "translation": "¿Qué receta vas a surtir?"
+        },
+        {
+          "word": "Nano vacuum tubes",
+          "translation": "nanotubos de vacío"
+        },
+        {
+          "word": "By some old has-been",
+          "translation": "por algún viejo en decadencia"
+        },
+        {
+          "word": "Rust (verbo)",
+          "translation": "oxidar"
+        },
+        {
+          "word": "Phony (adjetivo)",
+          "translation": "farsante"
+        },
+        {
+          "word": "That's kind of a stretch (parcialmente no literal)",
+          "translation": "eso es un poco exagerado"
+        },
+        {
+          "word": "Coy",
+          "translation": "tímido"
+        },
+        {
+          "word": "Beads",
+          "translation": "cuentas"
+        },
+        {
+          "word": "You're a washed-up has-been",
+          "translation": "eres un fracasado que ya no vale nada"
+        },
+        {
+          "word": "Crucible",
+          "translation": "crisol"
+        },
+        {
+          "word": "She's just chins (frase no literal)",
+          "translation": "no tiene más que papada"
+        },
+        {
+          "word": "Bond (verbo)",
+          "translation": "unir"
+        },
+        {
+          "word": "Put up with",
+          "translation": "aguantar (una persona o algo)"
+        },
+        {
+          "word": "Trustworthy",
+          "translation": "de confianza"
+        },
+        {
+          "word": "I can take a lock of your hair (parcialmente no literal)",
+          "translation": "puedo quedarme con un mechón de tu cabello"
+        },
+        {
+          "word": "They are in a bunch",
+          "translation": "están todos juntos"
+        },
+        {
+          "word": "It's a lightsaber belt buckle",
+          "translation": "Es una hebilla de cinturón con forma de sable láser"
+        },
+        {
+          "word": "What a blast-off it is",
+          "translation": "qué despegue tan espectacular"
+        }
+      ],
+      "count": 18,
+      "dialogues": 450,
+      "duration": 20
+    },
+    {
+      "code": "S07E08",
+      "name": "S07E08",
+      "level": "B2",
+      "levelDetail": {
+        "nivel": "B2",
+        "puntaje": 3.94,
+        "senales": {
+          "vocabulario": 4.14,
+          "dialogos": 3.07,
+          "temas": 4.55
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 5.0,
+            "A2": 5.0,
+            "B1": 5.0,
+            "B2": 30.0,
+            "C1": 25.0,
+            "C2": 30.0
+          },
+          "densidad": 4.3
+        },
+        "dialogos": {
+          "cobertura95": 2.94,
+          "ppm": 165.7
+        },
+        "temas": []
+      },
+      "vocabulary": [
+        {
+          "word": "Lapel",
+          "translation": "solapa"
+        },
+        {
+          "word": "Flip out (verbo frasal no literal)",
+          "translation": "enloquecer"
+        },
+        {
+          "word": "Disregard (verbo)",
+          "translation": "ignorar"
+        },
+        {
+          "word": "Stick a coat hanger",
+          "translation": "meter una percha/gancho de ropa"
+        },
+        {
+          "word": "Pester (verbo)",
+          "translation": "molestar"
+        },
+        {
+          "word": "go out of business (verbo)",
+          "translation": "cerrar sus puertas"
+        },
+        {
+          "word": "He's at home, a blubbering mess",
+          "translation": "está en casa, hecho un mar de lágrimas"
+        },
+        {
+          "word": "Have his/her back (verbo)",
+          "translation": "apoyar"
+        },
+        {
+          "word": "You could reimburse the video store owner's next of kin",
+          "translation": "podrías reembolsar a los familiares más cercanos del dueño de la tienda de videos"
+        },
+        {
+          "word": "The next of kin thing",
+          "translation": "lo de los familiares más cercanos"
+        },
+        {
+          "word": "How come it's never love handles and flop sweat? (pregunta parcialmente no literal)",
+          "translation": "¿Por qué nunca se habla de los michelines ni del sudor de los nervios?"
+        },
+        {
+          "word": "Next of kin",
+          "translation": "familiar más cercano"
+        },
+        {
+          "word": "A skin graft",
+          "translation": "un injerto de piel"
+        },
+        {
+          "word": "Crumb",
+          "translation": "miga"
+        },
+        {
+          "word": "Lovemaking partners",
+          "translation": "parejas sexuales"
+        },
+        {
+          "word": "A novelty squirt flower",
+          "translation": "una flor de juguete que echa agua"
+        },
+        {
+          "word": "Over some peanut brittle in a can (parcialmente no literal)",
+          "translation": "mientras comemos un poco de turrón de maní en lata"
+        },
+        {
+          "word": "Long-lost relatives",
+          "translation": "familiares que no has visto en mucho tiempo"
+        },
+        {
+          "word": "A teachable moment",
+          "translation": "un momento propicio para aprender"
+        },
+        {
+          "word": "A little something-something on the side (frase no literal)",
+          "translation": "un detallito extra"
+        }
+      ],
+      "count": 20,
+      "dialogues": 460,
+      "duration": 20
+    },
+    {
+      "code": "S07E09",
+      "name": "S07E09",
+      "level": "B2",
+      "levelDetail": {
+        "nivel": "B2",
+        "puntaje": 3.66,
+        "senales": {
+          "vocabulario": 3.84,
+          "dialogos": 3.07,
+          "temas": 3.93
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 20.7,
+            "A2": 6.9,
+            "B1": 10.3,
+            "B2": 17.2,
+            "C1": 10.3,
+            "C2": 34.5
+          },
+          "densidad": 6.9
+        },
+        "dialogos": {
+          "cobertura95": 2.8,
+          "ppm": 176.9
+        },
+        "temas": []
+      },
+      "vocabulary": [
+        {
+          "word": "Your stocky build",
+          "translation": "tu complexión robusta"
+        },
+        {
+          "word": "Why would you push a cow over?",
+          "translation": "¿Por qué empujarías a una vaca para que se caiga?"
+        },
+        {
+          "word": "Bald refusal",
+          "translation": "negativa rotunda"
+        },
+        {
+          "word": "Her gout's flaring up",
+          "translation": "le está dando un ataque de gota"
+        },
+        {
+          "word": "As a goof",
+          "translation": "por diversión"
+        },
+        {
+          "word": "You need to get this taken care of",
+          "translation": "tienes que resolver esto"
+        },
+        {
+          "word": "Resounding",
+          "translation": "rotundo"
+        },
+        {
+          "word": "That's just off the top of my head (frase no literal)",
+          "translation": "es lo primero que se me ocurre"
+        },
+        {
+          "word": "Annulment",
+          "translation": "anulación"
+        },
+        {
+          "word": "Wad",
+          "translation": "fajo"
+        },
+        {
+          "word": "Slave away",
+          "translation": "trabajar sin descanso"
+        },
+        {
+          "word": "Gravy boat",
+          "translation": "salsera"
+        },
+        {
+          "word": "You're on corn, gravy and yam detail",
+          "translation": "Te toca encargarte del maíz, la salsa y el camote"
+        },
+        {
+          "word": "I'll be over here basting my ass off (parcialmente no literal)",
+          "translation": "yo estaré por aquí sudando la gota gorda"
+        },
+        {
+          "word": "How do you not make a first down there?",
+          "translation": "¿Cómo es posible que no logren un primer avance ahí?"
+        },
+        {
+          "word": "They should have run it off-tackle",
+          "translation": "deberían haberlo ejecutado por fuera del tackle"
+        },
+        {
+          "word": "I'm getting ready to weigh in again",
+          "translation": "me estoy preparando para volver a pesarme"
+        },
+        {
+          "word": "A quick slant to a wideout",
+          "translation": "un pase rápido en diagonal hacia un receptor abierto"
+        },
+        {
+          "word": "We'll keep it down",
+          "translation": "hablaremos en voz baja"
+        },
+        {
+          "word": "Thicken (verbo)",
+          "translation": "espesar"
+        },
+        {
+          "word": "figurine",
+          "translation": "figurita"
+        },
+        {
+          "word": "Blow the game (verbo)",
+          "translation": "arruinar el partido"
+        },
+        {
+          "word": "Stir (verbo)",
+          "translation": "revolver, agitar"
+        },
+        {
+          "word": "Get this over with",
+          "translation": "acabar con esto de una vez"
+        },
+        {
+          "word": "Impersonator",
+          "translation": "imitador"
+        },
+        {
+          "word": "Good call (expresión)",
+          "translation": "buena decisión/idea"
+        },
+        {
+          "word": "Shape up",
+          "translation": "perfilarse"
+        },
+        {
+          "word": "And throw around the old pigskin (parcialmente no literal)",
+          "translation": "Y a lanzar el viejo balón de piel de cerdo"
+        },
+        {
+          "word": "Did so! (expresión)",
+          "translation": "¡Pues sí que lo hice!"
+        }
+      ],
+      "count": 29,
+      "dialogues": 420,
+      "duration": 19
+    },
+    {
+      "code": "S07E10",
+      "name": "S07E10",
+      "level": "B2",
+      "levelDetail": {
+        "nivel": "B2",
+        "puntaje": 3.65,
+        "senales": {
+          "vocabulario": 3.76,
+          "dialogos": 3.19,
+          "temas": 3.99
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 6.5,
+            "A2": 9.7,
+            "B1": 16.1,
+            "B2": 29.0,
+            "C1": 29.0,
+            "C2": 9.7
+          },
+          "densidad": 6.2
+        },
+        "dialogos": {
+          "cobertura95": 2.87,
+          "ppm": 180.8
+        },
+        "temas": [
+          "científica y técnica"
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "I was off by a factor of (parcialmente no literal)",
+          "translation": "me equivoqué por un factor de"
+        },
+        {
+          "word": "On a blunder",
+          "translation": "por un error garrafal"
+        },
+        {
+          "word": "Your calculations are way off",
+          "translation": "tus cálculos están muy desfasados"
+        },
+        {
+          "word": "Down the path toward a",
+          "translation": "por el camino hacia un"
+        },
+        {
+          "word": "Freak (adjetivo)",
+          "translation": "bicho raro"
+        },
+        {
+          "word": "By some morning zoo shock jock",
+          "translation": "por algún locutor sensacionalista de un programa matutino de radio"
+        },
+        {
+          "word": "Jar",
+          "translation": "frasco, tarro"
+        },
+        {
+          "word": "Tent (verbo)",
+          "translation": "cubrir con lona"
+        },
+        {
+          "word": "Next time you're stuck for a tweet",
+          "translation": "La próxima vez que no se te ocurra nada para un tuit"
+        },
+        {
+          "word": "I do public speaking",
+          "translation": "me dedico a dar charlas públicas"
+        },
+        {
+          "word": "I'm back down to nine friends (parcialmente no literal)",
+          "translation": "ya solo tengo nueve amigos"
+        },
+        {
+          "word": "By taking away my only claim to fame?",
+          "translation": "¿Quitándome mi único motivo de orgullo?"
+        },
+        {
+          "word": "Unlikely",
+          "translation": "insólito, inesperado, improbable"
+        },
+        {
+          "word": "But we're ganged up on you",
+          "translation": "Pero nos hemos unido contra ti"
+        },
+        {
+          "word": "Pick up coffee (verbo no literal)",
+          "translation": "ir a buscar café"
+        },
+        {
+          "word": "Peppermint",
+          "translation": "menta"
+        },
+        {
+          "word": "You're gonna knock it out of the park (frase no literal)",
+          "translation": "te va a salir de maravilla"
+        },
+        {
+          "word": "Just stop showing me up (parcialmente no literal)",
+          "translation": "ya deja de hacerme quedar mal"
+        },
+        {
+          "word": "Concede (verbo en sentido no literal)",
+          "translation": "admitir, reconocer"
+        },
+        {
+          "word": "Ploy",
+          "translation": "artimaña"
+        },
+        {
+          "word": "Don't give him a hard time (parcialmente no literal)",
+          "translation": "No le hagas la vida difícil"
+        },
+        {
+          "word": "You could take things back for a living",
+          "translation": "podrías ganarte la vida devolviendo cosas"
+        },
+        {
+          "word": "That was uncalled for",
+          "translation": "eso estuvo de más"
+        },
+        {
+          "word": "You need a little fattening up",
+          "translation": "necesitas engordar un poco"
+        },
+        {
+          "word": "Half-assing our marriage",
+          "translation": "Tomarnos nuestro matrimonio a la ligera"
+        },
+        {
+          "word": "Crate (en algunos contextos)",
+          "translation": "jaula"
+        },
+        {
+          "word": "Go for a nice walk (verbo)",
+          "translation": "salir a dar un paseo agradable"
+        },
+        {
+          "word": "Relationships are a give or take (frase no literal)",
+          "translation": "Las relaciones se basan en el dar y recibir"
+        },
+        {
+          "word": "A snooze",
+          "translation": "un rollo/aburrimiento"
+        },
+        {
+          "word": "Do a shot (verbo en juntas con amigos)",
+          "translation": "tomar un trago"
+        },
+        {
+          "word": "This would be one hell of a drinking game",
+          "translation": "este sería un juego de tragos de locos"
+        }
+      ],
+      "count": 31,
+      "dialogues": 503,
+      "duration": 19
+    },
+    {
+      "code": "S07E11",
+      "name": "S07E11",
+      "level": "B1",
+      "levelDetail": {
+        "nivel": "B1",
+        "puntaje": 3.23,
+        "senales": {
+          "vocabulario": 3.29,
+          "dialogos": 2.74,
+          "temas": 3.76
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 17.6,
+            "A2": 0.0,
+            "B1": 5.9,
+            "B2": 52.9,
+            "C1": 11.8,
+            "C2": 11.8
+          },
+          "densidad": 3.8
+        },
+        "dialogos": {
+          "cobertura95": 2.78,
+          "ppm": 151.9
+        },
+        "temas": []
+      },
+      "vocabulary": [
+        {
+          "word": "I’m filling in for",
+          "translation": "estoy sustituyendo a mi esposo"
+        },
+        {
+          "word": "Ornament-spacing template",
+          "translation": "plantilla para el espaciado de adornos"
+        },
+        {
+          "word": "It's holding strong",
+          "translation": "se mantiene firme"
+        },
+        {
+          "word": "How that would have gone down",
+          "translation": "cómo se habría desarrollado eso"
+        },
+        {
+          "word": "she nailed it (frase no literal)",
+          "translation": "lo hizo a la perfección"
+        },
+        {
+          "word": "set (someone) up",
+          "translation": "tender uns trampa a alguien"
+        },
+        {
+          "word": "Open wide (expresión)",
+          "translation": "abre bien la boca"
+        },
+        {
+          "word": "saw (verbo no alusivo a ver)",
+          "translation": "serrar, cortar, serruchar (de cortar con una sierra)"
+        },
+        {
+          "word": "Out of the picture (frase no literal)",
+          "translation": "fuera de juego"
+        },
+        {
+          "word": "a tad",
+          "translation": "un poco"
+        },
+        {
+          "word": "I'm saving myself (frase no literal)",
+          "translation": "me estoy reservando"
+        },
+        {
+          "word": "bespectacled",
+          "translation": "con lentes"
+        },
+        {
+          "word": "I'm the enabler who once deep-fried a pancake",
+          "translation": "Soy el que una vez frió un panqueque en aceite"
+        },
+        {
+          "word": "If you can make it through the Green Lantern movie",
+          "translation": "Si logras aguantar hasta el final de la película de Linterna Verde"
+        },
+        {
+          "word": "Span",
+          "translation": "capacidad"
+        },
+        {
+          "word": "He's so into me (frase no literal)",
+          "translation": "Está muy enamorado de mí."
+        },
+        {
+          "word": "Put up or shut up, you make it (frase no literal)",
+          "translation": "O actúas o te callas, tú decides"
+        }
+      ],
+      "count": 17,
+      "dialogues": 445,
+      "duration": 21
     }
   ],
-  "count": 5506,
-  "dialogues": 56845,
-  "duration": 2907
+  "count": 5621,
+  "dialogues": 59123,
+  "duration": 3006
 }

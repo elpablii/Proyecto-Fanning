@@ -1,0 +1,1047 @@
+{
+  "title": "GTA San Andreas Part I (In the Beginning - The Green Sabre)",
+  "level": "B2",
+  "levelDetail": {
+    "nivel": "B2",
+    "puntaje": 3.95,
+    "senales": {
+      "vocabulario": 4.2,
+      "dialogos": 3.35,
+      "temas": 4.0
+    },
+    "vocabulario": {
+      "distribucion": {
+        "A1": 14.0,
+        "A2": 11.2,
+        "B1": 10.8,
+        "B2": 34.4,
+        "C1": 14.4,
+        "C2": 15.2
+      },
+      "densidad": 20.2
+    },
+    "dialogos": {
+      "cobertura95": 3.35,
+      "ppm": 154.6
+    },
+    "temas": [
+      "crimen, drogas y calle"
+    ]
+  },
+  "englishAnalysis": "",
+  "tmdb": {
+    "overview": "",
+    "photos": []
+  },
+  "posterUrl": "/posters/gta-san-andreas.jpg",
+  "vocabulary": [
+    {
+      "word": "Fill out",
+      "translation": "rellenar, llenar"
+    },
+    {
+      "word": "Ease up",
+      "translation": "relájate"
+    },
+    {
+      "word": "What else you got shakin' Carl?",
+      "translation": "¿Qué más tienes entre manos, Carl?"
+    },
+    {
+      "word": "Gun down",
+      "translation": "disparar"
+    },
+    {
+      "word": "Don't bullshit me",
+      "translation": "no me vengas con tonterías"
+    },
+    {
+      "word": "That you don't bang? (traducción aproximada)",
+      "translation": "¿Que no te acuestas con nadie?"
+    },
+    {
+      "word": "We'll be right over",
+      "translation": "ya vamos para allá"
+    },
+    {
+      "word": "It’s not cut (frase no literal en autos)",
+      "translation": "no está tuneado"
+    },
+    {
+      "word": "Look who I found hanging around",
+      "translation": "mira a quién me he encontrado por aquí"
+    },
+    {
+      "word": "Eses (informal)",
+      "translation": "tipos"
+    },
+    {
+      "word": "Upstanding",
+      "translation": "de toda la vida"
+    },
+    {
+      "word": "Everybody blasts on fools first",
+      "translation": "todo el mundo se mete primero con los tontos"
+    },
+    {
+      "word": "Drive by! Incoming! (no literal)",
+      "translation": "¡Disparos desde un auto! ¡Vienen hacia acá!"
+    },
+    {
+      "word": "Keep up (expresión)",
+      "translation": "no te quedes atrás"
+    },
+    {
+      "word": "I got with them mother-fuckers though",
+      "translation": "me enfrenté a esos hijos de puta"
+    },
+    {
+      "word": "Chill the hell out",
+      "translation": "relajarse a lo grande"
+    },
+    {
+      "word": "We so busy set tripping, Ballas and Vagos",
+      "translation": "Estamos tan ocupados con nuestras peleas"
+    },
+    {
+      "word": "What's cracking with you?",
+      "translation": "¿Qué tal por ahí?"
+    },
+    {
+      "word": "What you strapped for?",
+      "translation": "¿Por qué andas tan enojado?"
+    },
+    {
+      "word": "Our hit up",
+      "translation": "nuestro graffiti"
+    },
+    {
+      "word": "Like a raggedy-ass motherfucker",
+      "translation": "Como un hijo de puta desaliñado"
+    },
+    {
+      "word": "He popped his membrane",
+      "translation": "se rompió la membrana"
+    },
+    {
+      "word": "I think I'll get cut up",
+      "translation": "creo que me van a hacer un corte"
+    },
+    {
+      "word": "Buster (adjetivo informal)",
+      "translation": "cobarde"
+    },
+    {
+      "word": "Man, you jacked up!",
+      "translation": "¡Vaya, sí que la cagaste!"
+    },
+    {
+      "word": "Busta (adjetivo informal)",
+      "translation": "idiota, tonto, cobarde"
+    },
+    {
+      "word": "Straight busta",
+      "translation": "tremendo cobarde"
+    },
+    {
+      "word": "He's been yapping on (parcialmente no literal)",
+      "translation": "no para de hablar"
+    },
+    {
+      "word": "Go hit up",
+      "translation": "ir al"
+    },
+    {
+      "word": "Roll again",
+      "translation": "volver a la carga"
+    },
+    {
+      "word": "Go hit shit up (no literal)",
+      "translation": "ponte a pintar (un graffiti)"
+    },
+    {
+      "word": "Spread out",
+      "translation": "dispersarse, separarse"
+    },
+    {
+      "word": "Tag",
+      "translation": "grafiti"
+    },
+    {
+      "word": "Watch for those rollers as I tag this up (frase no literal)",
+      "translation": "ten cuidado con esas ruedas mientras voy a por el grafiti"
+    },
+    {
+      "word": "Feddy (informal)",
+      "translation": "dinero"
+    },
+    {
+      "word": "You gotta keep it real (frase no literal)",
+      "translation": "hay que ser realista"
+    },
+    {
+      "word": "Yay (sustantivo informal en pandillas)",
+      "translation": "droga"
+    },
+    {
+      "word": "Make tight",
+      "translation": "unir (un grupo)"
+    },
+    {
+      "word": "You can't knock a homie's hustle (frase no literal)",
+      "translation": "no puedes criticar el esfuerzo de un amigo"
+    },
+    {
+      "word": "They're down with us",
+      "translation": "están de nuestro lado"
+    },
+    {
+      "word": "All they down with is money (frase no literal)",
+      "translation": "lo único que les importa es el dinero"
+    },
+    {
+      "word": "Chumps",
+      "translation": "tontos, idiotas"
+    },
+    {
+      "word": "Slang (verbo)",
+      "translation": "decir palabrotas, hablar mal"
+    },
+    {
+      "word": "Homeboy (no literal)",
+      "translation": "amigo"
+    },
+    {
+      "word": "Them base slangers going to be sorry now",
+      "translation": "esos traficantes de drogas se van a arrepentir ahora"
+    },
+    {
+      "word": "They ain't up to it",
+      "translation": "no están a la altura"
+    },
+    {
+      "word": "Grove Street don't bang anymore",
+      "translation": "en Grove Street ya no se pelean"
+    },
+    {
+      "word": "Get blow",
+      "translation": "drogarse"
+    },
+    {
+      "word": "Before you be laying on your back",
+      "translation": "antes de que acabes tirado de espaldas"
+    },
+    {
+      "word": "Base (sustantivo no literal en pandillas)",
+      "translation": "droga"
+    },
+    {
+      "word": "Damn dope fiends",
+      "translation": "malditos drogadictos"
+    },
+    {
+      "word": "Turf",
+      "translation": "césped, territorio"
+    },
+    {
+      "word": "Den",
+      "translation": "antro"
+    },
+    {
+      "word": "Let's shoot through (frase no literal)",
+      "translation": "vamos al grano"
+    },
+    {
+      "word": "Dope pushers",
+      "translation": "traficantes de droga"
+    },
+    {
+      "word": "Ninja these motherfuckers! (frase no literal)",
+      "translation": "¡Que les den a estos cabrones!"
+    },
+    {
+      "word": "Bask in the silence (verbo)",
+      "translation": "disfrutar el silencio"
+    },
+    {
+      "word": "Now that the base ain't getting pushed up in their faces (no literal)",
+      "translation": "ahora que ya no les están metiendo la base por los ojos"
+    },
+    {
+      "word": "They should be up for some real banging! (no literal)",
+      "translation": "¡Seguro que les apetece un buen polvo!"
+    },
+    {
+      "word": "Scope out",
+      "translation": "observar, echar un vistazo"
+    },
+    {
+      "word": "You’re a jinx!",
+      "translation": "¡Eres un gafe!"
+    },
+    {
+      "word": "All you managed to do",
+      "translation": "lo único que lograste hacer"
+    },
+    {
+      "word": "He's still real tore up about your moms (frase no literal)",
+      "translation": "sigue muy afectado por lo de tu mamá"
+    },
+    {
+      "word": "a clockwork wife",
+      "translation": "una esposa de cuerda"
+    },
+    {
+      "word": "Right down (verbo frasal)",
+      "translation": "anotar"
+    },
+    {
+      "word": "I ain't going to pencil whip you, fat sucker",
+      "translation": "no te voy a hacer trampa, gordo"
+    },
+    {
+      "word": "One-times come through, raided the spot",
+      "translation": "Los de una sola vez se presentaron y asaltaron el lugar"
+    },
+    {
+      "word": "Roll through",
+      "translation": "pasar por aquí"
+    },
+    {
+      "word": "Get ourselves strapped up",
+      "translation": "prepárense"
+    },
+    {
+      "word": "Cap your ass!",
+      "translation": "¡Cállate ya!"
+    },
+    {
+      "word": "Soften (verbo)",
+      "translation": "ablandar, suavizar"
+    },
+    {
+      "word": "Strap",
+      "translation": "correa"
+    },
+    {
+      "word": "You was rolling with Grove Street",
+      "translation": "Estabas con la pandilla de Grove Street"
+    },
+    {
+      "word": "You gotta fly the flag",
+      "translation": "tienes que enarbolar la bandera"
+    },
+    {
+      "word": "I just ain't got around to it yet",
+      "translation": "Es que todavía no he tenido tiempo de hacerlo"
+    },
+    {
+      "word": "Gunman",
+      "translation": "pistolero"
+    },
+    {
+      "word": "He's tripping (no literal)",
+      "translation": "está alucinando"
+    },
+    {
+      "word": "Do us a little drive by (forma no literal)",
+      "translation": "Vamos a darles una pasada a tiros"
+    },
+    {
+      "word": "We iced them! (frase no literal)",
+      "translation": "¡Les dimos una paliza!"
+    },
+    {
+      "word": "We can cap'em",
+      "translation": "podemos acabar con ellos"
+    },
+    {
+      "word": "You’re down with the Grove",
+      "translation": "estás del lado de los Grove"
+    },
+    {
+      "word": "Bia (informal)",
+      "translation": "chico"
+    },
+    {
+      "word": "I’m pinned down",
+      "translation": "estoy acorralado"
+    },
+    {
+      "word": "We need a ride out of here (frase no literal)",
+      "translation": "necesitamos que nos saquen de aquí"
+    },
+    {
+      "word": "Get heated (en algunos contextos)",
+      "translation": "calentar motores"
+    },
+    {
+      "word": "On our case (no literal)",
+      "translation": "nos están presionando"
+    },
+    {
+      "word": "This set tripping is killing the Families",
+      "translation": "estas trampas están acabando con los Families"
+    },
+    {
+      "word": "A no good narrow minded hypocrite gang banger",
+      "translation": "un pandillero hipócrita, de mente estrecha y sin valor"
+    },
+    {
+      "word": "Fuck (adjetivo)",
+      "translation": "cabrón"
+    },
+    {
+      "word": "Phone ahead (verbo)",
+      "translation": "llamar con anticipación"
+    },
+    {
+      "word": "Thigs (informal)",
+      "translation": "cosas"
+    },
+    {
+      "word": "Come along",
+      "translation": "aparecer"
+    },
+    {
+      "word": "You're up for a bounce (frase no literal)",
+      "translation": "te apetece dar una vuelta"
+    },
+    {
+      "word": "Holmes",
+      "translation": "amigo"
+    },
+    {
+      "word": "Being skinned",
+      "translation": "ser desollado/despellejado"
+    },
+    {
+      "word": "You got a nice ride",
+      "translation": "Tienes un auto muy bonito"
+    },
+    {
+      "word": "Maybe we'll get to kick it again (frase no literal)",
+      "translation": "quizás podamos volver a pasar un rato juntos"
+    },
+    {
+      "word": "I was just hitting you up",
+      "translation": "Solo te estaba mandando un mensaje"
+    },
+    {
+      "word": "No hoopties (no literal)",
+      "translation": "nada de autos destartalados"
+    },
+    {
+      "word": "I'll take you to the meet, vouch for you",
+      "translation": "Te llevaré al encuentro, responderé por ti"
+    },
+    {
+      "word": "What's the bi'ness?",
+      "translation": "¿Qué pasa?"
+    },
+    {
+      "word": "It's hard cash or your pink slip in the pot (frase no literal)",
+      "translation": "O pones dinero en efectivo o tu carta de despido va a parar al bote"
+    },
+    {
+      "word": "Then you pull up and race (frase no literal)",
+      "translation": "Luego te pones en marcha y corres"
+    },
+    {
+      "word": "This till overlooking East Beach",
+      "translation": "Desde aquí se ve East Beach"
+    },
+    {
+      "word": "Let's creep in and then bounce out",
+      "translation": "entremos a escondidas y luego salgamos pitando"
+    },
+    {
+      "word": "Lockup garage",
+      "translation": "garaje cerrado"
+    },
+    {
+      "word": "That was a real breeze (frase no literal)",
+      "translation": "eso fue pan comido"
+    },
+    {
+      "word": "Sauté (verbo)",
+      "translation": "saltear, freír"
+    },
+    {
+      "word": "Midget",
+      "translation": "enano"
+    },
+    {
+      "word": "Brew",
+      "translation": "cerveza casera/artisanal"
+    },
+    {
+      "word": "Don't be sweating me",
+      "translation": "no me estés presionando"
+    },
+    {
+      "word": "Just down the way",
+      "translation": "un poco más adelante"
+    },
+    {
+      "word": "Square business (no literal)",
+      "translation": "negocio de primera"
+    },
+    {
+      "word": "I ain't rising to your shit (frase no literal)",
+      "translation": "No voy a entrar en tu juego"
+    },
+    {
+      "word": "Set off",
+      "translation": "arrancar, partir"
+    },
+    {
+      "word": "We gonna smoke those Ballas assholes (parcialmente no literal)",
+      "translation": "Vamos a darles una paliza a esos cabrones de los Ballas"
+    },
+    {
+      "word": "Stamp out",
+      "translation": "largarse de aquí"
+    },
+    {
+      "word": "Driveway",
+      "translation": "calzada, entrada de autos"
+    },
+    {
+      "word": "Your stuff was tight (frase no literal)",
+      "translation": "lo que hiciste estuvo genial"
+    },
+    {
+      "word": "Stash (verbo)",
+      "translation": "guardar, esconder"
+    },
+    {
+      "word": "Joint (en fumar)",
+      "translation": "porro"
+    },
+    {
+      "word": "That ain't it either",
+      "translation": "tampoco es eso"
+    },
+    {
+      "word": "Go hit the wet (frase no literal)",
+      "translation": "ve a darlo todo"
+    },
+    {
+      "word": "He's a ninja clockwork, real dependable",
+      "translation": "Es un ninja mecánico, realmente confiable"
+    },
+    {
+      "word": "You gotta stick by yo'holmies! (frase no literal e informal)",
+      "translation": "¡Tienes que apoyar a tus amigos!: ¡Tienes que apoyar a tus amigos!"
+    },
+    {
+      "word": "A storage",
+      "translation": "un almacén"
+    },
+    {
+      "word": "That shit was tight (frase no literal)",
+      "translation": "eso estuvo genial"
+    },
+    {
+      "word": "You wanna roll?",
+      "translation": "¿Te apetece dar una vuelta?"
+    },
+    {
+      "word": "Pull up (en conducción)",
+      "translation": "detenerse"
+    },
+    {
+      "word": "Joyriding",
+      "translation": "conducir por diversión"
+    },
+    {
+      "word": "Perpetrating like he bangin' (frase no literal)",
+      "translation": "actúa como si estuviera dándose un buen revolcón"
+    },
+    {
+      "word": "Diss (verbo)",
+      "translation": "menospreciar"
+    },
+    {
+      "word": "Stall out",
+      "translation": "hacer perder el tiempo"
+    },
+    {
+      "word": "Keep (someone) down",
+      "translation": "mantener a alguien en el suelo"
+    },
+    {
+      "word": "Stepping-stone",
+      "translation": "peldaño"
+    },
+    {
+      "word": "Scrawny",
+      "translation": "flacucho"
+    },
+    {
+      "word": "He's making a run for it (frase no literal)",
+      "translation": "está tratando de escapar"
+    },
+    {
+      "word": "Back off me (no literal)",
+      "translation": "déjame en paz"
+    },
+    {
+      "word": "Coz I'm keen, with the hygiene (informal)",
+      "translation": "Porque me importa mucho la higiene"
+    },
+    {
+      "word": "Get on with that shit",
+      "translation": "ponte a hacer esa mierda"
+    },
+    {
+      "word": "A listening party",
+      "translation": "una fiesta para escuchar música"
+    },
+    {
+      "word": "Real fly (no literal)",
+      "translation": "realmente genial"
+    },
+    {
+      "word": "I’ll roll with you (frase no literal)",
+      "translation": "te acompaño"
+    },
+    {
+      "word": "Kick a couple of freestyles",
+      "translation": "improvisar un par de freestyles"
+    },
+    {
+      "word": "Punk-ass police (despectivo)",
+      "translation": "policías de mierda"
+    },
+    {
+      "word": "Nosey",
+      "translation": "entrometidos"
+    },
+    {
+      "word": "You down to represent?",
+      "translation": "¿Te animas a representar?"
+    },
+    {
+      "word": "Scoop up",
+      "translation": "buscar, recoger (a alguien)"
+    },
+    {
+      "word": "Car pool lane",
+      "translation": "carril para vehículos compartidos"
+    },
+    {
+      "word": "Don't be prejudiced again",
+      "translation": "No vuelvas a tener prejuicios"
+    },
+    {
+      "word": "Sweet sticky bud fresh off",
+      "translation": "con un cogollo dulce y pegajoso recién sacado de"
+    },
+    {
+      "word": "We gotta stick with him! (frase no literal)",
+      "translation": "¡Tenemos que seguirlo!"
+    },
+    {
+      "word": "Clock (verbo)",
+      "translation": "pillar"
+    },
+    {
+      "word": "I'm about to pop these fools (parcialmente no literal)",
+      "translation": "Estoy a punto de darles una paliza a estos tontos"
+    },
+    {
+      "word": "Clear out",
+      "translation": "irse, largarse"
+    },
+    {
+      "word": "Pull (someone) into",
+      "translation": "atraer hacia"
+    },
+    {
+      "word": "Ballas pushing base",
+      "translation": "los Ballas abriendo paso"
+    },
+    {
+      "word": "My cousin gets laid out by some Ruskie fresh off the boat",
+      "translation": "A mi prima la deja fuera de combate un ruso recién llegado"
+    },
+    {
+      "word": "You down with",
+      "translation": "estás de acuerdo con"
+    },
+    {
+      "word": "If you hear some shit start to pop off, come in there blasting",
+      "translation": "si escuchas que algo se está armando, entra a toda máquina"
+    },
+    {
+      "word": "Ice those fools (frase no literal)",
+      "translation": "Acaba con esos tontos"
+    },
+    {
+      "word": "Dis (verbo)",
+      "translation": "criticar"
+    },
+    {
+      "word": "Pop they fucking brains out",
+      "translation": "Reviéntales los putos sesos"
+    },
+    {
+      "word": "Your trigger finger",
+      "translation": "tu dedo índice"
+    },
+    {
+      "word": "Gearbox",
+      "translation": "caja de cambios"
+    },
+    {
+      "word": "I can't get no speed!",
+      "translation": "¡No consigo que vaya rápido!"
+    },
+    {
+      "word": "Point taken (expresión)",
+      "translation": "entendido"
+    },
+    {
+      "word": "Fools totales their truck!",
+      "translation": "¡Esos tontos destrozaron su camioneta!"
+    },
+    {
+      "word": "When I came through up in the place",
+      "translation": "cuando llegué a ese lugar"
+    },
+    {
+      "word": "Whack",
+      "translation": "porquería"
+    },
+    {
+      "word": "The reciter, all nighter, all righter!",
+      "translation": "¡El recitador, el que se queda despierto toda la noche, el que lo hace todo bien!"
+    },
+    {
+      "word": "I hit it (traducción aproximada para este juego)",
+      "translation": "lo haré"
+    },
+    {
+      "word": "Don't try to hit me up with that ghetto babble (frase no literal)",
+      "translation": "No trates de venirme con esa palabrería de barrio"
+    },
+    {
+      "word": "Call in to the doughnut (frase no literal)",
+      "translation": "Pásate por la tienda de donas"
+    },
+    {
+      "word": "Our appliance technician called in sick",
+      "translation": "nuestro técnico de electrodomésticos se dio de baja por enfermedad"
+    },
+    {
+      "word": "He's putting it on me real heavy (frase no literal)",
+      "translation": "me está presionando mucho"
+    },
+    {
+      "word": "He crampin' my style for real (parcialmente no literal)",
+      "translation": "de verdad que me está estropeando mi estilo"
+    },
+    {
+      "word": "Take (someone) out",
+      "translation": "quitar de encima a alguien, acabar con alguien"
+    },
+    {
+      "word": "He done blackballed me",
+      "translation": "me ha vetado"
+    },
+    {
+      "word": "I can't get in the game no way.",
+      "translation": "No hay forma de que pueda entrar al juego"
+    },
+    {
+      "word": "I'm whack",
+      "translation": "estoy hecho un desastre"
+    },
+    {
+      "word": "Down, with a frown",
+      "translation": "abatido con el ceño fruncido"
+    },
+    {
+      "word": "Dealer (en espectáculo)",
+      "translation": "agente, representante"
+    },
+    {
+      "word": "Motorcade",
+      "translation": "caravana"
+    },
+    {
+      "word": "Keep frosty (forma no literal)",
+      "translation": "manténganse tranquilos"
+    },
+    {
+      "word": "I'm gonna slide back over to",
+      "translation": "voy a volver a"
+    },
+    {
+      "word": "word up (expresión)",
+      "translation": "qué tal"
+    },
+    {
+      "word": "I'm gonna drop it down (no literal)",
+      "translation": "voy a darlo todo"
+    },
+    {
+      "word": "whack music",
+      "translation": "música de mala muerte"
+    },
+    {
+      "word": "The block (no literal)",
+      "translation": "el barrio"
+    },
+    {
+      "word": "A Ballas posse is about to run up!",
+      "translation": "¡Una pandilla de los Ballas está a punto de llegar!"
+    },
+    {
+      "word": "Back (verbo)",
+      "translation": "acorralar"
+    },
+    {
+      "word": "Strap up (expresión)",
+      "translation": "prepárate"
+    },
+    {
+      "word": "I ain’t seen them roll that deep before (frase no literal)",
+      "translation": "nunca los había visto con un grupo tan grande"
+    },
+    {
+      "word": "It's hard cash or your pink slip in the pot (traducción aproximada)",
+      "translation": "o pones dinero en efectivo o estás fuera"
+    },
+    {
+      "word": "Screw with",
+      "translation": "joder, molestar"
+    },
+    {
+      "word": "We own you",
+      "translation": "nos perteneces"
+    },
+    {
+      "word": "Holed up",
+      "translation": "encerrado"
+    },
+    {
+      "word": "Another gangbanging, drug-pushing, cop-killing bitch",
+      "translation": "otra perra que se dedica a las pandillas, a traficar drogas y a matar policías"
+    },
+    {
+      "word": "Some punk-ass, base-head fool has been slinging to his Grove brothers",
+      "translation": "Un idiota de mierda, adicto a la metanfetamina, les ha estado vendiendo droga a sus hermanos de Grove"
+    },
+    {
+      "word": "And that turncoat bitch-ass nigga's gonna lose nerve and make a break for it (frase no literal)",
+      "translation": "Y ese negro traidor y cobarde va a perder el valor y va a intentar escapar"
+    },
+    {
+      "word": "you need some stripes (frase no literal)",
+      "translation": "necesitas algo de poderío"
+    },
+    {
+      "word": "Heater (sustantivo no literal)",
+      "translation": "arma"
+    },
+    {
+      "word": "Where you running off to?",
+      "translation": "¿A dónde vas tan apurado?"
+    },
+    {
+      "word": "Blowing each other's guts",
+      "translation": "destrozándose mutuamente las tripas"
+    },
+    {
+      "word": "And tooling up for more than half-assed drive-bys",
+      "translation": "y preparándonos para algo más que tiroteos a la ligera desde un auto en marcha"
+    },
+    {
+      "word": "A bust freight warehouse down the docklands",
+      "translation": "un almacén de carga muy concurrido en la zona portuaria"
+    },
+    {
+      "word": "Laid (someone) out",
+      "translation": "despachar"
+    },
+    {
+      "word": "We just catch those ball-sack-ass-niggaz at one time",
+      "translation": "simplemente vamos a atrapar a esos cabrones de una vez por todas"
+    },
+    {
+      "word": "Pop (someone) out",
+      "translation": "sacar (a una persona)"
+    },
+    {
+      "word": "Ain't that cat front tard royality? (pregunta no literal)",
+      "translation": "¿No es ese gato un auténtico rey de los tontos?"
+    },
+    {
+      "word": "He's a no-show",
+      "translation": "no apareció, no se presentó"
+    },
+    {
+      "word": "Drop his ass",
+      "translation": "darle una paliza"
+    },
+    {
+      "word": "Pump (verbo)",
+      "translation": "llenar"
+    },
+    {
+      "word": "Set (aparte de conjuntos)",
+      "translation": "grupo"
+    },
+    {
+      "word": "He's practically turned the Grove around by himself (parcialmente no literal)",
+      "translation": "Prácticamente ha logrado que Grove dé un giro radical por su cuenta"
+    },
+    {
+      "word": "I resent your implication (frase no literal)",
+      "translation": "Me molesta lo que insinúas"
+    },
+    {
+      "word": "You gotta check yourself and be cool",
+      "translation": "Tienes que controlarte y mantener la calma"
+    },
+    {
+      "word": "We all down this that (frase no literal)",
+      "translation": "todos sabemos eso"
+    },
+    {
+      "word": "We straight (no literal)",
+      "translation": "nosotros estamos muy bien"
+    },
+    {
+      "word": "Get some suppresing fire in there!",
+      "translation": "¡Lancen fuego de cobertura ahí adentro!"
+    },
+    {
+      "word": "They shook on us!",
+      "translation": "¡Nos la jugaron!"
+    },
+    {
+      "word": "We are taking ground fire!",
+      "translation": "¡Nos están disparando desde tierra!"
+    },
+    {
+      "word": "Hit the gas! I'm running low!",
+      "translation": "¡Acelera! ¡Me estoy quedando sin munición!"
+    },
+    {
+      "word": "You got it off Emmet?",
+      "translation": "¿Te lo dio Emmet?"
+    },
+    {
+      "word": "Cover the rear!",
+      "translation": "¡Cubre la retaguardia!"
+    },
+    {
+      "word": "Man, they's got smoked! (traducción aproximada)",
+      "translation": "¡Vaya, sí que se han dado una paliza!"
+    },
+    {
+      "word": "Bangers",
+      "translation": "tipos"
+    },
+    {
+      "word": "Homeboy",
+      "translation": "amigo"
+    },
+    {
+      "word": "Put up your windows",
+      "translation": "cierra las ventanas"
+    },
+    {
+      "word": "They'll let us on our way",
+      "translation": "nos dejarán seguir nuestro camino"
+    },
+    {
+      "word": "Roadblock up ahead!",
+      "translation": "¡Hay un bloqueo de carretera adelante!"
+    },
+    {
+      "word": "The K’s jammed",
+      "translation": "el AK-47 se atascó"
+    },
+    {
+      "word": "The brakes is out!",
+      "translation": "¡Los frenos no funcionan!"
+    },
+    {
+      "word": "Pass the blunt",
+      "translation": "pasar el porro"
+    },
+    {
+      "word": "I got caught up (no literal)",
+      "translation": "estaba ocupado"
+    },
+    {
+      "word": "Running dog",
+      "translation": "perro faldero"
+    },
+    {
+      "word": "Roll someone (verbo en pandillas)",
+      "translation": "dar una paliza"
+    },
+    {
+      "word": "Crossroads",
+      "translation": "cruce"
+    },
+    {
+      "word": "Something big going down",
+      "translation": "Algo grande está por pasar"
+    },
+    {
+      "word": "So you dragged me way across town",
+      "translation": "así que me trajiste hasta el otro extremo de la ciudad"
+    },
+    {
+      "word": "Some Ballas hanging around a dope spot",
+      "translation": "unos Ballas merodeando por un lugar donde venden drogas"
+    },
+    {
+      "word": "Poke around",
+      "translation": "investigar un poco"
+    },
+    {
+      "word": "Pickup! (expresión en llamadas)",
+      "translation": "¡contesta!"
+    },
+    {
+      "word": "It's Smoke, and he in deep with him Tenpenny",
+      "translation": "Es Smoke, y está metido de lleno con Tenpenny"
+    },
+    {
+      "word": "Nice, clean air",
+      "translation": "aire fresco y limpio"
+    },
+    {
+      "word": "Soon to be turned out sister's alive",
+      "translation": "que pronto se convertirá en tu hermana viva"
+    },
+    {
+      "word": "That nigga Smoke turned on me (frase no literal)",
+      "translation": "Ese cabrón de Smoke me traicionó"
+    },
+    {
+      "word": "Air (someone) out (no literal)",
+      "translation": "acribillar"
+    },
+    {
+      "word": "Anybody as fork-tongued as this snake ass bastard",
+      "translation": "alguien tan hipócrita como este cabrón de mierda"
+    },
+    {
+      "word": "Sort this out",
+      "translation": "resuelve esto"
+    }
+  ],
+  "count": 251,
+  "dialogues": 1241,
+  "duration": 223,
+  "durationEstimated": true
+}

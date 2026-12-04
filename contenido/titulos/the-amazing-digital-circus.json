@@ -29,7 +29,9 @@
   "pdfs": {
     "vocabulario": [
       "Vocabularios/2027/Palabras desconocidas de The Amazing Digital Circus (EP 1-3) (lista definitiva).pdf",
-      "Vocabularios/2027/Palabras desconocidas de The Amazing Digital Circus (EP 4-5) (lista definitiva).pdf"
+      "Vocabularios/2027/Palabras desconocidas de The Amazing Digital Circus (EP 4-5) (lista definitiva).pdf",
+      "Vocabularios/2027/Palabras desconocidas de The Amazing Digital Circus (EP 6-8).docx",
+      "Vocabularios/2027/Palabras desconocidas de The Amazing Digital Circus (EP 9).docx"
     ],
     "dialogos": [
       "Diálogos/Diálogos Series/Dialogues from The Amazing Digital Circus to improve the vocabulary in English.pdf"
@@ -70,6 +72,34 @@
       "foto": "https://image.tmdb.org/t/p/w500/p7QToZAtIUrGtR8AfK1Yrt7MiDc.jpg",
       "sinopsis": "Caine usa las ideas de la caja de sugerencias y guía a la pandilla a través de una serie de aventuras. Pomni está en una posición de poder.",
       "duracion": 26
+    },
+    "S01E06": {
+      "nombre": "The Amazing Digital Circus (Episode 6)",
+      "titulo": "They All Get Guns",
+      "foto": "https://image.tmdb.org/t/p/w500/r3kfaqbwDrhYYG690ix529MJDeE.jpg",
+      "sinopsis": "Caine prepara al grupo para un juego brutal, en el que deben trabajar en parejas para buscar armas y sobrevivir a tres «muertes» para ganar.",
+      "duracion": 34
+    },
+    "S01E07": {
+      "nombre": "The Amazing Digital Circus (Episode 7)",
+      "titulo": "Beach Episode",
+      "foto": "https://image.tmdb.org/t/p/w500/nzFQHkaIEKSlwRpFaZIad5wC9uu.jpg",
+      "sinopsis": "La pandilla va a la playa para disfrutar del sol, pero unas inquietantes revelaciones comienzan a revelar grietas en el circo de Caine.",
+      "duracion": 33
+    },
+    "S01E08": {
+      "nombre": "The Amazing Digital Circus (Episode 8)",
+      "titulo": "hjsakldfhl",
+      "foto": "https://image.tmdb.org/t/p/w500/qOB3Ke3h3wqqNV6frzzdjzYRIzI.jpg",
+      "sinopsis": "In the aftermath of Caine's latest adventure, the ringmaster's sanity starts to falter...",
+      "duracion": 32
+    },
+    "S01E09": {
+      "nombre": "The Amazing Digital Circus (Episode 9)",
+      "titulo": "Remember",
+      "foto": "https://image.tmdb.org/t/p/w500/hb3mkbH7mlPgXfr430EkLvAof4E.jpg",
+      "sinopsis": "As their reality unravels, the cast uncovers the truth behind the Digital Circus and its history.",
+      "duracion": 59
     }
   }
 }

@@ -36,6 +36,13 @@
    "papel": "actua"
   },
   {
+   "titulo": "Made in Italy",
+   "personajes": [
+    "Robert"
+   ],
+   "papel": "actua"
+  },
+  {
    "titulo": "Marlowe",
    "personajes": [
     "Philip Marlowe"
@@ -150,6 +157,13 @@
  ],
  "Colman Domingo": [
   {
+   "titulo": "Assassination Nation",
+   "personajes": [
+    "Principal Turrell"
+   ],
+   "papel": "actua"
+  },
+  {
    "titulo": "Euphoria",
    "personajes": [
     "Ali"
@@ -165,6 +179,11 @@
   }
  ],
  "Taylor Swift": [
+  {
+   "titulo": "Taylor Swift - Speak Now World Tour",
+   "personajes": [],
+   "papel": "aparece"
+  },
   {
    "titulo": "Taylor Swift - The End of an Era",
    "personajes": [],
@@ -981,6 +1000,13 @@
    "papel": "actua"
   },
   {
+   "titulo": "Seberg",
+   "personajes": [
+    "Linette Solomon"
+   ],
+   "papel": "actua"
+  },
+  {
    "titulo": "The Vanishing of Sidney Hall",
    "personajes": [
     "Alexandra"
@@ -1019,6 +1045,13 @@
   }
  ],
  "Maude Apatow": [
+  {
+   "titulo": "Assassination Nation",
+   "personajes": [
+    "Grace"
+   ],
+   "papel": "actua"
+  },
   {
    "titulo": "Euphoria",
    "personajes": [
@@ -1085,9 +1118,23 @@
     "Vanessa"
    ],
    "papel": "actua"
+  },
+  {
+   "titulo": "Mack & Rita",
+   "personajes": [
+    "Mack"
+   ],
+   "papel": "actua"
   }
  ],
  "Kristen Stewart": [
+  {
+   "titulo": "Seberg",
+   "personajes": [
+    "Jean Seberg"
+   ],
+   "papel": "actua"
+  },
   {
    "titulo": "The Runaways",
    "personajes": [
@@ -1111,6 +1158,13 @@
   },
   {
    "titulo": "The Twilight Saga III Eclipse",
+   "personajes": [
+    "Bella Swan"
+   ],
+   "papel": "actua"
+  },
+  {
+   "titulo": "The Twilight Saga IV Breaking Dawn (Part I)",
    "personajes": [
     "Bella Swan"
    ],
@@ -1352,6 +1406,13 @@
     "Edward Cullen"
    ],
    "papel": "actua"
+  },
+  {
+   "titulo": "The Twilight Saga IV Breaking Dawn (Part I)",
+   "personajes": [
+    "Edward Cullen"
+   ],
+   "papel": "actua"
   }
  ],
  "Taylor Lautner": [
@@ -1371,6 +1432,13 @@
   },
   {
    "titulo": "The Twilight Saga III Eclipse",
+   "personajes": [
+    "Jacob Black"
+   ],
+   "papel": "actua"
+  },
+  {
+   "titulo": "The Twilight Saga IV Breaking Dawn (Part I)",
    "personajes": [
     "Jacob Black"
    ],
@@ -1401,6 +1469,13 @@
   },
   {
    "titulo": "The Twilight Saga III Eclipse",
+   "personajes": [
+    "Dr. Carlisle Cullen"
+   ],
+   "papel": "actua"
+  },
+  {
+   "titulo": "The Twilight Saga IV Breaking Dawn (Part I)",
    "personajes": [
     "Dr. Carlisle Cullen"
    ],
@@ -1529,6 +1604,13 @@
   },
   {
    "titulo": "The Twilight Saga III Eclipse",
+   "personajes": [
+    "Alice Cullen"
+   ],
+   "papel": "actua"
+  },
+  {
+   "titulo": "The Twilight Saga IV Breaking Dawn (Part I)",
    "personajes": [
     "Alice Cullen"
    ],

@@ -1,0 +1,44 @@
+{
+  "titulo": "Assassination Nation",
+  "tipo": "pelicula",
+  "clasificacion": "+18",
+  "duracion": 108,
+  "tmdb": {
+    "tipo": "movie",
+    "id": 446101
+  },
+  "estreno": "2018-09-21",
+  "generos": [
+    "Suspenso",
+    "Terror",
+    "Comedia"
+  ],
+  "analisis": "",
+  "sinopsis": "'Nación Asesina' cuenta la historia de cómo el pueblo de Salem es atacado por un hacker anónimo que filtra la información privada de todos sus habitantes. Llevando al pequeño pueblo a una salvaje cacería para encontrar al culpable. Cuando las cosas se ponen verdaderamente siniestras, Lily y sus amigas se verán rodeadas de una multitud enfurecida, preguntándose si lograrán sobrevivir la noche.",
+  "poster": "https://image.tmdb.org/t/p/w500/dMg1wPakqPx54yMzm0OuHn1jl42.jpg",
+  "fondo": "https://image.tmdb.org/t/p/original/kDlwxlCzJmmJra99LlIwr4o9nbZ.jpg",
+  "fotos": [
+    "https://image.tmdb.org/t/p/w780/kDlwxlCzJmmJra99LlIwr4o9nbZ.jpg",
+    "https://image.tmdb.org/t/p/w780/6HkDnFeJ51UcTQ8Of5i2Acc7x3t.jpg",
+    "https://image.tmdb.org/t/p/w780/cuAtzFi9uWIsBGGFHyRht7WVKxN.jpg",
+    "https://image.tmdb.org/t/p/w780/eLIj9sMfZcwNFkhrrvPr7fvfZlB.jpg",
+    "https://image.tmdb.org/t/p/w780/ymtTloG2d4NgucsOagX3ICzMxlf.jpg",
+    "https://image.tmdb.org/t/p/w780/kVoFtYwp40Kp7oa1DUP1tieDXAr.jpg"
+  ],
+  "realeza": {
+    "Colman Domingo": [
+      "actua"
+    ],
+    "Maude Apatow": [
+      "actua"
+    ]
+  },
+  "pdfs": {
+    "vocabulario": [
+      "Vocabularios/2027/Palabras desconocidas de Assassination Nation (lista definitiva).pdf"
+    ],
+    "dialogos": [
+      "Diálogos/Diálogos pelis 2027/Dialogues from Assassination Nation to improve the vocabulary in English.pdf"
+    ]
+  }
+}

@@ -32,7 +32,8 @@
   "pdfs": {
     "vocabulario": [
       "Vocabularios/2027/Palabras desconocidas de Lucky (EP 1-2) (lista definitiva).pdf",
-      "Vocabularios/2027/Palabras desconocidas de Lucky (EP 3-4) (lista definitiva).pdf"
+      "Vocabularios/2027/Palabras desconocidas de Lucky (EP 3-4) (lista definitiva).pdf",
+      "Vocabularios/2027/Palabras desconocidas de Lucky (EP 5-7).docx"
     ],
     "dialogos": [
       "Diálogos/Diálogos Series/Dialogues from Lucky to improve the vocabulary in English.pdf"
@@ -66,6 +67,27 @@
       "foto": "https://image.tmdb.org/t/p/w500/wIqlraRAqpeXOKFOFrhFaqv8hYN.jpg",
       "sinopsis": "Mientras confronta una traición, Lucky deja de lado su rencor ante una persecución mortal.",
       "duracion": 40
+    },
+    "S01E05": {
+      "nombre": "Lucky (Episode 5)",
+      "titulo": "Are We Bad People?",
+      "foto": "https://image.tmdb.org/t/p/w500/77ERj6ODOyWtQaHoZt3VW9xSHu8.jpg",
+      "sinopsis": "Mientras huye de nuevo, Lucky hace un descubrimiento muy lucrativo. La agente Rand traza un plan.",
+      "duracion": 42
+    },
+    "S01E06": {
+      "nombre": "Lucky (Episode 6)",
+      "titulo": "Wherever You Go, There You Are",
+      "foto": "https://image.tmdb.org/t/p/w500/ipUpVlpqI7tsDc37Lc3AOM6Bbef.jpg",
+      "sinopsis": "Lucky debe enfrentar su pasado mientras planea su futuro.",
+      "duracion": 49
+    },
+    "S01E07": {
+      "nombre": "Lucky (Episode 7)",
+      "titulo": "All Good Things",
+      "foto": "https://image.tmdb.org/t/p/w500/bpoGItVaTVUAl3HonErpJwZ65m0.jpg",
+      "sinopsis": "Todo está en juego mientras Lucky encara una confrontación explosiva.",
+      "duracion": 45
     }
   }
 }

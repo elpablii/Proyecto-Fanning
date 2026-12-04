@@ -3,22 +3,22 @@
   "level": "B2-C1",
   "levelDetail": {
     "nivel": "B2-C1",
-    "puntaje": 4.43,
+    "puntaje": 4.38,
     "senales": {
-      "vocabulario": 4.79,
+      "vocabulario": 4.74,
       "dialogos": 3.56,
-      "temas": 4.5
+      "temas": 4.38
     },
     "vocabulario": {
       "distribucion": {
-        "A1": 8.1,
-        "A2": 3.8,
-        "B1": 10.3,
-        "B2": 20.6,
-        "C1": 22.3,
-        "C2": 34.9
+        "A1": 7.5,
+        "A2": 6.7,
+        "B1": 11.4,
+        "B2": 21.5,
+        "C1": 19.9,
+        "C2": 32.9
       },
-      "densidad": 9.9
+      "densidad": 10.4
     },
     "dialogos": {
       "cobertura95": 3.6,
@@ -28,7 +28,7 @@
       "legal y judicial"
     ],
     "rango": [
-      "B2-C1",
+      "B2",
       "B2-C1"
     ]
   },
@@ -53,6 +53,16 @@
         "name": "A Fake Beard",
         "still_path": "https://image.tmdb.org/t/p/w500/1jkWbcAnRWiYS2jt0MJMfWUSjit.jpg",
         "overview": "Catalina da sus primeros pasos para dar un golpe de estado. Siguiendo el consejo de Marial, intenta seducir y reclutar al Conde Orlo, el intelectual de palacio. Resulta un desastre. Sin embargo, después de ver el trato brutal de Pedro a los nobles locales y su falta de voluntad para escuchar, decide unirse al golpe de Catalina."
+      },
+      "S01E03": {
+        "name": "And You Sir, Are No Peter the Great",
+        "still_path": "https://image.tmdb.org/t/p/w500/dDlflyx1Ue1c32K4yiKuaaWwWf7.jpg",
+        "overview": "Catalina, Orlo y Marial continúan con su plan de dar un golpe de estado. Intentaran reclutar para su causa a un general militar que no se le ve muy feliz, Velementov, durante las celebraciones que tendrán lugar en palacio en honor al difunto padre de Pedro, Pedro el Grande. Pedro, al percatarse de la infelicidad de Catalina en la corte decide regalarle un amante estéril, Leo. Ella duda al principio, pero Leo se las arregla para encandilarla."
+      },
+      "S01E04": {
+        "name": "Moscow Mule",
+        "still_path": "https://image.tmdb.org/t/p/w500/zeg8CbHdTb13tgz3Pso5m5iO3Hr.jpg",
+        "overview": "Catalina intenta tomar las riendas de su reputación en la corte y de su relación con Leo, lo que la va a distraer del plan de golpe de estado. Entretanto, el influyente patriarca de la iglesia muere y deberá ser elegido uno nuevo. Orlo ve la oportunidad de influir en Pedro sobre la decisión, y Archie moverá sus hilos."
       }
     }
   },
@@ -878,9 +888,906 @@
       "count": 105,
       "dialogues": 1007,
       "duration": 55
+    },
+    {
+      "code": "S01E03",
+      "name": "The Great (Episode 3)",
+      "level": "B2",
+      "levelDetail": {
+        "nivel": "B2",
+        "puntaje": 4.32,
+        "senales": {
+          "vocabulario": 4.69,
+          "dialogos": 3.41,
+          "temas": 4.37
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 6.5,
+            "A2": 12.0,
+            "B1": 9.8,
+            "B2": 16.3,
+            "C1": 20.7,
+            "C2": 34.7
+          },
+          "densidad": 10.2
+        },
+        "dialogos": {
+          "cobertura95": 3.51,
+          "ppm": 147.3
+        },
+        "temas": []
+      },
+      "vocabulary": [
+        {
+          "word": "Thwacks (acotación)",
+          "translation": "golpes"
+        },
+        {
+          "word": "The blini must be lighter, with a hint",
+          "translation": "Los blinis deben ser más ligeros, con un toque"
+        },
+        {
+          "word": "Not a fucking ballbag of it (frase no literal)",
+          "translation": "ni una maldita pizca de eso"
+        },
+        {
+          "word": "Hitherto",
+          "translation": "hasta ahora"
+        },
+        {
+          "word": "Bestride (verbo)",
+          "translation": "dominar"
+        },
+        {
+          "word": "If we get the fucking blini right",
+          "translation": "Si logramos que los malditos blinis salgan bien"
+        },
+        {
+          "word": "to the whole of",
+          "translation": "a toda"
+        },
+        {
+          "word": "Pulpit",
+          "translation": "púlpito"
+        },
+        {
+          "word": "Serf",
+          "translation": "siervo"
+        },
+        {
+          "word": "dull",
+          "translation": "aburrido"
+        },
+        {
+          "word": "Offal",
+          "translation": "vísceras, menudencias"
+        },
+        {
+          "word": "Mumps (alusivo a la enfermedad)",
+          "translation": "paperas"
+        },
+        {
+          "word": "Must dash, big day",
+          "translation": "me tengo que ir ya, es un día importante"
+        },
+        {
+          "word": "I'm wet at the thought of it (frase no literal)",
+          "translation": "Solo de pensarlo me emociono"
+        },
+        {
+          "word": "Those fucks (despectivo)",
+          "translation": "esos cabrones"
+        },
+        {
+          "word": "If I might brief you on the military briefing",
+          "translation": "Si me permiten, les daré un resumen de la sesión informativa militar"
+        },
+        {
+          "word": "I have come to understand that you've gifted",
+          "translation": "Me he enterado de que le has regalado un amante"
+        },
+        {
+          "word": "In this regard",
+          "translation": "en este sentido"
+        },
+        {
+          "word": "Warthog",
+          "translation": "jabalí verrugoso"
+        },
+        {
+          "word": "that spurts only vodka",
+          "translation": "que solo echa vodka"
+        },
+        {
+          "word": "Jape",
+          "translation": "broma, travesura"
+        },
+        {
+          "word": "You will bear us an heir (parcialmente no literal)",
+          "translation": "nos traerás un heredero"
+        },
+        {
+          "word": "Ran these fuckers into a ravine (parcialmente no literal)",
+          "translation": "empujé a esos cabrones por un barranco"
+        },
+        {
+          "word": "As is well known",
+          "translation": "como es bien sabido"
+        },
+        {
+          "word": "Briollo",
+          "translation": "bollo, panecillo"
+        },
+        {
+          "word": "Pick it apart if you can, you fat fuck (semi despectivo)",
+          "translation": "Desmenúzalo si puedes, gordo de mierda."
+        },
+        {
+          "word": "It cannot be approached by stealth",
+          "translation": "no se puede aprovechar de forma sigilosa"
+        },
+        {
+          "word": "At night, wearing back",
+          "translation": "por la noche, con la espalda al aire"
+        },
+        {
+          "word": "Just sound it out",
+          "translation": "Simplemente léelo en voz alta"
+        },
+        {
+          "word": "Being empress is wasted on you",
+          "translation": "Ser emperatriz es un desperdicio para ti"
+        },
+        {
+          "word": "The drooling gives it away (frase no literal)",
+          "translation": "la baba/saliva lo delata"
+        },
+        {
+          "word": "Stir a limb, puff a breath (parcialmente no literal)",
+          "translation": "Mueve una extremidad, exhala un poco de aire"
+        },
+        {
+          "word": "Undersell (verbo)",
+          "translation": "menospreciar, subestimar"
+        },
+        {
+          "word": "Seeing starlings swirl",
+          "translation": "ver a los estorninos revolotear"
+        },
+        {
+          "word": "Plump",
+          "translation": "gordita"
+        },
+        {
+          "word": "who rather forced herself upon me",
+          "translation": "que, en cierto modo, se me echó encima"
+        },
+        {
+          "word": "Do you aim to charm me?",
+          "translation": "¿Estás tratando de cautivarme/seducirme?"
+        },
+        {
+          "word": "charm (verbo)",
+          "translation": "cautivar, seducir, conquistar"
+        },
+        {
+          "word": "Go awry",
+          "translation": "salir mal"
+        },
+        {
+          "word": "Tip your head back",
+          "translation": "Inclina la cabeza hacia atrás"
+        },
+        {
+          "word": "The juice runs in and pools at the throat (parcialmente no literal)",
+          "translation": "El jugo entra y se acumula en la garganta"
+        },
+        {
+          "word": "Gush down",
+          "translation": "brotar hacia abajo"
+        },
+        {
+          "word": "Chaise",
+          "translation": "tumbona"
+        },
+        {
+          "word": "Grand (expresión)",
+          "translation": "genial"
+        },
+        {
+          "word": "Make some headway (verbo)",
+          "translation": "avanzar un poco"
+        },
+        {
+          "word": "Not lay it out proper",
+          "translation": "no planearlo todo a la perfección"
+        },
+        {
+          "word": "Go forth",
+          "translation": "adelante"
+        },
+        {
+          "word": "The Masterful",
+          "translation": "El Magnífico"
+        },
+        {
+          "word": "Kinship",
+          "translation": "afinidad"
+        },
+        {
+          "word": "Get off! (expresión)",
+          "translation": "¡Quítate!, ¡suéltame!"
+        },
+        {
+          "word": "I will unprise my member (semi sugerente)",
+          "translation": "Voy a sacar mi miembro"
+        },
+        {
+          "word": "Raucous",
+          "translation": "estridente, estruendoso"
+        },
+        {
+          "word": "Get them down!",
+          "translation": "¡Bájenlos!"
+        },
+        {
+          "word": "Briefing",
+          "translation": "sesión informativa"
+        },
+        {
+          "word": "Shall I dress you for the bed ot just oil you down?",
+          "translation": "¿Te visto para irte a la cama o solo te unto con aceite?"
+        },
+        {
+          "word": "Laze (verbo)",
+          "translation": "holgazanear, relajarse"
+        },
+        {
+          "word": "and then just fall off it",
+          "translation": "y luego caernos de ahí"
+        },
+        {
+          "word": "Cool water",
+          "translation": "agua fresca"
+        },
+        {
+          "word": "quinces",
+          "translation": "membrillos"
+        },
+        {
+          "word": "Unseen forces at work",
+          "translation": "fuerzas invisibles en acción"
+        },
+        {
+          "word": "But alas (expresión)",
+          "translation": "pero ay"
+        },
+        {
+          "word": "Playlet",
+          "translation": "obra de teatro"
+        },
+        {
+          "word": "all the pretend",
+          "translation": "toda esa farsa"
+        },
+        {
+          "word": "foolish",
+          "translation": "tonto, absurdo"
+        },
+        {
+          "word": "The viewer is your quarry",
+          "translation": "El espectador es tu presa"
+        },
+        {
+          "word": "preposterous",
+          "translation": "absurdo, ridículo"
+        },
+        {
+          "word": "I thank you profusely for the gift",
+          "translation": "te agradezco muchisimo el regalo"
+        },
+        {
+          "word": "sanguine",
+          "translation": "optimista, tranquilo"
+        },
+        {
+          "word": "Break the head open",
+          "translation": "abrir la cabeza de un golpe (literal), partir la cabeza (no literal)"
+        },
+        {
+          "word": "You're baffling",
+          "translation": "eres un misterio/enigma"
+        },
+        {
+          "word": "Flay (verbo)",
+          "translation": "desollar, despellejar"
+        },
+        {
+          "word": "And for a nice lunch",
+          "translation": "a disfrutar de un buen almuerzo"
+        },
+        {
+          "word": "Rash",
+          "translation": "imprudente, precipitado"
+        },
+        {
+          "word": "Tittering (acotación)",
+          "translation": "risitas"
+        },
+        {
+          "word": "Your family's political instincts are not something I am in awe of",
+          "translation": "Los instintos políticos de tu familia no son algo que me impresione"
+        },
+        {
+          "word": "Ascertain (verbo)",
+          "translation": "averiguar"
+        },
+        {
+          "word": "Fabric (aparte de tejido)",
+          "translation": "tela"
+        },
+        {
+          "word": "recklessness",
+          "translation": "imprudencia"
+        },
+        {
+          "word": "Entitle (verbo)",
+          "translation": "titular, llamar (algo por un nombre)"
+        },
+        {
+          "word": "It's unmanly and fucked in front of these booyas",
+          "translation": "Es poco varonil y una mierda frente a estos tipos"
+        },
+        {
+          "word": "For a I am chap with iron will and control",
+          "translation": "porque soy un tipo con una voluntad de hierro y mucho autocontrol"
+        },
+        {
+          "word": "Revered",
+          "translation": "venerado"
+        },
+        {
+          "word": "reprisals",
+          "translation": "represalias"
+        },
+        {
+          "word": "Your mindless, booya bravery will not win it for us",
+          "translation": "Tu valentía descerebrada y alardeada no nos va a dar la victoria"
+        },
+        {
+          "word": "Ford (verbo no alusivo a la marca)",
+          "translation": "cruzar, vadear"
+        },
+        {
+          "word": "Lean on",
+          "translation": "apoyarse en"
+        },
+        {
+          "word": "scowling cunt (despectivo)",
+          "translation": "puta malhumorada"
+        },
+        {
+          "word": "Bliss",
+          "translation": "felicidad"
+        },
+        {
+          "word": "Violin shrieking offkey (acotación parcialmente no literal)",
+          "translation": "un violín que suena desafinado"
+        },
+        {
+          "word": "Charade",
+          "translation": "farsa"
+        },
+        {
+          "word": "We're free to do as we wish",
+          "translation": "Tenemos libertad para hacer lo que queramos"
+        },
+        {
+          "word": "The bit about being able to live without pretense will resonate deep",
+          "translation": "Lo de poder vivir sin fingimientos me va a llegar muy hondo"
+        },
+        {
+          "word": "Cool hands from the getgo",
+          "translation": "manos frías desde el principio"
+        },
+        {
+          "word": "Can you feast on the real one?",
+          "translation": "¿Puedes deleitarte con el auténtico?"
+        }
+      ],
+      "count": 94,
+      "dialogues": 922,
+      "duration": 51
+    },
+    {
+      "code": "S01E04",
+      "name": "The Great (Episode 4)",
+      "level": "B2",
+      "levelDetail": {
+        "nivel": "B2",
+        "puntaje": 4.35,
+        "senales": {
+          "vocabulario": 4.71,
+          "dialogos": 3.57,
+          "temas": 4.21
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 7.3,
+            "A2": 7.3,
+            "B1": 14.6,
+            "B2": 27.3,
+            "C1": 15.5,
+            "C2": 28.1
+          },
+          "densidad": 11.7
+        },
+        "dialogos": {
+          "cobertura95": 3.59,
+          "ppm": 153.1
+        },
+        "temas": [
+          "crimen, drogas y calle",
+          "religión y lo sobrenatural"
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "Overnight",
+          "translation": "de la noche a la mañana"
+        },
+        {
+          "word": "Refrain (verbo)",
+          "translation": "abstenerse"
+        },
+        {
+          "word": "He's being laid out in the chapel",
+          "translation": "Lo están velando en la capilla"
+        },
+        {
+          "word": "wink at me",
+          "translation": "hacerme guiños"
+        },
+        {
+          "word": "concoction",
+          "translation": "brebaje, mezcla"
+        },
+        {
+          "word": "and fucking pox-ridden maids",
+          "translation": "y follándose a las criadas llenas de viruela"
+        },
+        {
+          "word": "I'm winded",
+          "translation": "estoy sin aliento"
+        },
+        {
+          "word": "Gap (aparte de brecha)",
+          "translation": "espacio en blanco"
+        },
+        {
+          "word": "Pulpit",
+          "translation": "púlpito"
+        },
+        {
+          "word": "tongue clip-clopping (acotación no literal)",
+          "translation": "sonido de cascos"
+        },
+        {
+          "word": "In avenging me",
+          "translation": "al vengarme"
+        },
+        {
+          "word": "Slap (someone) down",
+          "translation": "dar una bofetada a alguien"
+        },
+        {
+          "word": "It is done now, this tit for tat",
+          "translation": "Ya se acabó este ojo por ojo"
+        },
+        {
+          "word": "We must wave the troops off",
+          "translation": "tenemos que despedir a las tropas"
+        },
+        {
+          "word": "Fudgement (traducción aproximada)",
+          "translation": "inventiva"
+        },
+        {
+          "word": "I'll bust his head open",
+          "translation": "le voy a partir la cabeza"
+        },
+        {
+          "word": "It is a pleasant diversion, that's all (frase no literal)",
+          "translation": "es un pasatiempo agradable, nada más"
+        },
+        {
+          "word": "I just blew my bag on (frase no literal)",
+          "translation": "acabo de gastarme todo lo que tenía en"
+        },
+        {
+          "word": "Lobby (verbo)",
+          "translation": "influir, presionar"
+        },
+        {
+          "word": "It led to much bloodshed (forma no literal)",
+          "translation": "Esto provocó un gran derramamiento de sangre"
+        },
+        {
+          "word": "cunt (adjetivo despectivo)",
+          "translation": "puta, perra, zorra+"
+        },
+        {
+          "word": "fluster (verbo)",
+          "translation": "ponerse nervioso"
+        },
+        {
+          "word": "She's oddly impervious",
+          "translation": "es extrañamente indiferente"
+        },
+        {
+          "word": "What's the hold she has over the other women? (pregunta parcialmente no literal)",
+          "translation": "¿Qué influencia ejerce sobre las otras mujeres?"
+        },
+        {
+          "word": "We can peel the women off her",
+          "translation": "podemos separarlas de las mujeres"
+        },
+        {
+          "word": "We have pressing business",
+          "translation": "tenemos asuntos urgentes que atender"
+        },
+        {
+          "word": "Utter focus",
+          "translation": "concentración absoluta"
+        },
+        {
+          "word": "Back away",
+          "translation": "echarse para atrás"
+        },
+        {
+          "word": "I feel a hole ripped in the earth",
+          "translation": "Siento como si se hubiera abierto un agujero en la tierra"
+        },
+        {
+          "word": "Pass by",
+          "translation": "pasar por ahí"
+        },
+        {
+          "word": "I'm junior to these men",
+          "translation": "tengo menos experiencia que estos hombres"
+        },
+        {
+          "word": "To ascertain their holliness",
+          "translation": "para comprobar su santidad"
+        },
+        {
+          "word": "Tell (someone) apart",
+          "translation": "distinguir"
+        },
+        {
+          "word": "Moldy",
+          "translation": "mohoso"
+        },
+        {
+          "word": "Grigor will help make it a jape",
+          "translation": "Grigor will help make it a jape."
+        },
+        {
+          "word": "to be turned on by",
+          "translation": "que le excita"
+        },
+        {
+          "word": "snuff",
+          "translation": "rapé"
+        },
+        {
+          "word": "Grossly",
+          "translation": "sumamente, tremendamente"
+        },
+        {
+          "word": "It was voted on by the synod",
+          "translation": "El sínodo lo sometió a votación"
+        },
+        {
+          "word": "Wield (verbo)",
+          "translation": "manejar, ejercer"
+        },
+        {
+          "word": "From one so accomplished",
+          "translation": "de alguien tan exitoso"
+        },
+        {
+          "word": "Recording tooting off-key (acotación)",
+          "translation": "Grabación de un silbido desafinado"
+        },
+        {
+          "word": "I do so enjoy",
+          "translation": "me encanta"
+        },
+        {
+          "word": "In my asshole",
+          "translation": "en mi trasero"
+        },
+        {
+          "word": "But I am to stay awhile",
+          "translation": "pero me voy a quedar un rato"
+        },
+        {
+          "word": "fig",
+          "translation": "higo"
+        },
+        {
+          "word": "Pretend (verbo)",
+          "translation": "fingir"
+        },
+        {
+          "word": "Were I to fall for you",
+          "translation": "si me enamorara de ti"
+        },
+        {
+          "word": "slake the curiosity (verbo)",
+          "translation": "saciar la curiosidad"
+        },
+        {
+          "word": "ruthless",
+          "translation": "despiadado"
+        },
+        {
+          "word": "rush around",
+          "translation": "ir de un lado a otro"
+        },
+        {
+          "word": "I invite trouble into my otherwise easy life",
+          "translation": "Invito a los problemas a entrar en mi vida, que de otra manera sería tranquila"
+        },
+        {
+          "word": "Wander (sustantivo)",
+          "translation": "paseo"
+        },
+        {
+          "word": "toss (someone) aside",
+          "translation": "dejar de lado a alguien"
+        },
+        {
+          "word": "Mend (verbo)",
+          "translation": "arreglar, recuperar"
+        },
+        {
+          "word": "I once awoke to him chopping off my pigtails",
+          "translation": "Una vez me desperté y lo vi cortándome las coletas"
+        },
+        {
+          "word": "Creepy footman",
+          "translation": "lacayo/mayordomo espeluznante"
+        },
+        {
+          "word": "Instate (verbo)",
+          "translation": "reincorporar"
+        },
+        {
+          "word": "Thwacks (acotación)",
+          "translation": "golpes"
+        },
+        {
+          "word": "We get caught up in the music",
+          "translation": "nos dejamos hablar por la música"
+        },
+        {
+          "word": "And it tune",
+          "translation": "y en sintonía"
+        },
+        {
+          "word": "Womb",
+          "translation": "útero, vientre"
+        },
+        {
+          "word": "In regard to",
+          "translation": "en lo que respecta a, en cuanto a"
+        },
+        {
+          "word": "And vodka-laced",
+          "translation": "y con un toque de vodka"
+        },
+        {
+          "word": "But you're bones and mush in a skin bag?",
+          "translation": "¿Pero tú eres solo huesos y papilla dentro de una bolsa de piel?"
+        },
+        {
+          "word": "The war edged its way",
+          "translation": "La guerra se fue abriendo paso"
+        },
+        {
+          "word": "Replant (verbo)",
+          "translation": "volver a plantar"
+        },
+        {
+          "word": "Wash (something) away",
+          "translation": "lavar algo"
+        },
+        {
+          "word": "Resile (verbo)",
+          "translation": "retractarse"
+        },
+        {
+          "word": "despise (verbo)",
+          "translation": "despreciar"
+        },
+        {
+          "word": "Pull out the tongue",
+          "translation": "sacar la lengua"
+        },
+        {
+          "word": "disingenious",
+          "translation": "hipócrita"
+        },
+        {
+          "word": "You’re biased (aparte de sesgado)",
+          "translation": "eres imparcial"
+        },
+        {
+          "word": "An annoying, un-fucked insect",
+          "translation": "Un insecto molesto al que nadie le ha dado una paliza"
+        },
+        {
+          "word": "He has one up on our man",
+          "translation": "le lleva ventaja a nuestro hombre"
+        },
+        {
+          "word": "And tip our hand (frase no literal)",
+          "translation": "Y delatar nuestras intenciones"
+        },
+        {
+          "word": "out of wedlock",
+          "translation": "fuera del matrimonio"
+        },
+        {
+          "word": "At the priest's behest",
+          "translation": "a instancias del sacerdote"
+        },
+        {
+          "word": "I never got over the fingering",
+          "translation": "nunca superé lo de los dedos"
+        },
+        {
+          "word": "Clutch (verbo)",
+          "translation": "agarrar, sostener"
+        },
+        {
+          "word": "Bony",
+          "translation": "huesudo"
+        },
+        {
+          "word": "And lo and behold (expresión)",
+          "translation": "Y, ¡oh, sorpresa!"
+        },
+        {
+          "word": "aggrandize (verbo)",
+          "translation": "engrandecer, enaltecer, agrandar"
+        },
+        {
+          "word": "Aloneness",
+          "translation": "soledad"
+        },
+        {
+          "word": "enfold (verbo)",
+          "translation": "envolver"
+        },
+        {
+          "word": "The roving fancy flies",
+          "translation": "La fantasía errante vuela"
+        },
+        {
+          "word": "Whose silken fetters all the senses bind",
+          "translation": "Cuyas ataduras de seda aprisionan todos los sentidos"
+        },
+        {
+          "word": "stripe someone (verbo)",
+          "translation": "dar una paliza"
+        },
+        {
+          "word": "Dreary",
+          "translation": "aburrido"
+        },
+        {
+          "word": "Brace (verbo)",
+          "translation": "apoyar"
+        },
+        {
+          "word": "Whether we wave them over your womb",
+          "translation": "Ya sea que las agiten sobre tu vientre"
+        },
+        {
+          "word": "You shimmer with radiance",
+          "translation": "Brillas con todo tu esplendor"
+        },
+        {
+          "word": "awry",
+          "translation": "mal, torcido"
+        },
+        {
+          "word": "Guidance is sought",
+          "translation": "se solicita orientación"
+        },
+        {
+          "word": "An impassioned plea",
+          "translation": "Un llamamiento apasionado"
+        },
+        {
+          "word": "He is of fair, wise mind",
+          "translation": "Es una persona sensata y sabia"
+        },
+        {
+          "word": "a senior member",
+          "translation": "un miembro de alto rango"
+        },
+        {
+          "word": "Bliss",
+          "translation": "felicidad"
+        },
+        {
+          "word": "Gladden (verbo)",
+          "translation": "alegrar"
+        },
+        {
+          "word": "Note (something) down",
+          "translation": "anotar"
+        },
+        {
+          "word": "in disrepair",
+          "translation": "en mal estado"
+        },
+        {
+          "word": "I don't know doctoring",
+          "translation": "no sé nada de medicina"
+        },
+        {
+          "word": "He makes my skin tingle",
+          "translation": "él me da un cosquilleo en la piel"
+        },
+        {
+          "word": "Titter (verbo)",
+          "translation": "reirse disimuladamente/entre dientes"
+        },
+        {
+          "word": "Am I heard?",
+          "translation": "¿Me escucharon?"
+        },
+        {
+          "word": "as a sleight",
+          "translation": "como una ofensa"
+        },
+        {
+          "word": "and we will slap the shit out of them",
+          "translation": "y les vamos a dar una paliza de las buenas"
+        },
+        {
+          "word": "For I am all for fucking",
+          "translation": "porque me encanta coger"
+        },
+        {
+          "word": "You get in a sulk",
+          "translation": "te pones de mal humor"
+        },
+        {
+          "word": "You still keep a-beating your meat to pulp",
+          "translation": "Sigues machacándote la carne hasta hacerla papilla"
+        },
+        {
+          "word": "Winos and heads of state",
+          "translation": "Alcohólicos y jefes de Estado"
+        },
+        {
+          "word": "Bellhops",
+          "translation": "botones"
+        }
+      ],
+      "count": 112,
+      "dialogues": 957,
+      "duration": 52
     }
   ],
-  "count": 187,
-  "dialogues": 1886,
-  "duration": 107
+  "count": 393,
+  "dialogues": 3765,
+  "duration": 210
 }

@@ -39,10 +39,14 @@ def aplicar(ficha, tmdb_id=None, tipo=None, rehacer=False):
     fecha = en.get('release_date') or en.get('first_air_date') or ''
     print(f'{titulo}  <-  TMDB {tipo} {tmdb_id}: "{nombre}" ({fecha[:4]})')
 
-    if en.get('poster_path'):
+    # una imagen propia ("/posters/…", como la carátula de un juego) se elige a mano: TMDB no la pisa
+    propia = {c for c in ('poster', 'fondo') if F.imagen_local(ficha.get(c))}
+    if en.get('poster_path') and 'poster' not in propia:
         ficha['poster'] = 'https://image.tmdb.org/t/p/w500' + en['poster_path']
-    if en.get('backdrop_path'):
+    if en.get('backdrop_path') and 'fondo' not in propia:
         ficha['fondo'] = 'https://image.tmdb.org/t/p/original' + en['backdrop_path']
+    if propia:
+        print(f'   se mantiene la imagen propia de: {", ".join(sorted(propia))}')
     if not en.get('poster_path') or not en.get('backdrop_path'):
         print('   aviso: TMDB no tiene póster o fondo para este id')
     sinopsis = es.get('overview') or en.get('overview')

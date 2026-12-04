@@ -21,7 +21,7 @@ Lo de esta página se hace con un comando; las recetas están en `COMANDOS.md` (
 | Comando | Script | Qué hace |
 |---|---|---|
 | `subir` | `subir.py` | `nuevo` + episodios nuevos + TMDB (solo lo que falta) + `actualizar` + resumen de lo pendiente |
-| `tanda`, `realeza agregar/cambiar/quitar/papel`, `cita`, `ciclo`, `agrupar`, `asignar` | `editar.py` | Editan `contenido/` validando y con el formato de siempre (errores: `ErrorFanning`) |
+| `tanda`, `realeza agregar/cambiar/quitar/papel`, `cita`, `ciclo`, `agrupar`, `asignar`, `renombrar`, `clave` | `editar.py` | Editan `contenido/` validando y con el formato de siempre (errores: `ErrorFanning`) |
 | `analisis` | `borrador_analisis.py` | Borrador del análisis con las métricas de `data/pelis/` |
 | `lote` | `fanning.py` | Corre los comandos de un `.txt` (`por_subir.txt`) y lo archiva en `lotes/hechos/` |
 
@@ -127,7 +127,8 @@ Un PDF de diálogos que es un episodio completo sin marcadores adentro se indica
 
 | Archivo | Para qué sirve |
 |---|---|
-| `fichas.py` | Lee, valida y guarda las fichas. |
+| `fichas.py` | Lee, valida y guarda las fichas. `lineas_dialogo(d)` lee un archivo de diálogos de la ficha; si la entrada tiene `"subtitulos": [desde, hasta]`, solo ese tramo del `.srt` (un juego entero repartido en partes; los tramos de un mismo archivo no se pueden cruzar). |
+| `conteo.py` `leer_lineas` | Lee PDF (PyMuPDF), Word `.docx` (es un zip con XML: no necesita instalar nada) y `.srt`/`.txt`. En un Word cada párrafo es una entrada, así que `leer_vocabulario(..., parrafos=True)` no une renglones en minúscula y avisa de los párrafos sin «:». |
 | `nuevos_titulos.py` | Agrega los PDFs nuevos a las fichas. |
 | `actualizar.py` | Cuenta y genera todo lo que lee la página. |
 | `buscar_ids_tmdb.py` | Busca el id de TMDB de las fichas que no lo tienen (`python fanning.py ids`). |

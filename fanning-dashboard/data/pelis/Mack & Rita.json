@@ -1,0 +1,488 @@
+{
+  "title": "Mack & Rita",
+  "level": "B2",
+  "levelDetail": {
+    "nivel": "B2",
+    "puntaje": 3.7,
+    "senales": {
+      "vocabulario": 3.66,
+      "dialogos": 3.62,
+      "temas": 3.97
+    },
+    "vocabulario": {
+      "distribucion": {
+        "A1": 10.1,
+        "A2": 10.1,
+        "B1": 12.0,
+        "B2": 28.5,
+        "C1": 18.4,
+        "C2": 20.8
+      },
+      "densidad": 5.1
+    },
+    "dialogos": {
+      "cobertura95": 3.43,
+      "ppm": 170.3
+    },
+    "temas": []
+  },
+  "englishAnalysis": "",
+  "tmdb": {
+    "overview": "Una joven escritora en busca de inspiración despierta mágicamente atrapada en el cuerpo de una mujer de 70 años. Experimentará por primera vez la libertad de ser quien es sin los miedos de la juventud.",
+    "photos": [
+      "https://image.tmdb.org/t/p/w780/wVxXFz8VLmUts2dpJ0rK38Mi4Qv.jpg",
+      "https://image.tmdb.org/t/p/w780/3MF4KQpDEZEKxAyOFxFFP64Q70Y.jpg",
+      "https://image.tmdb.org/t/p/w780/4wsHwNphr7g3oAgzmy0PzikEUp6.jpg",
+      "https://image.tmdb.org/t/p/w780/jYFdcKyHKOPPiewWr7DykzswbV8.jpg",
+      "https://image.tmdb.org/t/p/w780/tmVqfgy7DI0EZhpoaweLi2wcIN9.jpg",
+      "https://image.tmdb.org/t/p/w780/5S0acOe0xV6cGw9Ae44MQMC8myH.jpg"
+    ]
+  },
+  "posterUrl": "https://image.tmdb.org/t/p/w500/rhJDDzGZitrGpW3ELmFhdCEFx9g.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/wVxXFz8VLmUts2dpJ0rK38Mi4Qv.jpg",
+  "vocabulary": [
+    {
+      "word": "And there's nothing we can do but make believe",
+      "translation": "y no nos queda más remedio que hacer como si fuera verdad"
+    },
+    {
+      "word": "Stick the head (verbo)",
+      "translation": "meter la cabeza"
+    },
+    {
+      "word": "Wouldn't mind scooching in a smidge for an old gal (traducción aproximada)",
+      "translation": "no les importaría hacer un poquito de espacio para una vieja/amiga como yo"
+    },
+    {
+      "word": "I was so fond of",
+      "translation": "me gustaba tanto"
+    },
+    {
+      "word": "She was the coolest old pal",
+      "translation": "era la amiga de toda la vida más genial"
+    },
+    {
+      "word": "Flips (no literal)",
+      "translation": "giros, oportunidades"
+    },
+    {
+      "word": "Make believe is all we are",
+      "translation": "todo lo que somos es una fantasia/ilusión"
+    },
+    {
+      "word": "I did my darnedest",
+      "translation": "hice todo lo que pude"
+    },
+    {
+      "word": "Sham",
+      "translation": "farsa"
+    },
+    {
+      "word": "Tableful",
+      "translation": "mesa llena"
+    },
+    {
+      "word": "Schnapp",
+      "translation": "aguardiente"
+    },
+    {
+      "word": "That was a super fun spread!",
+      "translation": "¡Esa doble página fue súper divertida!"
+    },
+    {
+      "word": "Enlightening",
+      "translation": "enriquecedor, esclarecedor"
+    },
+    {
+      "word": "Yarn stores",
+      "translation": "tiendas de lanas"
+    },
+    {
+      "word": "Just go for a rip around the neighborhood (parcialmente no literal)",
+      "translation": "simplemente sal a dar una vuelta por el barrio"
+    },
+    {
+      "word": "Whelp! (expresión)",
+      "translation": "¡Ay!"
+    },
+    {
+      "word": "I bet our Betty puts some parties in here",
+      "translation": "apuesto a que nuestra Betty organiza unas fiestas increíbles aquí"
+    },
+    {
+      "word": "This weekend is gonna be sick! (parcialmente no literal)",
+      "translation": "¡Este fin de semana va a estar de locos!"
+    },
+    {
+      "word": "Get your cutie little booty tooty out to the bar",
+      "translation": "trae tu culito lindo al bar"
+    },
+    {
+      "word": "Tonsils",
+      "translation": "amígdalas"
+    },
+    {
+      "word": "They've got it figured out",
+      "translation": "ya lo tienen todo resuelto"
+    },
+    {
+      "word": "Make you come alive",
+      "translation": "te haré sentir vivo"
+    },
+    {
+      "word": "Blow up the bass",
+      "translation": "sube el volumen del bajo"
+    },
+    {
+      "word": "My sub",
+      "translation": "mi suplente"
+    },
+    {
+      "word": "I feel like it's life-giving",
+      "translation": "siento que me da vida"
+    },
+    {
+      "word": "Walk-in refrigerator",
+      "translation": "cámara frigorífica"
+    },
+    {
+      "word": "Pitching a piece on",
+      "translation": "cómo proponer un artículo sobre"
+    },
+    {
+      "word": "Did I just step through the looking glass? (pregunta parcialmente no literal)",
+      "translation": "¿Acabo de cruzar al otro lado del espejo?"
+    },
+    {
+      "word": "Lie flat (verbo)",
+      "translation": "acostarse boca arriba"
+    },
+    {
+      "word": "I'm normally swamped, but something just popped open for you (frase no literal)",
+      "translation": "normalmente estoy muy ocupado, pero se me acaba de abrir una oportunidad para ti"
+    },
+    {
+      "word": "Winding path",
+      "translation": "camino sinuoso"
+    },
+    {
+      "word": "Spiel",
+      "translation": "rollo, discurso"
+    },
+    {
+      "word": "Deep inside your core",
+      "translation": "en lo más profundo de tu ser"
+    },
+    {
+      "word": "Wind chimes twinkling (acotación)",
+      "translation": "tintineo de las campanas de viento"
+    },
+    {
+      "word": "Cicadas chirping (acotación)",
+      "translation": "canto de las cigarras"
+    },
+    {
+      "word": "And you get an eyeful of pepper",
+      "translation": "te vas a llenar los ojos de pimienta"
+    },
+    {
+      "word": "A estate sale",
+      "translation": "una venta de objetos personales"
+    },
+    {
+      "word": "As hell (expresión)",
+      "translation": "a más no poder"
+    },
+    {
+      "word": "It's well-coated wire or something",
+      "translation": "es un alambre bien recubierto o algo así"
+    },
+    {
+      "word": "But still, nevertheless",
+      "translation": "pero aún así, de todos modos"
+    },
+    {
+      "word": "I'm worn as",
+      "translation": "estoy tan gastado como"
+    },
+    {
+      "word": "Love's taken a toll on me",
+      "translation": "el amor ha estado pasándome factura"
+    },
+    {
+      "word": "Odd timing",
+      "translation": "qué momento más raro"
+    },
+    {
+      "word": "She's gonna let me do anything I want wedding-wise",
+      "translation": "me va a dejar hacer lo que quiera en cuanto a la boda"
+    },
+    {
+      "word": "Grow old",
+      "translation": "envejecer"
+    },
+    {
+      "word": "Get through the garishly large wine cellar",
+      "translation": "atravesar la bodega, de un tamaño desmesurado"
+    },
+    {
+      "word": "Let's keep it going",
+      "translation": "sigamos adelante"
+    },
+    {
+      "word": "My go-to",
+      "translation": "mi opción favorita"
+    },
+    {
+      "word": "Swag",
+      "translation": "estilo"
+    },
+    {
+      "word": "Facelift",
+      "translation": "lifting facial"
+    },
+    {
+      "word": "This look is slaying",
+      "translation": "este look está de muerte"
+    },
+    {
+      "word": "Slay (expresión)",
+      "translation": "increíble, qué chido"
+    },
+    {
+      "word": "Left knee down on the carriage",
+      "translation": "la rodilla izquierda apoyada en el carro"
+    },
+    {
+      "word": "Strap",
+      "translation": "correa"
+    },
+    {
+      "word": "Bicep curls",
+      "translation": "flexiones de bíceps"
+    },
+    {
+      "word": "Slowly press out into a lunge",
+      "translation": "empuja lentamente hacia afuera para hacer una zancada"
+    },
+    {
+      "word": "Arabesque",
+      "translation": "arabesco"
+    },
+    {
+      "word": "One blue spring, hands in short straps",
+      "translation": "un resorte azul, con las asas cortas"
+    },
+    {
+      "word": "I like that outlook a lot",
+      "translation": "esa perspectiva me gusta mucho"
+    },
+    {
+      "word": "Head up to",
+      "translation": "subir al"
+    },
+    {
+      "word": "Clown (verbo)",
+      "translation": "burlarse"
+    },
+    {
+      "word": "Like the for sure genetically engineered ones",
+      "translation": "como los que sin duda son transgénicos"
+    },
+    {
+      "word": "Coop (someone) up",
+      "translation": "encerrarse"
+    },
+    {
+      "word": "To skip the small talk (frase no literal)",
+      "translation": "para ir directo al grano"
+    },
+    {
+      "word": "That's so mean",
+      "translation": "eso es muy cruel"
+    },
+    {
+      "word": "That's awful nice of you (frase no literal)",
+      "translation": "es un gran detalle de tu parte"
+    },
+    {
+      "word": "Lock it up tight",
+      "translation": "cierra bien con llave"
+    },
+    {
+      "word": "This is a raggedy-ass neighborhood",
+      "translation": "este es un barrio de mal rollo"
+    },
+    {
+      "word": "Get it on",
+      "translation": "ponerse a ello, ponerse en marcha"
+    },
+    {
+      "word": "This is beyond the call of duty",
+      "translation": "esto va más allá del cumplimiento del deber"
+    },
+    {
+      "word": "I think I done pulled by back out (frase no literal)",
+      "translation": "creo que me volví a lastimar la espalda"
+    },
+    {
+      "word": "Don't pull your back out",
+      "translation": "no te lastimes tu espalda"
+    },
+    {
+      "word": "Roll over",
+      "translation": "darse la vuelta"
+    },
+    {
+      "word": "Being in the right head space (frase no literal)",
+      "translation": "tener la actitud adecuada"
+    },
+    {
+      "word": "Supple",
+      "translation": "suave"
+    },
+    {
+      "word": "That's so chic",
+      "translation": "qué elegante"
+    },
+    {
+      "word": "Can you just chase down that check for me?",
+      "translation": "¿Podrías encargarte de que me envíen ese cheque?"
+    },
+    {
+      "word": "Let that sink in (frase no literal)",
+      "translation": "piénsalo bien"
+    },
+    {
+      "word": "Glamma",
+      "translation": "glamour"
+    },
+    {
+      "word": "Buzz",
+      "translation": "rumor"
+    },
+    {
+      "word": "Raid the closet (verbo)",
+      "translation": "rebuscar/revolver el closet"
+    },
+    {
+      "word": "It's dorky",
+      "translation": "es patético"
+    },
+    {
+      "word": "Lame-o",
+      "translation": "patético"
+    },
+    {
+      "word": "Seashell",
+      "translation": "concha marina"
+    },
+    {
+      "word": "Sought-after",
+      "translation": "muy solicitado/buscado"
+    },
+    {
+      "word": "Sensible adult women's wear companies (parcialmente no literal)",
+      "translation": "empresas de ropa para mujeres adultas con estilo sobrio"
+    },
+    {
+      "word": "The woman is regal",
+      "translation": "la mujer tiene un aire/porte majestuoso"
+    },
+    {
+      "word": "Tradesies (verbo)",
+      "translation": "hacer un intercambio"
+    },
+    {
+      "word": "Fool around",
+      "translation": "hacer tonterías"
+    },
+    {
+      "word": "Knix just slid into my DMs",
+      "translation": "Knix acaba de mandarme un mensaje privado"
+    },
+    {
+      "word": "Slay (verbo)",
+      "translation": "arrasar"
+    },
+    {
+      "word": "Scoot over",
+      "translation": "hacer un poco de lugar, hacer un hueco"
+    },
+    {
+      "word": "Big-time",
+      "translation": "de los grandes, de los más importantes"
+    },
+    {
+      "word": "A pop-up (no literal)",
+      "translation": "una tienda temporal"
+    },
+    {
+      "word": "Run in",
+      "translation": "meter ahí"
+    },
+    {
+      "word": "Knix is a top spons",
+      "translation": "Knix es uno de los principales patrocinadores"
+    },
+    {
+      "word": "They wanna roll out Rita's ambassadorship with them",
+      "translation": "quieren dar a conocer el nombramiento de Rita como embajadora junto con ellos"
+    },
+    {
+      "word": "To get a swag bag of like",
+      "translation": "para recibir una bolsa de regalos con cosas como"
+    },
+    {
+      "word": "Marketing manager",
+      "translation": "gerente de mercadotecnia"
+    },
+    {
+      "word": "You crack me up (frase no literal)",
+      "translation": "me haces reír un montón"
+    },
+    {
+      "word": "Chanting",
+      "translation": "cantico"
+    },
+    {
+      "word": "Squat (verbo)",
+      "translation": "hacer sentadillas"
+    },
+    {
+      "word": "Bummed",
+      "translation": "desanimado, deprimido"
+    },
+    {
+      "word": "Tanning bed",
+      "translation": "cama solar"
+    },
+    {
+      "word": "I got off Craiglist",
+      "translation": "lo conseguí en Craiglist"
+    },
+    {
+      "word": "I laid down in that pod",
+      "translation": "me acosté en esa cápsula"
+    },
+    {
+      "word": "Hotdogging (no literal)",
+      "translation": "hacer el tonto"
+    },
+    {
+      "word": "Let's get jazzed",
+      "translation": "vamos a divertirnos"
+    },
+    {
+      "word": "Old gal",
+      "translation": "chica mayor"
+    },
+    {
+      "word": "When you put you down like that",
+      "translation": "cuando te menosprecias así"
+    }
+  ],
+  "count": 110,
+  "dialogues": 2151,
+  "duration": 95
+}

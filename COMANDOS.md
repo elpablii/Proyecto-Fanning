@@ -17,6 +17,7 @@ Recetas para copiar y pegar, sin IA. Todo se corre en una terminal (PowerShell o
    - Vocabulario: `Vocabularios/2027/Palabras desconocidas de <Título> (lista definitiva).pdf`
      (en series: `… de <Serie> (S03EP5-6) (lista definitiva).pdf`)
    - Diálogos: `Diálogos/Diálogos pelis 2027/Dialogues from <Title> to improve the vocabulary in English.pdf`
+   - También sirve el **Word** (`.docx`) del vocabulario y un **`.srt`** de diálogos, sin pasarlos a PDF. Si más tarde subes el PDF «(lista definitiva)» de esa misma lista, reemplaza al Word solo (nunca se cuentan los dos).
 2. Corre:
    ```
    python fanning.py subir
@@ -118,6 +119,27 @@ python fanning.py subir
 
 El nombre queda guardado en `contenido/alias.txt` (`Inside Out = Intensamente`) y la próxima vez se asigna solo. También sirve para un PDF de vocabulario que cayó en la ficha equivocada. Si el PDF es un solo episodio especial: `--episodio SP01`.
 
+### Un juego con todos los diálogos en un solo `.srt` (por partes)
+
+Cuando un `.srt` trae el juego entero (un *longplay*) y lo ves por partes, a cada parte se le asigna su tramo de subtítulos, por su número en el `.srt`:
+
+```
+python fanning.py asignar "Diálogos/Diálogos pelis 2027/Grand Theft Auto San Andreas … .srt" "GTA San Andreas Part I (In the Beginning - The Green Sabre)" --subtitulos 1-1241
+python fanning.py asignar "Diálogos/Diálogos pelis 2027/Grand Theft Auto San Andreas … .srt" "GTA San Andreas Part II (Badlands - Puncture Wounds)" --subtitulos 1242-2488
+```
+
+Escribe la ruta completa del `.srt` (aquí está acortada con «…»). Dice cuántas líneas cuentan en ese tramo. Para la parte siguiente, el tramo empieza en el número que sigue al último (aquí, `2489-…`). Si dos tramos se cruzan, no deja hacerlo. El `.srt` queda «sin ficha» en los avisos de `subir` hasta que se asigna la primera parte.
+
+### Cambiar el título de una ficha
+
+Los títulos nuevos salen del nombre del archivo. Para corregir uno:
+
+```
+python fanning.py renombrar "Stitch_ The Movie" "Stitch! The Movie"
+```
+
+Lo cambia en la ficha, en las tandas, en las citas de la Realeza y en `contenido/alias.txt`.
+
 ### Buscar el id de TMDB de un título
 
 ```
@@ -128,7 +150,7 @@ Muestra los candidatos, cada uno con su enlace y el comando `imagenes … --id N
 
 ### Un título que no está en TMDB (una entrevista, una radio de un juego)
 
-Guarda la imagen en `fanning-dashboard/public/posters/` y en la ficha (`contenido/titulos/<titulo>.json`) escribe `"poster": "/posters/<archivo>.jpg"` (y `"fondo"` si quieres). Después: `python fanning.py actualizar`.
+Guarda la imagen en `fanning-dashboard/public/posters/` y en la ficha (`contenido/titulos/<titulo>.json`) escribe `"poster": "/posters/<archivo>.jpg"` (y `"fondo"` si quieres). Después: `python fanning.py actualizar`. Sirve también para usar una imagen propia en un título que sí está en TMDB: TMDB nunca reemplaza una imagen `/posters/…`. Todo lo de GTA San Andreas usa la carátula del juego: `"poster": "/posters/gta-san-andreas.jpg"`.
 
 ### Clasificación por edad
 
@@ -284,6 +306,8 @@ python fanning.py cita "Nombre" "texto" --titulo "Título" [--principal] [--pers
 python fanning.py asignar "ruta.pdf" "Título" [--episodio SP01]
 python fanning.py buscar "Título"
 python fanning.py clave [TU_CLAVE]
+python fanning.py renombrar "Título" "Título nuevo"
+python fanning.py asignar "ruta.srt" "Título" --subtitulos DESDE-HASTA
 python fanning.py imagenes "Título" [--id N] [--rehacer]
 python fanning.py analisis "Título" [--guardar]
 python fanning.py ciclo AAAA --nombre "…" --descripcion "…"
