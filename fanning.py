@@ -155,7 +155,7 @@ def cmd_realeza(args):
             sys.exit('Indica si es --reina o --rey.')
         E.agregar_artista(args.nombre, tipo, args.rango, args.tmdb, buscar=tienes_tmdb())
     elif accion == 'cambiar':
-        E.cambiar_artista(args.nombre, tipo, args.rango, args.tmdb)
+        E.cambiar_artista(args.nombre, tipo, args.rango, args.tmdb, args.nacimiento, args.foto)
         if not args.tmdb:
             return
     elif accion == 'quitar':
@@ -464,6 +464,8 @@ def main():
     p.add_argument('--rey', action='store_true')
     p.add_argument('--rango', choices=['supremo', 'platonico', 'ninguno'])
     p.add_argument('--tmdb', type=int, help='id de la persona en TMDB')
+    p.add_argument('--nacimiento', help='para "cambiar": su cumpleaños, DD/MM/AAAA (si TMDB no lo tiene)')
+    p.add_argument('--foto', help='para "cambiar": enlace https://… o imagen en fanning-dashboard/public (/realeza/…)')
     p.add_argument('--quitar', action='store_true', help='para "papel": lo quita de "realeza_manual"')
     p.add_argument('--rehacer', action='store_true', help='vuelve a pedir las fotos y las fechas de nacimiento')
     p.set_defaults(fn=cmd_realeza)

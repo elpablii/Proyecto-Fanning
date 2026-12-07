@@ -1,8 +1,8 @@
 {
   "all": {
-    "totalWords": 40767,
-    "uniqueMovies": 219,
-    "totalDialogues": 502738,
+    "totalWords": 41013,
+    "uniqueMovies": 222,
+    "totalDialogues": 508192,
     "topWord": {
       "word": "Creepy",
       "count": 21,
@@ -4067,6 +4067,9 @@
           "Margot Robbie": [
             "actua",
             "produce"
+          ],
+          "PinkPantheress": [
+            "musica"
           ]
         },
         "genres": [
@@ -8063,6 +8066,31 @@
         "releaseDate": "2018-10-10"
       },
       {
+        "title": "Phil in the Blanks - Meghan Trainor",
+        "count": 84,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Phil in the Blanks - Meghan Trainor",
+            "count": 84,
+            "dialogues": 1568,
+            "level": "B1",
+            "duration": 65
+          }
+        ],
+        "level": "B1",
+        "levelRange": null,
+        "rating": "TE",
+        "dialogues": 1568,
+        "duration": 65,
+        "aliases": [
+          "Phil In The Blanks 57 - Meghan Trainor.corregido"
+        ],
+        "years": [
+          "2027"
+        ]
+      },
+      {
         "title": "Star Wars Episodio VI Return of the Jedi",
         "count": 84,
         "type": "movie",
@@ -8160,6 +8188,29 @@
           "Drama"
         ],
         "releaseDate": "1998-06-04"
+      },
+      {
+        "title": "Toy Story V",
+        "count": 83,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Toy Story V",
+            "count": 83,
+            "dialogues": 2174,
+            "level": "B2",
+            "duration": 101
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "TE",
+        "dialogues": 2174,
+        "duration": 101,
+        "aliases": [],
+        "years": [
+          "2027"
+        ]
       },
       {
         "title": "Split",
@@ -8375,6 +8426,29 @@
           "Comedia"
         ],
         "releaseDate": "2024-12-05"
+      },
+      {
+        "title": "A Taste of Christmas",
+        "count": 79,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "A Taste of Christmas",
+            "count": 79,
+            "dialogues": 1712,
+            "level": "B2",
+            "duration": 90
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "TE",
+        "dialogues": 1712,
+        "duration": 90,
+        "aliases": [],
+        "years": [
+          "2027"
+        ]
       },
       {
         "title": "My Salinger Year",
@@ -11144,6 +11218,9 @@
           "Margot Robbie": [
             "actua",
             "produce"
+          ],
+          "PinkPantheress": [
+            "musica"
           ]
         },
         "genres": [
@@ -19962,9 +20039,9 @@
     ]
   },
   "2027": {
-    "totalWords": 8210,
-    "uniqueMovies": 45,
-    "totalDialogues": 117033,
+    "totalWords": 8456,
+    "uniqueMovies": 48,
+    "totalDialogues": 122487,
     "topWord": {
       "word": "Creepy",
       "count": 7,
@@ -19992,6 +20069,11 @@
         "translation": "arándano rojo"
       },
       {
+        "word": "Put up with",
+        "count": 5,
+        "translation": "aguantar, soportar"
+      },
+      {
         "word": "Beads",
         "count": 4,
         "translation": "cuentas"
@@ -20015,11 +20097,6 @@
         "word": "Cul-de-sac",
         "count": 4,
         "translation": "callejón sin salida"
-      },
-      {
-        "word": "Despair",
-        "count": 4,
-        "translation": "desesperación"
       }
     ],
     "movieList": [
@@ -21883,6 +21960,77 @@
         "releaseDate": "2008-11-20"
       },
       {
+        "title": "Phil in the Blanks - Meghan Trainor",
+        "count": 84,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Phil in the Blanks - Meghan Trainor",
+            "count": 84,
+            "dialogues": 1568,
+            "level": "B1",
+            "duration": 65
+          }
+        ],
+        "level": "B1",
+        "levelRange": null,
+        "rating": "TE",
+        "dialogues": 1568,
+        "duration": 65,
+        "aliases": [
+          "Phil In The Blanks 57 - Meghan Trainor.corregido"
+        ],
+        "years": [
+          "2027"
+        ]
+      },
+      {
+        "title": "Toy Story V",
+        "count": 83,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Toy Story V",
+            "count": 83,
+            "dialogues": 2174,
+            "level": "B2",
+            "duration": 101
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "TE",
+        "dialogues": 2174,
+        "duration": 101,
+        "aliases": [],
+        "years": [
+          "2027"
+        ]
+      },
+      {
+        "title": "A Taste of Christmas",
+        "count": 79,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "A Taste of Christmas",
+            "count": 79,
+            "dialogues": 1712,
+            "level": "B2",
+            "duration": 90
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "TE",
+        "dialogues": 1712,
+        "duration": 90,
+        "aliases": [],
+        "years": [
+          "2027"
+        ]
+      },
+      {
         "title": "My Salinger Year",
         "count": 79,
         "type": "movie",
@@ -22553,8 +22701,8 @@
     },
     {
       "year": "2027",
-      "words": 8210,
-      "dialogues": 117033
+      "words": 8456,
+      "dialogues": 122487
     }
   ]
 }

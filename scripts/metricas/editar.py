@@ -378,9 +378,40 @@ def agregar_artista(nombre, tipo, rango=None, tmdb_id=None, buscar=True):
     return nuevo
 
 
-def cambiar_artista(nombre, tipo=None, rango=None, tmdb_id=None):
+def leer_nacimiento(texto):
+    """'29/07/1989' o '1989-07-29' -> '1989-07-29' (como lo guarda TMDB)."""
+    t = texto.strip()
+    for formato in ('%d/%m/%Y', '%Y-%m-%d', '%d-%m-%Y'):
+        try:
+            return datetime.datetime.strptime(t, formato).date().isoformat()
+        except ValueError:
+            pass
+    raise ErrorFanning(f'Fecha no válida: "{texto}". Escríbela como DD/MM/AAAA, por ejemplo 29/07/1989.')
+
+
+PUBLICO = os.path.join(RAIZ, 'fanning-dashboard', 'public')
+
+
+def leer_foto(texto):
+    """Un enlace https://… o una imagen guardada en fanning-dashboard/public (por ejemplo /realeza/nombre.jpg)."""
+    t = texto.strip().replace('\\', '/')
+    if re.match(r'https://\S+$', t):
+        return t
+    if t.startswith('fanning-dashboard/public/'):
+        t = t[len('fanning-dashboard/public'):]
+    if not t.startswith('/'):
+        t = '/' + t
+    if not os.path.isfile(os.path.join(PUBLICO, *t.strip('/').split('/'))):
+        raise ErrorFanning(f'No encuentro la imagen "{texto}". Guárdala en fanning-dashboard/public/realeza/ '
+                           'y escribe la ruta desde /realeza/…, o pega un enlace https://…')
+    return t
+
+
+def cambiar_artista(nombre, tipo=None, rango=None, tmdb_id=None, nacimiento=None, foto=None):
     realeza = F.cargar_realeza()
     a = artista(realeza, nombre)
+    nacimiento = leer_nacimiento(nacimiento) if nacimiento else None
+    foto = leer_foto(foto) if foto else None
     if tipo:
         a['tipo'] = tipo
     if rango == 'ninguno':
@@ -392,6 +423,11 @@ def cambiar_artista(nombre, tipo=None, rango=None, tmdb_id=None):
             for campo in ('foto', 'nacimiento', 'fallecimiento'):
                 a.pop(campo, None)  # eran de la persona equivocada
         a['tmdb'] = int(tmdb_id)
+    # Lo escrito a mano queda: TMDB solo completa la foto y el cumpleaños que faltan.
+    if nacimiento:
+        a['nacimiento'] = nacimiento
+    if foto:
+        a['foto'] = foto
     # mismo orden de campos que el resto
     orden = ['nombre', 'tipo', 'rango', 'tmdb', 'foto', 'nacimiento', 'fallecimiento', 'citas']
     i = realeza.index(a)
@@ -399,7 +435,8 @@ def cambiar_artista(nombre, tipo=None, rango=None, tmdb_id=None):
     guardar_realeza(realeza)
     r = realeza[i]
     print(f'{r["nombre"]}: {r["tipo"]}' + (f', {r["rango"]}' if r.get('rango') else '') +
-          (f', TMDB {r["tmdb"]}' if r.get('tmdb') else ''))
+          (f', TMDB {r["tmdb"]}' if r.get('tmdb') else '') +
+          (f', nació el {r["nacimiento"]}' if nacimiento else '') + (f', foto {r["foto"]}' if foto else ''))
 
 
 def quitar_artista(nombre):

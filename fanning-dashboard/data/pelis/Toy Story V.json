@@ -1,0 +1,372 @@
+{
+  "title": "Toy Story V",
+  "level": "B2",
+  "levelDetail": {
+    "nivel": "B2",
+    "puntaje": 3.92,
+    "senales": {
+      "vocabulario": 3.8,
+      "dialogos": 3.98,
+      "temas": 4.27
+    },
+    "vocabulario": {
+      "distribucion": {
+        "A1": 7.4,
+        "A2": 11.0,
+        "B1": 4.9,
+        "B2": 30.6,
+        "C1": 15.9,
+        "C2": 30.1
+      },
+      "densidad": 3.8
+    },
+    "dialogos": {
+      "cobertura95": 3.99,
+      "ppm": 154.5
+    },
+    "temas": []
+  },
+  "englishAnalysis": "Inglés norteamericano de animación familiar, con el humor de los juguetes frente a la tecnología: la tablet Lilypad trae vocabulario de pantallas y cargadores ('hop on the charger'). Abundan las exclamaciones de vaquero de Woody y Jessie ('Hold your horses!', 'Jumpin' jelly beans!') y frases coloquiales no literales.",
+  "tmdb": {
+    "overview": "",
+    "photos": []
+  },
+  "vocabulary": [
+    {
+      "word": "Just hold your horses (frase no literal)",
+      "translation": "espera un momento"
+    },
+    {
+      "word": "Time's a-wastin'! (informal)",
+      "translation": "¡No hay que perder el tiempo!"
+    },
+    {
+      "word": "Tapping",
+      "translation": "toques"
+    },
+    {
+      "word": "a fad",
+      "translation": "una moda pasajera"
+    },
+    {
+      "word": "Jumpin' jelly beans! (frase no literal)",
+      "translation": "¡Por todos los cielos!"
+    },
+    {
+      "word": "Hop on the charger (parcialmente no literal)",
+      "translation": "conectar el cargador"
+    },
+    {
+      "word": "drumbeat",
+      "translation": "tambores"
+    },
+    {
+      "word": "I got three kids' worth of know-how",
+      "translation": "Tengo toda la experiencia que dan tres hijos"
+    },
+    {
+      "word": "Wrestle me, you frog-faced faker",
+      "translation": "Lucha conmigo, farsante con cara de rana"
+    },
+    {
+      "word": "I'll knock you off this bed",
+      "translation": "te voy a tirar de la cama"
+    },
+    {
+      "word": "Put up a fight, you riffraff",
+      "translation": "dénles pelea chavales"
+    },
+    {
+      "word": "I got dibs on behind the dresser (forma no literal)",
+      "translation": "Me quedo con el espacio detrás de la cómoda"
+    },
+    {
+      "word": "Should buy me a few years (parcialmente no literal)",
+      "translation": "eso debería darme unos cuantos años"
+    },
+    {
+      "word": "You're going to unstick yourself and drop into my arms",
+      "translation": "Te vas a soltar y vas a caer en mis brazos"
+    },
+    {
+      "word": "Yucky",
+      "translation": "asqueroso, repugnante"
+    },
+    {
+      "word": "We're all just landfill now",
+      "translation": "ahora todos somos basura"
+    },
+    {
+      "word": "suck up (aparte de chupar)",
+      "translation": "acaparar, atraer"
+    },
+    {
+      "word": "I have our bearings (frase no literal)",
+      "translation": "ya sé donde estamos"
+    },
+    {
+      "word": "It's not a good look for",
+      "translation": "no queda bien para"
+    },
+    {
+      "word": "Drop them off",
+      "translation": "llevarlos, entregarlos"
+    },
+    {
+      "word": "speak critter",
+      "translation": "hablar como un animalito"
+    },
+    {
+      "word": "Mix-up (aparte de confusión)",
+      "translation": "malentendido"
+    },
+    {
+      "word": "None taken (expresión)",
+      "translation": "no te preocupes"
+    },
+    {
+      "word": "She literally deputized me",
+      "translation": "Literalmente, me nombró su representante"
+    },
+    {
+      "word": "While fending off the nefarious Lilypad",
+      "translation": "Mientras se defendía de la malvada Lilypad"
+    },
+    {
+      "word": "Golly gee whillikers! (informal)",
+      "translation": "¡Caramba, qué sorpresa!"
+    },
+    {
+      "word": "Holy butterscotch!",
+      "translation": "¡Santo caramelo!"
+    },
+    {
+      "word": "How long have I been off?",
+      "translation": "¿Cuánto tiempo he estado ausente?"
+    },
+    {
+      "word": "Put up with",
+      "translation": "aguantar, soportar"
+    },
+    {
+      "word": "I'm a potty trainer",
+      "translation": "soy un entrenador para ir al baño"
+    },
+    {
+      "word": "Some dim the brightness out here",
+      "translation": "Algunos bajan el brillo aquí afuera"
+    },
+    {
+      "word": "Would you try walking a little less bouncy?",
+      "translation": "¿Podrías intentar caminar sin dar tantos saltitos?"
+    },
+    {
+      "word": "fleeting",
+      "translation": "fugaz"
+    },
+    {
+      "word": "spouse",
+      "translation": "cónyuge, esposa"
+    },
+    {
+      "word": "Stamps",
+      "translation": "sellos"
+    },
+    {
+      "word": "Oh, flush (expresión)",
+      "translation": "ay que mala suerte"
+    },
+    {
+      "word": "Flash (verbo en algunos contextos)",
+      "translation": "pasar como un destello"
+    },
+    {
+      "word": "I'm glad you're all powered up (frase no literal)",
+      "translation": "Me alegra que ya estén todos listos"
+    },
+    {
+      "word": "Pushy",
+      "translation": "insistente"
+    },
+    {
+      "word": "You know, like ancient, elderly, mummified old fart",
+      "translation": "Ya sabes, como un viejo anticuado, anciano y momificado"
+    },
+    {
+      "word": "Link up",
+      "translation": "unir, conectar"
+    },
+    {
+      "word": "I'm done with this techno mumbo jumbo (frase no literal)",
+      "translation": "Ya me harté de toda esta jerga tecnológica"
+    },
+    {
+      "word": "Offense taken!",
+      "translation": "¡Me lo tomé como una ofensa!"
+    },
+    {
+      "word": "Oh, cheese and crackers! (frase no literal)",
+      "translation": "¡Ay, caramba!"
+    },
+    {
+      "word": "Neat",
+      "translation": "ordenado"
+    },
+    {
+      "word": "When you squint at it",
+      "translation": "Cuando lo miras entrecerrando los ojos"
+    },
+    {
+      "word": "Lay it on me (frase no literal)",
+      "translation": "dímelo todo"
+    },
+    {
+      "word": "I’m ordained",
+      "translation": "soy clérigo"
+    },
+    {
+      "word": "I used a faraway voice (parcialmente no literal)",
+      "translation": "Hablé con voz distante"
+    },
+    {
+      "word": "Blusters (acotación)",
+      "translation": "brusquea"
+    },
+    {
+      "word": "Twist my handle",
+      "translation": "dar vuelta a la manija"
+    },
+    {
+      "word": "The little toilet roll",
+      "translation": "el rollo del papel higiénico"
+    },
+    {
+      "word": "So just slow your roll",
+      "translation": "Así que tómatelo con calma"
+    },
+    {
+      "word": "the night-light burning",
+      "translation": "la luz nocturna encendida"
+    },
+    {
+      "word": "Mantelpiece",
+      "translation": "repisa de la chimenea"
+    },
+    {
+      "word": "When the boy dropped off to sleep",
+      "translation": "Cuando el niño se quedó dormido"
+    },
+    {
+      "word": "Snuggle down close",
+      "translation": "acurrucarse bien cerca"
+    },
+    {
+      "word": "Clasped close",
+      "translation": "bien apretado"
+    },
+    {
+      "word": "Make-believe fun",
+      "translation": "diversión imaginaria"
+    },
+    {
+      "word": "Well, flush me (expresión)",
+      "translation": "bueno, vaya por Dios"
+    },
+    {
+      "word": "She's coming to (frase no literal)",
+      "translation": "Está recuperando el conocimiento"
+    },
+    {
+      "word": "That's a gear symbol",
+      "translation": "Ese es el símbolo de un engranaje"
+    },
+    {
+      "word": "I'll have her get 'em",
+      "translation": "Le diré que los traiga"
+    },
+    {
+      "word": "You throw quite a punch",
+      "translation": "Tú sí que pegas fuerte"
+    },
+    {
+      "word": "You bear a holster",
+      "translation": "llevas una funda"
+    },
+    {
+      "word": "Bear the mark",
+      "translation": "lleva la marca"
+    },
+    {
+      "word": "Hands off! (expresión)",
+      "translation": "¡no me toques!"
+    },
+    {
+      "word": "doody (informal)",
+      "translation": "caca"
+    },
+    {
+      "word": "waddle (verbo)",
+      "translation": "contonear"
+    },
+    {
+      "word": "Nickers (acotación)",
+      "translation": "relinchos"
+    },
+    {
+      "word": "We come bearing",
+      "translation": "venimos con"
+    },
+    {
+      "word": "Tech talk",
+      "translation": "jerga tecnológica"
+    },
+    {
+      "word": "We might be able to head them off",
+      "translation": "Quizás podamos adelantarnos a ellos"
+    },
+    {
+      "word": "No time for pity parties (parcialmente no literal)",
+      "translation": "no hay tiempo para compadecerse"
+    },
+    {
+      "word": "You're stuck with me (frase no literal)",
+      "translation": "No te librarás de mí"
+    },
+    {
+      "word": "at ease (expresión)",
+      "translation": "descansa"
+    },
+    {
+      "word": "Itty-bitty finger",
+      "translation": "dedito pequeñito"
+    },
+    {
+      "word": "Ring bearer",
+      "translation": "portador del anillo"
+    },
+    {
+      "word": "This is an outrage",
+      "translation": "esto es un escándalo"
+    },
+    {
+      "word": "The Jessie’s lead",
+      "translation": "el ejemplo de Jessie"
+    },
+    {
+      "word": "The daze of the blades",
+      "translation": "El aturdimiento de las cuchillas"
+    },
+    {
+      "word": "Your blues (no literal)",
+      "translation": "tus penas"
+    },
+    {
+      "word": "around the bend",
+      "translation": "a la vuelta de la esquina"
+    }
+  ],
+  "count": 83,
+  "dialogues": 2174,
+  "duration": 101,
+  "durationEstimated": true
+}

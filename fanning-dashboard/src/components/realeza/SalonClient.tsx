@@ -26,8 +26,18 @@ const ESTILO: Record<IdGrupo, { texto: string; titulo: string; grilla: string; g
     grilla: 'grid-cols-2 md:grid-cols-3 lg:grid-cols-5',
     grande: true,
   },
-  reinas: { texto: '', titulo: 'from-pink-300 to-purple-400', grilla: 'grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6', grande: false },
-  reyes: { texto: '', titulo: 'from-amber-200 to-sky-400', grilla: 'grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6', grande: false },
+  reinas: {
+    texto: 'Las damas de la corte: actrices, cantantes y deportistas que le prestan su voz y su inglés al proyecto.',
+    titulo: 'from-rose-100 via-pink-300 to-fuchsia-300',
+    grilla: 'grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6',
+    grande: false,
+  },
+  reyes: {
+    texto: 'Los caballeros de la corte: cada uno dejó frases, acentos y palabras que el proyecto no olvida.',
+    titulo: 'from-amber-100 via-amber-300 to-sky-300',
+    grilla: 'grid-cols-2 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-6',
+    grande: false,
+  },
 };
 
 export default function SalonClient({ artistas, podio, titulosConRealeza, palabrasConRealeza, hoy }: {
@@ -93,18 +103,21 @@ export default function SalonClient({ artistas, podio, titulosConRealeza, palabr
             const Icono = g.id === 'platonicos' ? Heart : g.id === 'supremos' ? Crown : Sparkles;
             return (
               <section key={g.id} aria-labelledby={`grupo-${g.id}`}>
-                <header className={`mb-6 ${estilo.grande ? 'text-center' : ''}`}>
-                  <h2 id={`grupo-${g.id}`} className={`font-real text-2xl md:text-3xl font-bold inline-flex items-center gap-2 bg-linear-to-r ${estilo.titulo} bg-clip-text text-transparent`}>
-                    <Icono size={24} className={g.id === 'platonicos' || g.id === 'reinas' ? 'text-pink-300' : 'text-amber-300'}
+                <header className="mb-8 text-center">
+                  <Ornamento color={g.id === 'platonicos' || g.id === 'reinas' ? 'rosa' : 'oro'} />
+                  <h2 id={`grupo-${g.id}`} className={`font-real text-2xl md:text-3xl font-bold tracking-wide inline-flex items-center gap-2 bg-linear-to-r ${estilo.titulo} bg-clip-text text-transparent`}>
+                    <Icono size={22} className={g.id === 'platonicos' || g.id === 'reinas' ? 'text-pink-300' : 'text-amber-300'}
                       fill={g.id === 'platonicos' ? 'currentColor' : 'none'} aria-hidden />
                     {g.nombre}
-                    <span className="text-base font-medium text-gray-500">({g.miembros.length})</span>
                   </h2>
+                  <p className="mt-1 text-[11px] uppercase tracking-[0.3em] text-gray-500">
+                    {g.miembros.length} {g.miembros.length === 1 ? 'miembro' : 'miembros'}
+                  </p>
                   {(estilo.texto || g.descripcion) && (
-                    <p className="text-gray-400 text-sm mt-1">{estilo.texto || g.descripcion}</p>
+                    <p className="font-real italic text-gray-400 text-sm md:text-base mt-2 max-w-xl mx-auto">{estilo.texto || g.descripcion}</p>
                   )}
                 </header>
-                <div className={`grid gap-4 sm:gap-6 ${estilo.grilla} ${estilo.grande ? 'mx-auto' : ''}`}>
+                <div className={`grid gap-4 sm:gap-6 ${estilo.grilla} mx-auto`}>
                   {g.miembros.map(a => <CartaReal key={a.nombre} artista={a} hoy={hoyNavegador} grande={estilo.grande} />)}
                 </div>
               </section>
@@ -112,6 +125,19 @@ export default function SalonClient({ artistas, podio, titulosConRealeza, palabr
           })}
         </div>
       </div>
+    </div>
+  );
+}
+
+// Filete de adorno sobre el título de cada grupo: dos líneas que se desvanecen y un rombo al centro.
+function Ornamento({ color }: { color: 'oro' | 'rosa' }) {
+  const linea = color === 'oro' ? 'via-amber-300/60' : 'via-pink-300/60';
+  const rombo = color === 'oro' ? 'border-amber-300/80 bg-amber-300/20' : 'border-pink-300/80 bg-pink-300/20';
+  return (
+    <div className="flex items-center justify-center gap-3 mb-3" aria-hidden>
+      <span className={`h-px w-16 sm:w-28 bg-linear-to-r from-transparent ${linea} to-transparent`} />
+      <span className={`size-2 rotate-45 border ${rombo}`} />
+      <span className={`h-px w-16 sm:w-28 bg-linear-to-r from-transparent ${linea} to-transparent`} />
     </div>
   );
 }

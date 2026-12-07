@@ -20,9 +20,14 @@ const RANGO = NOMBRE_RANGO;
 export const MARCO: Record<IdGrupo, string> = {
   supremos: 'bg-linear-to-br from-amber-100 via-amber-400 to-yellow-700 p-[3px] shadow-[0_0_35px_rgba(251,191,36,0.3)]',
   platonicos: 'bg-linear-to-br from-pink-200 via-rose-400 to-fuchsia-700 p-[3px] shadow-[0_0_35px_rgba(244,114,182,0.3)]',
-  reinas: 'bg-linear-to-br from-pink-400/50 via-white/10 to-purple-500/40 p-px',
-  reyes: 'bg-linear-to-br from-amber-300/50 via-white/10 to-sky-500/40 p-px',
+  reinas: 'bg-linear-to-br from-rose-200/80 via-amber-100/25 to-fuchsia-400/70 p-[1.5px] shadow-[0_10px_30px_-14px_rgba(244,114,182,0.55)] group-hover:shadow-[0_14px_40px_-12px_rgba(244,114,182,0.7)] transition-shadow duration-500',
+  reyes: 'bg-linear-to-br from-amber-200/80 via-amber-100/25 to-sky-400/70 p-[1.5px] shadow-[0_10px_30px_-14px_rgba(251,191,36,0.5)] group-hover:shadow-[0_14px_40px_-12px_rgba(251,191,36,0.65)] transition-shadow duration-500',
 };
+
+// Iniciales para quien todavía no tiene foto: "Kosovare Asllani" -> "KA", "PinkPantheress" -> "P".
+function iniciales(nombre: string): string {
+  return nombre.split(/\s+/).filter(Boolean).slice(0, 2).map(p => p[0]).join('').toUpperCase();
+}
 
 // Íconos de lo que no es actuar, sobre cada póster del reverso.
 const ICONO_PAPEL: Partial<Record<Papel, LucideIcon>> = {
@@ -104,7 +109,16 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
                   className="absolute inset-0 w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" />
               </ViewTransition>
             ) : (
-              <div className="absolute inset-0 flex items-center justify-center text-gray-600"><Icono size={48} /></div>
+              <div className={`absolute inset-0 flex flex-col items-center justify-center gap-2 bg-linear-to-b ${grupo === 'reyes' || grupo === 'supremos' ? 'from-amber-950/60' : 'from-rose-950/60'} via-gray-900 to-gray-950`}>
+                <Icono size={grande ? 22 : 16} className={`${colorIcono} opacity-60`} aria-hidden />
+                <span className={`font-real font-bold tracking-widest ${colorIcono} ${grande ? 'text-6xl' : 'text-4xl'} drop-shadow-[0_0_14px_currentColor]`} aria-hidden>
+                  {iniciales(artista.nombre)}
+                </span>
+              </div>
+            )}
+            {!superior && (
+              // Paspartú: un segundo filete fino dentro del marco, como en un retrato enmarcado.
+              <div className="absolute inset-1.5 rounded-[10px] border border-amber-100/15 pointer-events-none z-10" aria-hidden />
             )}
             <div className="absolute inset-0 bg-linear-to-t from-black via-black/30 to-transparent" />
             <div className={`absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300 ${superior ? 'holo-real' : 'reflejo-real'}`} />
@@ -115,7 +129,9 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
             <RotateCw size={14} className="absolute top-3 right-3 text-white/40 group-hover:text-white/80 transition" aria-hidden />
 
             <div className={`absolute bottom-0 inset-x-0 ${grande ? 'p-4' : 'p-3'}`}>
-              <p className={`uppercase tracking-[0.2em] font-semibold ${grande ? 'text-[11px]' : 'text-[9px]'} ${colorIcono}`}>{RANGO[grupo]}</p>
+              <p className={`flex items-center gap-1.5 uppercase tracking-[0.25em] font-semibold ${grande ? 'text-[11px]' : 'text-[9px]'} ${colorIcono}`}>
+                <span className="h-px w-4 bg-current opacity-60" aria-hidden />{RANGO[grupo]}
+              </p>
               <h3 className={`font-real font-bold text-white leading-tight drop-shadow-lg ${grande ? 'text-xl sm:text-2xl' : 'text-base'}`}>{artista.nombre}</h3>
               <p className={`text-gray-300 mt-0.5 ${grande ? 'text-xs' : 'text-[11px]'}`}>
                 {stats.titulos.length

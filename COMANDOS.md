@@ -83,11 +83,15 @@ Otros cambios:
 python fanning.py realeza lista                                   # todos, con su rango y cuántas citas tienen
 python fanning.py realeza cambiar "Nombre" --rango supremo        # o platonico, o ninguno
 python fanning.py realeza cambiar "Nombre" --rey                  # o --reina
+python fanning.py realeza cambiar "Nombre" --nacimiento 29/07/1989 # si TMDB no tiene su cumpleaños
+python fanning.py realeza cambiar "Nombre" --foto /realeza/nombre.jpg   # o un enlace https://…
 python fanning.py realeza quitar "Nombre"                         # lo quita también de las fichas
 python fanning.py realeza papel "Eminem" "8 Mile" musica          # lo que TMDB no sabe (una canción, un cameo)
 python fanning.py realeza papel "Eminem" "8 Mile" --quitar
 python fanning.py realeza                                          # vuelve a pedir a TMDB los títulos de todos
 ```
+
+**Foto propia** (si TMDB no tiene foto de la persona): guarda la imagen en `fanning-dashboard/public/realeza/` y usa `--foto /realeza/<archivo>.jpg`; si la sacaste de internet con licencia libre, anota el autor en `fanning-dashboard/public/realeza/CREDITOS.txt`. TMDB nunca reemplaza la foto ni el cumpleaños que pusiste a mano.
 
 Papeles posibles: `actua`, `voz`, `aparece`, `musica`, `produce`, `escribe`, `dirige`, `equipo`.
 
@@ -301,7 +305,7 @@ Para ver si la clave sigue sirviendo: `python fanning.py clave`. La clave no se 
 ```
 python fanning.py subir [--probar] [--sin-tmdb]
 python fanning.py tanda --fecha DD/MM/AAAA "Título" "Serie: T1 EP 1-3" … [--gala|--navidad|--fin-de-anio] [--parte] [--probar] [--deshacer]
-python fanning.py realeza [agregar|cambiar|quitar|papel|lista] "Nombre" [--reina|--rey] [--rango supremo|platonico|ninguno] [--tmdb N]
+python fanning.py realeza [agregar|cambiar|quitar|papel|lista] "Nombre" [--reina|--rey] [--rango supremo|platonico|ninguno] [--tmdb N] [--nacimiento DD/MM/AAAA] [--foto RUTA]
 python fanning.py cita "Nombre" "texto" --titulo "Título" [--principal] [--personaje "…"]  |  --lista  |  --quitar N
 python fanning.py asignar "ruta.pdf" "Título" [--episodio SP01]
 python fanning.py buscar "Título"

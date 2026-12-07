@@ -1,0 +1,358 @@
+{
+  "title": "A Taste of Christmas",
+  "level": "B2",
+  "levelDetail": {
+    "nivel": "B2",
+    "puntaje": 3.65,
+    "senales": {
+      "vocabulario": 3.79,
+      "dialogos": 3.01,
+      "temas": 4.16
+    },
+    "vocabulario": {
+      "distribucion": {
+        "A1": 10.1,
+        "A2": 8.9,
+        "B1": 5.1,
+        "B2": 30.4,
+        "C1": 21.5,
+        "C2": 24.1
+      },
+      "densidad": 4.6
+    },
+    "dialogos": {
+      "cobertura95": 3.17,
+      "ppm": 142.3
+    },
+    "temas": [
+      "culinaria"
+    ]
+  },
+  "englishAnalysis": "Inglés norteamericano sencillo y cálido de comedia romántica navideña. Destaca el vocabulario de cocina y especias ('thyme', 'fennel', 'turmeric', 'sweetbreads') y de decoración festiva ('wreath', 'deck the halls'), junto a frases cotidianas del trabajo temporal y de la vida en un pueblo nevado.",
+  "tmdb": {
+    "overview": "",
+    "photos": []
+  },
+  "vocabulary": [
+    {
+      "word": "String some lights",
+      "translation": "colgar unas luces"
+    },
+    {
+      "word": "I will be dropping those off in about 15 minutes",
+      "translation": "las voy a llevar en unos 15 minutos"
+    },
+    {
+      "word": "Wreath",
+      "translation": "corona"
+    },
+    {
+      "word": "Frightful",
+      "translation": "horrible"
+    },
+    {
+      "word": "Pop them in the mail",
+      "translation": "los envío por correo"
+    },
+    {
+      "word": "Penmanship",
+      "translation": "caligrafía"
+    },
+    {
+      "word": "Sitter",
+      "translation": "niñera"
+    },
+    {
+      "word": "get all dressed up",
+      "translation": "arreglarse bien"
+    },
+    {
+      "word": "Lap up",
+      "translation": "disfrutar"
+    },
+    {
+      "word": "Stranded",
+      "translation": "varado"
+    },
+    {
+      "word": "The sneaking and creeping",
+      "translation": "el andar a escondidas y a hurtadillas"
+    },
+    {
+      "word": "I must go otherwise my sauce",
+      "translation": "Tengo que irme, si no, se me va a quemar la salsa"
+    },
+    {
+      "word": "Let's get you settled in",
+      "translation": "vamos a ayudarte a instalarte"
+    },
+    {
+      "word": "temp work",
+      "translation": "trabajo temporal"
+    },
+    {
+      "word": "I'll keep an ear around (frase no literal)",
+      "translation": "estaré atento"
+    },
+    {
+      "word": "He's out town culture vulture",
+      "translation": "Está fuera de la ciudad, el ávido de cultura"
+    },
+    {
+      "word": "Distraught",
+      "translation": "angustiado"
+    },
+    {
+      "word": "Fizzing",
+      "translation": "crepitante"
+    },
+    {
+      "word": "Snow-blow",
+      "translation": "quitanieves"
+    },
+    {
+      "word": "Thaw (verbo)",
+      "translation": "descongelar"
+    },
+    {
+      "word": "Sweetbreads",
+      "translation": "mollejas"
+    },
+    {
+      "word": "Candied nuts",
+      "translation": "nueces confitados"
+    },
+    {
+      "word": "Parsley",
+      "translation": "perejil"
+    },
+    {
+      "word": "Coriander",
+      "translation": "cilantro"
+    },
+    {
+      "word": "Fennel",
+      "translation": "hinojo"
+    },
+    {
+      "word": "Turmeric",
+      "translation": "cúrcuma"
+    },
+    {
+      "word": "Paprika",
+      "translation": "pimentón"
+    },
+    {
+      "word": "We still need a way down",
+      "translation": "Todavía necesitamos encontrar la manera de bajar"
+    },
+    {
+      "word": "Staffing",
+      "translation": "plantilla, dotación de personal"
+    },
+    {
+      "word": "He was helping stock shelves at the hardware store",
+      "translation": "Estaba ayudando a reabastecer los estantes en la ferretería"
+    },
+    {
+      "word": "Drumming",
+      "translation": "percusión, batería, tambores"
+    },
+    {
+      "word": "You'd be a great fit",
+      "translation": "Serías la persona ideal para este puesto"
+    },
+    {
+      "word": "To deck the halls",
+      "translation": "para decorar la casa"
+    },
+    {
+      "word": "Tangy",
+      "translation": "ácido"
+    },
+    {
+      "word": "Thyme",
+      "translation": "tomillo"
+    },
+    {
+      "word": "I'm cooking-challenged (frase no literal)",
+      "translation": "No se me da bien cocinar"
+    },
+    {
+      "word": "Washroom",
+      "translation": "baño"
+    },
+    {
+      "word": "Opportunities in disguise",
+      "translation": "oportunidades disfrazadas"
+    },
+    {
+      "word": "Our awesomeness",
+      "translation": "lo increíble que somos"
+    },
+    {
+      "word": "We are pretty dang awesome",
+      "translation": "somos realmente increíbles"
+    },
+    {
+      "word": "The back stoop",
+      "translation": "el porche trasero"
+    },
+    {
+      "word": "Egg timer (no literal en cocina)",
+      "translation": "temporizador de cocina scrounge (verbo) conseguir"
+    },
+    {
+      "word": "He is sure to give a rave review",
+      "translation": "Seguro que le va a dar una reseña muy positiva"
+    },
+    {
+      "word": "Bushy",
+      "translation": "frondoso"
+    },
+    {
+      "word": "Are you all chopped up like potato peelings?",
+      "translation": "¿Estás todo hecho pedacitos como las cáscaras de papa?"
+    },
+    {
+      "word": "Ringing",
+      "translation": "timbre, zumbido"
+    },
+    {
+      "word": "get shredded",
+      "translation": "ser triturado"
+    },
+    {
+      "word": "How's the Roman snow-blow? It's still blowing (parcialmente no literal)",
+      "translation": "¿Cómo va el soplador de nieve romano? Sigue funcionando"
+    },
+    {
+      "word": "So much for my awesomeness (parcialmente no literal)",
+      "translation": "Ahí se acabó lo genial que soy"
+    },
+    {
+      "word": "checking with the city about the main line (parcialmente no literal)",
+      "translation": "consultar con la municipalidad sobre la línea principal"
+    },
+    {
+      "word": "Did we remember to turn the sink's off valve back on?",
+      "translation": "¿Nos acordamos de volver a abrir la válvula de cierre del fregadero?"
+    },
+    {
+      "word": "Awesomeness",
+      "translation": "lo increíble (que uno es)"
+    },
+    {
+      "word": "Knead (verbo en cocina)",
+      "translation": "amasar"
+    },
+    {
+      "word": "Ringing endorsement",
+      "translation": "respaldo rotundo"
+    },
+    {
+      "word": "Baked brie with olive tabouli, minestrone reteta (inglés y italiano)",
+      "translation": "Brie al horno con tabulé de aceitunas, receta de minestrone"
+    },
+    {
+      "word": "Braise beef (verbo)",
+      "translation": "cocer la carne a fuego lento, estofar la carne"
+    },
+    {
+      "word": "Any warm American fuzzies",
+      "translation": "Cualquier sentimiento de calidez y ternura típicamente estadounidense"
+    },
+    {
+      "word": "A big batch of",
+      "translation": "un montón de"
+    },
+    {
+      "word": "Just like shake some in (frase no literal)",
+      "translation": "Simplemente échale un poco"
+    },
+    {
+      "word": "write up",
+      "translation": "redactar"
+    },
+    {
+      "word": "Free-range foie gras",
+      "translation": "Foie gras de animales criados en libertad"
+    },
+    {
+      "word": "Guilt-free",
+      "translation": "sin remordimiento"
+    },
+    {
+      "word": "Rabid badgers?",
+      "translation": "¿Tejones rabiosos?"
+    },
+    {
+      "word": "Shortbreads with a little um, icing drizzl",
+      "translation": "Galletas de mantequilla con un poco de, eh, glaseado derramado"
+    },
+    {
+      "word": "Jingle bells (traducción literal)",
+      "translation": "campanas navideñas"
+    },
+    {
+      "word": "Have to keep the line moving (frase no literal)",
+      "translation": "Hay que mantener el ritmo de trabajo"
+    },
+    {
+      "word": "Keep thing strictly business",
+      "translation": "mantener las cosas estrictamente en lo profesional"
+    },
+    {
+      "word": "Pen (verbo)",
+      "translation": "escribir"
+    },
+    {
+      "word": "Back-ordered? (pregunta no literal)",
+      "translation": "¿Está agotado?"
+    },
+    {
+      "word": "Despondent",
+      "translation": "desanimado"
+    },
+    {
+      "word": "Scouring the internet",
+      "translation": "buscando por toda internet"
+    },
+    {
+      "word": "Your terribleness in the kitchen",
+      "translation": "lo mal que te va en la cocina"
+    },
+    {
+      "word": "Braces",
+      "translation": "brackets, aparatos dentales"
+    },
+    {
+      "word": "How's the soup coming along?",
+      "translation": "¿Cómo va la sopa?"
+    },
+    {
+      "word": "Nutmeg",
+      "translation": "nuez moscada"
+    },
+    {
+      "word": "In your driveway",
+      "translation": "en la entrada de tu casa"
+    },
+    {
+      "word": "Take your bow (parcialmente no literal)",
+      "translation": "haz tu reverencia"
+    },
+    {
+      "word": "She fits your list to a tee",
+      "translation": "Ella encaja perfectamente en tu lista"
+    },
+    {
+      "word": "And my elastic waistband",
+      "translation": "y mi cinturón elástico"
+    }
+  ],
+  "count": 79,
+  "dialogues": 1712,
+  "duration": 90,
+  "durationEstimated": true
+}

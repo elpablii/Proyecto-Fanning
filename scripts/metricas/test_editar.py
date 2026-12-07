@@ -142,3 +142,13 @@ def test_guardar_clave():
             assert f.read() == f'OTRA=1\nTMDB_API_KEY={clave}\n'.encode()
         assert falla(E.guardar_clave, 'corta', ruta)
         assert falla(E.guardar_clave, 'eyJhbGciOiJIUzI1NiJ9.xxxxx', ruta)
+
+
+def test_nacimiento_y_foto_de_la_realeza():
+    assert E.leer_nacimiento('29/07/1989') == '1989-07-29'
+    assert E.leer_nacimiento('1990-04-23') == '1990-04-23'
+    assert falla(E.leer_nacimiento, '31/02/1990')
+    assert falla(E.leer_nacimiento, 'abril 1990')
+    url = 'https://image.tmdb.org/t/p/w500/abc.jpg'
+    assert E.leer_foto(url) == url
+    assert falla(E.leer_foto, '/realeza/no-existe-esta-foto.jpg')
