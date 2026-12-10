@@ -1,13 +1,33 @@
 {
   "titulo": "A Taste of Christmas",
   "tipo": "pelicula",
-  "clasificacion": "",
-  "tmdb": null,
+  "clasificacion": "TE",
+  "duracion": 80,
+  "tmdb": {
+    "tipo": "movie",
+    "id": 744938
+  },
+  "estreno": "2020-11-20",
+  "generos": [
+    "Romance",
+    "Película de TV"
+  ],
   "analisis": "Inglés norteamericano sencillo y cálido de comedia romántica navideña. Destaca el vocabulario de cocina y especias ('thyme', 'fennel', 'turmeric', 'sweetbreads') y de decoración festiva ('wreath', 'deck the halls'), junto a frases cotidianas del trabajo temporal y de la vida en un pueblo nevado.",
-  "sinopsis": "",
-  "poster": "",
-  "fondo": "",
-  "fotos": [],
+  "sinopsis": "Natalie se entera de que su prima Francesca debe cancelar la inauguración de su restaurante italiano en Nochebuena. Como cree que nadie debería pasar la Navidad solo, decide abrirlo de todas formas, aunque solo faltan tres días. Para lograrlo tiene que convencer al pesimista chef Stefano, y trabajando juntos empiezan a verse de otra manera.",
+  "poster": "https://image.tmdb.org/t/p/w500/3LlpRHEgNa4VzuOjkKU7ZRQ40NG.jpg",
+  "fondo": "https://image.tmdb.org/t/p/original/y19mQRh2m2APxBaHuAl7zRkniW6.jpg",
+  "fotos": [
+    "https://image.tmdb.org/t/p/w780/y19mQRh2m2APxBaHuAl7zRkniW6.jpg",
+    "https://image.tmdb.org/t/p/w780/x6R3WtdEUPbAKKi75haYvF8JbQG.jpg",
+    "https://image.tmdb.org/t/p/w780/m0P8rN0dJqyHq6aOUujB0rWbGkG.jpg",
+    "https://image.tmdb.org/t/p/w780/o94g5iQ2JRQdm4JGJzMRm8CTIbe.jpg",
+    "https://image.tmdb.org/t/p/w780/vVBMhx1LCgGdGQ3zNKfONH9HPfr.jpg"
+  ],
+  "realeza": {
+    "Emma Myers": [
+      "actua"
+    ]
+  },
   "pdfs": {
     "vocabulario": [
       "Vocabularios/2027/Palabras desconocidas de A Taste of Christmas.docx"

@@ -673,6 +673,9 @@ def renombrar(viejo, nuevo):
     viejo = ficha['titulo']
     if not nuevo or nuevo == viejo:
         raise ErrorFanning('El título nuevo es igual al actual.')
+    if re.search(r'[<>:"/\\|?*]', nuevo):
+        # el título es también el nombre de su archivo en data/pelis/, y Windows no acepta esos caracteres
+        raise ErrorFanning('El título no puede llevar < > : " / \\ | ? *. En vez de ":" usa " - ".')
     if any(f['titulo'] == nuevo for f in lista if f is not ficha):
         raise ErrorFanning(f'Ya hay una ficha con el título "{nuevo}".')
     archivo_viejo, archivo_nuevo = F.ruta_ficha(viejo), F.ruta_ficha(nuevo)

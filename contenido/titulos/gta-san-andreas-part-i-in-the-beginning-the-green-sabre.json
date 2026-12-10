@@ -4,10 +4,17 @@
   "clasificacion": "+18",
   "tmdb": null,
   "analisis": "Inglés afroamericano de Los Santos a comienzos de los 90: slang callejero, groserías y lenguaje de pandillas ('homie', 'gangbanger', 'gun down'). Las misiones intercalan órdenes cortas con diálogos de calle muy coloridos, lo que dejó muchas palabras nuevas.",
-  "sinopsis": "",
+  "sinopsis": "Tras cinco años en la Costa Este, Carl «CJ» Johnson vuelve a Los Santos por la muerte de su madre. Apenas llega, los policías corruptos Tenpenny y Pulaski amenazan con culparlo del asesinato de un agente. Junto a su hermano Sweet, Big Smoke y Ryder, intenta levantar a Grove Street, enfrentarse a los Ballas y los Vagos y volver a unir a las Families. Todo cambia cuando Cesar le muestra el Sabre verde y CJ descubre quién los traicionó.",
   "poster": "/posters/gta-san-andreas.jpg",
-  "fondo": "",
-  "fotos": [],
+  "fondo": "/posters/gta-san-andreas/grove-street.jpg",
+  "fotos": [
+    "/posters/gta-san-andreas/grove-street.jpg",
+    "/posters/gta-san-andreas/pandilla.jpg",
+    "/posters/gta-san-andreas/bicicleta.jpg",
+    "/posters/gta-san-andreas/lowrider.jpg",
+    "/posters/gta-san-andreas/tiroteo.jpg",
+    "/posters/gta-san-andreas/cj-los-santos.jpg"
+  ],
   "pdfs": {
     "vocabulario": [
       "Vocabularios/2027/Palabras desconocidas de GTA San Andreas Part I (In the Beginning - The Green Sabre).docx"

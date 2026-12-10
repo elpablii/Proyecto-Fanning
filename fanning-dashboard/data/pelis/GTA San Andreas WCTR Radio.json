@@ -31,10 +31,18 @@
   },
   "englishAnalysis": "Radio de charla satírica: locutores y oyentes que hablan sin parar, con el registro de la política, las conspiraciones y los consejos absurdos. Es el inglés más rápido y denso del proyecto, lleno de ironía, juegos de palabras y vocabulario C1-C2.",
   "tmdb": {
-    "overview": "",
-    "photos": []
+    "overview": "Programación de WCTR, la radio de noticias y conversación de San Andreas. Marvin Trill habla de conspiraciones en Area 53, Maurice responde dudas de jardinería, James Bedistin cuenta sus viajes en The Wild Traveller y Laszlo entrevista a famosos en Entertaining America. Entre llamadas disparatadas y anuncios absurdos, las noticias de Leanne Forge y Richard Burns se burlan de la política, los medios y la sociedad de Estados Unidos.",
+    "photos": [
+      "/posters/gta-san-andreas/los-santos.jpg",
+      "/posters/gta-san-andreas/lowrider.jpg",
+      "/posters/gta-san-andreas/centro.jpg",
+      "/posters/gta-san-andreas/barrio.jpg",
+      "/posters/gta-san-andreas/arte-chica.jpg",
+      "/posters/gta-san-andreas/cj-corriendo.jpg"
+    ]
   },
   "posterUrl": "/posters/gta-san-andreas.jpg",
+  "backdropUrl": "/posters/gta-san-andreas/los-santos.jpg",
   "vocabulary": [
     {
       "word": "They beat us into space",

@@ -154,7 +154,7 @@ Muestra los candidatos, cada uno con su enlace y el comando `imagenes … --id N
 
 ### Un título que no está en TMDB (una entrevista, una radio de un juego)
 
-Guarda la imagen en `fanning-dashboard/public/posters/` y en la ficha (`contenido/titulos/<titulo>.json`) escribe `"poster": "/posters/<archivo>.jpg"` (y `"fondo"` si quieres). Después: `python fanning.py actualizar`. Sirve también para usar una imagen propia en un título que sí está en TMDB: TMDB nunca reemplaza una imagen `/posters/…`. Todo lo de GTA San Andreas usa la carátula del juego: `"poster": "/posters/gta-san-andreas.jpg"`.
+Guarda la imagen en `fanning-dashboard/public/posters/` y en la ficha (`contenido/titulos/<titulo>.json`) escribe `"poster": "/posters/<archivo>.jpg"` (y `"fondo"` si quieres). Después: `python fanning.py actualizar`. Sirve también para usar una imagen propia en un título que sí está en TMDB: TMDB nunca reemplaza una imagen `/posters/…`. Todo lo de GTA San Andreas usa la carátula del juego: `"poster": "/posters/gta-san-andreas.jpg"`. Las fotos de la galería (`"fotos"`) también pueden ser propias: las del juego están en `fanning-dashboard/public/posters/gta-san-andreas/` (`"fotos": ["/posters/gta-san-andreas/lowrider.jpg"]`). Anota de dónde salieron en `fanning-dashboard/public/posters/CREDITOS.txt`.
 
 ### Clasificación por edad
 

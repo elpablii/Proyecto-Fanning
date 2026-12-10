@@ -1,0 +1,42 @@
+{
+  "titulo": "Oh What Fun",
+  "tipo": "pelicula",
+  "clasificacion": "+14",
+  "duracion": 108,
+  "tmdb": {
+    "tipo": "movie",
+    "id": 1261825
+  },
+  "estreno": "2025-12-02",
+  "generos": [
+    "Comedia"
+  ],
+  "analisis": "Inglés norteamericano familiar y cotidiano, con mucho vocabulario navideño ('holly', 'yuletide', 'partridge', 'lawn inflatables'). Las discusiones entre hermanos y padres dejan frases coloquiales no literales ('suck it up', 'mouthing off', 'lighten up') y expresiones sobre el cansancio de una madre poco valorada ('always falling short').",
+  "sinopsis": "Claire Clauster mantiene unida a su caótica, pero adorable familia durante las fiestas. Este año ha planeado un paseo familiar especial, pero ellos cometen un error crítico y la abandonan en casa. Sintiéndose harta y poco valorada, emprende una aventura espontánea. Mientras su familia intenta encontrarla, Claire descubre la inesperada magia de una Navidad que no salió como estaba planeada.",
+  "poster": "https://image.tmdb.org/t/p/w500/qynCyBKCJUUcj4wo4PE2aQVvote.jpg",
+  "fondo": "https://image.tmdb.org/t/p/original/haAekI7zBtffqILr90DkviTe9fk.jpg",
+  "fotos": [
+    "https://image.tmdb.org/t/p/w780/haAekI7zBtffqILr90DkviTe9fk.jpg",
+    "https://image.tmdb.org/t/p/w780/kxBbnazu63bGGNVNIhsslt7F9MX.jpg",
+    "https://image.tmdb.org/t/p/w780/2q7nDTb31Pmo22bwsZNP5opEFu9.jpg",
+    "https://image.tmdb.org/t/p/w780/cHXTGsVaggajV4MTXR5TqpKQcaV.jpg",
+    "https://image.tmdb.org/t/p/w780/hUlULB6SCC00ykegzZMjlhaZiYi.jpg",
+    "https://image.tmdb.org/t/p/w780/3glSzOvFTDZQWSLtXzGmUsR0tfx.jpg"
+  ],
+  "realeza": {
+    "Maude Apatow": [
+      "actua"
+    ],
+    "Michelle Pfeiffer": [
+      "actua"
+    ]
+  },
+  "pdfs": {
+    "vocabulario": [
+      "Vocabularios/2027/Palabras desconocidas de Oh What Fun.docx"
+    ],
+    "dialogos": [
+      "Diálogos/Diálogos pelis 2027/Dialogues from Oh What Fun to improve the vocabulary in English.pdf"
+    ]
+  }
+}

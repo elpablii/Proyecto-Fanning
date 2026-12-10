@@ -28,9 +28,18 @@
   },
   "englishAnalysis": "Inglés norteamericano de animación familiar, con el humor de los juguetes frente a la tecnología: la tablet Lilypad trae vocabulario de pantallas y cargadores ('hop on the charger'). Abundan las exclamaciones de vaquero de Woody y Jessie ('Hold your horses!', 'Jumpin' jelly beans!') y frases coloquiales no literales.",
   "tmdb": {
-    "overview": "",
-    "photos": []
+    "overview": "Cuando Woody logra regresar con Buzz, Jessie y el resto de la pandilla, descubren una nueva amenaza: la tecnología. Un nuevo tiempo de juego para los niños.",
+    "photos": [
+      "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+      "https://image.tmdb.org/t/p/w780/4D1pdB27uph7J8HQzNf8QvvH9bn.jpg",
+      "https://image.tmdb.org/t/p/w780/8sSKdEmlmqF4kJUd28SqthXC4yZ.jpg",
+      "https://image.tmdb.org/t/p/w780/6CxbXYt9PQyCaAGn7L5efFaEkdY.jpg",
+      "https://image.tmdb.org/t/p/w780/kwq3lxPrBfyyVRRSDSlojwCPzwH.jpg",
+      "https://image.tmdb.org/t/p/w780/coyHrYHD2xHhDoYD6o4uwoJ2o7b.jpg"
+    ]
   },
+  "posterUrl": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
   "vocabulary": [
     {
       "word": "Just hold your horses (frase no literal)",
@@ -367,6 +376,5 @@
   ],
   "count": 83,
   "dialogues": 2174,
-  "duration": 101,
-  "durationEstimated": true
+  "duration": 102
 }

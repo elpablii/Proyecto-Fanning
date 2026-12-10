@@ -1,0 +1,26 @@
+{
+  "titulo": "GTA San Andreas Commercials",
+  "tipo": "pelicula",
+  "clasificacion": "+18",
+  "tmdb": null,
+  "analisis": "Parodia del lenguaje publicitario norteamericano: eslóganes, ofertas y testimonios falsos con mucho doble sentido y humor negro. Suma vocabulario de ventas y dinero ('home loan', 'installments', 'sweepstakes', 'overpriced') junto a frases coloquiales no literales ('get jumped', 'get a buck off me').",
+  "sinopsis": "Recopilación de los anuncios que suenan en las radios de San Andreas. Hay bancos que invitan a endeudarse para impresionar a los vecinos, la cerveza Logger, la comida rápida de Cluckin' Bell, las armas de Ammu-Nation, el Programa Épsilon y propuestas políticas delirantes. Con humor negro y doble sentido, cada parodia se ríe del consumismo, la publicidad y los miedos de la sociedad estadounidense.",
+  "poster": "/posters/gta-san-andreas.jpg",
+  "fondo": "/posters/gta-san-andreas/muelle.jpg",
+  "fotos": [
+    "/posters/gta-san-andreas/muelle.jpg",
+    "/posters/gta-san-andreas/centro.jpg",
+    "/posters/gta-san-andreas/arte-chica.jpg",
+    "/posters/gta-san-andreas/los-santos.jpg",
+    "/posters/gta-san-andreas/cj-corriendo.jpg",
+    "/posters/gta-san-andreas/barrio.jpg"
+  ],
+  "pdfs": {
+    "vocabulario": [
+      "Vocabularios/2027/Palabras desconocidas de GTA San Andreas Commercials.docx"
+    ],
+    "dialogos": [
+      "Diálogos/Diálogos pelis 2027/Dialogues from GTA San Andreas Commercials to improve the vocabulary in English.pdf"
+    ]
+  }
+}

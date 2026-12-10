@@ -1,0 +1,54 @@
+{
+  "titulo": "Euphoria - A Look Back",
+  "tipo": "pelicula",
+  "clasificacion": "+18",
+  "duracion": 60,
+  "tmdb": {
+    "tipo": "movie",
+    "id": 1732097
+  },
+  "estreno": "2026-07-24",
+  "generos": [
+    "Documental"
+  ],
+  "analisis": "Documental con entrevistas: inglés norteamericano espontáneo, con muchas muletillas ('you know', 'kind of'). Combina el vocabulario de la producción audiovisual ('street scouting', 'screenwriting', 'that's a wrap') con el de la crítica cultural ('zeitgeist', 'touchstone', 'pushback'), más el lenguaje crudo de las escenas de la serie.",
+  "sinopsis": "Especial retrospectivo con entrevistas al reparto y al equipo de «Euphoria», la exitosa serie de HBO, y material detrás de cámaras sobre sus orígenes, su evolución y su influencia.",
+  "poster": "https://image.tmdb.org/t/p/w500/5NCgwvf1ZdlsVgJrFHQ2fTLsTtk.jpg",
+  "fondo": "https://image.tmdb.org/t/p/original/fQiNGtgo9gEpyOIxX29FtUHpcaD.jpg",
+  "fotos": [
+    "https://image.tmdb.org/t/p/w780/fQiNGtgo9gEpyOIxX29FtUHpcaD.jpg",
+    "https://image.tmdb.org/t/p/w780/NVJwjxdoEfUHpUGBQvShsdPzq2.jpg",
+    "https://image.tmdb.org/t/p/w780/jErEeoafeV8RDm8QCB1NoXVIxMU.jpg",
+    "https://image.tmdb.org/t/p/w780/qMUW9XhQQFcAyOBQLRtlvOf8j88.jpg",
+    "https://image.tmdb.org/t/p/w780/u9WYP6kIqCCz5gVv9CelO9ifRyc.jpg",
+    "https://image.tmdb.org/t/p/w780/sbwSDjTrVDXGRB8tKDft9vUNFcn.jpg"
+  ],
+  "realeza": {
+    "Adewale Akinnuoye-Agbaje": [
+      "aparece"
+    ],
+    "Alexa Demie": [
+      "aparece"
+    ],
+    "Angus Cloud": [
+      "aparece"
+    ],
+    "Colman Domingo": [
+      "aparece"
+    ],
+    "Hunter Schafer": [
+      "aparece"
+    ],
+    "Maude Apatow": [
+      "aparece"
+    ]
+  },
+  "pdfs": {
+    "vocabulario": [
+      "Vocabularios/2027/Palabras desconocidas de Euphoria_ A Look Back.docx"
+    ],
+    "dialogos": [
+      "Diálogos/Diálogos pelis 2027/Dialogues from Euphoria A Look Back to improve the vocabulary in English.pdf"
+    ]
+  }
+}

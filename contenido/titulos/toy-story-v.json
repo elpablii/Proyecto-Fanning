@@ -1,13 +1,36 @@
 {
   "titulo": "Toy Story V",
   "tipo": "pelicula",
-  "clasificacion": "",
-  "tmdb": null,
+  "clasificacion": "TE+7",
+  "duracion": 102,
+  "tmdb": {
+    "tipo": "movie",
+    "id": 1084244
+  },
+  "estreno": "2026-06-17",
+  "generos": [
+    "Animación",
+    "Familia",
+    "Comedia",
+    "Aventura"
+  ],
   "analisis": "Inglés norteamericano de animación familiar, con el humor de los juguetes frente a la tecnología: la tablet Lilypad trae vocabulario de pantallas y cargadores ('hop on the charger'). Abundan las exclamaciones de vaquero de Woody y Jessie ('Hold your horses!', 'Jumpin' jelly beans!') y frases coloquiales no literales.",
-  "sinopsis": "",
-  "poster": "",
-  "fondo": "",
-  "fotos": [],
+  "sinopsis": "Cuando Woody logra regresar con Buzz, Jessie y el resto de la pandilla, descubren una nueva amenaza: la tecnología. Un nuevo tiempo de juego para los niños.",
+  "poster": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+  "fondo": "https://image.tmdb.org/t/p/original/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+  "fotos": [
+    "https://image.tmdb.org/t/p/w780/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+    "https://image.tmdb.org/t/p/w780/4D1pdB27uph7J8HQzNf8QvvH9bn.jpg",
+    "https://image.tmdb.org/t/p/w780/8sSKdEmlmqF4kJUd28SqthXC4yZ.jpg",
+    "https://image.tmdb.org/t/p/w780/6CxbXYt9PQyCaAGn7L5efFaEkdY.jpg",
+    "https://image.tmdb.org/t/p/w780/kwq3lxPrBfyyVRRSDSlojwCPzwH.jpg",
+    "https://image.tmdb.org/t/p/w780/coyHrYHD2xHhDoYD6o4uwoJ2o7b.jpg"
+  ],
+  "realeza": {
+    "Taylor Swift": [
+      "musica"
+    ]
+  },
   "pdfs": {
     "vocabulario": [
       "Vocabularios/2027/Palabras desconocidas de Toy Story V.docx"

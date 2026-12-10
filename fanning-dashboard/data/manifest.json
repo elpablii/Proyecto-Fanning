@@ -1,17 +1,17 @@
 {
   "all": {
-    "totalWords": 41013,
-    "uniqueMovies": 222,
-    "totalDialogues": 508192,
+    "totalWords": 41401,
+    "uniqueMovies": 225,
+    "totalDialogues": 512403,
     "topWord": {
       "word": "Creepy",
-      "count": 21,
+      "count": 22,
       "translation": "espeluznante"
     },
     "topList": [
       {
         "word": "Creepy",
-        "count": 21,
+        "count": 22,
         "translation": "espeluznante"
       },
       {
@@ -3325,7 +3325,8 @@
         "years": [
           "2027"
         ],
-        "posterUrl": "/posters/gta-san-andreas.jpg"
+        "posterUrl": "/posters/gta-san-andreas.jpg",
+        "backdropUrl": "/posters/gta-san-andreas/los-santos.jpg"
       },
       {
         "title": "Aves de Presa",
@@ -4004,7 +4005,8 @@
         "years": [
           "2027"
         ],
-        "posterUrl": "/posters/gta-san-andreas.jpg"
+        "posterUrl": "/posters/gta-san-andreas.jpg",
+        "backdropUrl": "/posters/gta-san-andreas/grove-street.jpg"
       },
       {
         "title": "Rango",
@@ -4812,7 +4814,8 @@
         "years": [
           "2027"
         ],
-        "posterUrl": "/posters/gta-san-andreas.jpg"
+        "posterUrl": "/posters/gta-san-andreas.jpg",
+        "backdropUrl": "/posters/gta-san-andreas/puente-san-fierro.jpg"
       },
       {
         "title": "Love Actually",
@@ -5315,6 +5318,68 @@
           "Suspenso"
         ],
         "releaseDate": "2023-10-25"
+      },
+      {
+        "title": "GTA San Andreas Commercials",
+        "count": 160,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "GTA San Andreas Commercials",
+            "count": 160,
+            "dialogues": 745,
+            "level": "B2-C1",
+            "duration": 13
+          }
+        ],
+        "level": "B2-C1",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 745,
+        "duration": 13,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "/posters/gta-san-andreas.jpg",
+        "backdropUrl": "/posters/gta-san-andreas/muelle.jpg"
+      },
+      {
+        "title": "Oh What Fun",
+        "count": 159,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Oh What Fun",
+            "count": 159,
+            "dialogues": 2203,
+            "level": "B2",
+            "duration": 108
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+14",
+        "dialogues": 2203,
+        "duration": 108,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/qynCyBKCJUUcj4wo4PE2aQVvote.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/haAekI7zBtffqILr90DkviTe9fk.jpg",
+        "realeza": {
+          "Maude Apatow": [
+            "actua"
+          ],
+          "Michelle Pfeiffer": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Comedia"
+        ],
+        "releaseDate": "2025-12-02"
       },
       {
         "title": "Taylor Swift - The Eras Tour Film The Final Show",
@@ -8088,7 +8153,8 @@
         ],
         "years": [
           "2027"
-        ]
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/hOpwyT3CIyzYJhmqeGbxJ0GGywc.jpg"
       },
       {
         "title": "Star Wars Episodio VI Return of the Jedi",
@@ -8199,18 +8265,32 @@
             "count": 83,
             "dialogues": 2174,
             "level": "B2",
-            "duration": 101
+            "duration": 102
           }
         ],
         "level": "B2",
         "levelRange": null,
-        "rating": "TE",
+        "rating": "TE+7",
         "dialogues": 2174,
-        "duration": 101,
+        "duration": 102,
         "aliases": [],
         "years": [
           "2027"
-        ]
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+        "realeza": {
+          "Taylor Swift": [
+            "musica"
+          ]
+        },
+        "genres": [
+          "Animación",
+          "Familia",
+          "Comedia",
+          "Aventura"
+        ],
+        "releaseDate": "2026-06-17"
       },
       {
         "title": "Split",
@@ -8437,18 +8517,30 @@
             "count": 79,
             "dialogues": 1712,
             "level": "B2",
-            "duration": 90
+            "duration": 80
           }
         ],
         "level": "B2",
         "levelRange": null,
         "rating": "TE",
         "dialogues": 1712,
-        "duration": 90,
+        "duration": 80,
         "aliases": [],
         "years": [
           "2027"
-        ]
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/3LlpRHEgNa4VzuOjkKU7ZRQ40NG.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/y19mQRh2m2APxBaHuAl7zRkniW6.jpg",
+        "realeza": {
+          "Emma Myers": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Romance",
+          "Película de TV"
+        ],
+        "releaseDate": "2020-11-20"
       },
       {
         "title": "My Salinger Year",
@@ -8886,7 +8978,8 @@
         "aliases": [],
         "years": [
           "2027"
-        ]
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/utIl43qoLn2aHBpiyp2YFOQDPPp.jpg"
       },
       {
         "title": "Lilo and Stitch I",
@@ -9103,6 +9196,57 @@
           "Misterio"
         ],
         "releaseDate": "2024-06-06"
+      },
+      {
+        "title": "Euphoria - A Look Back",
+        "count": 69,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Euphoria - A Look Back",
+            "count": 69,
+            "dialogues": 1263,
+            "level": "B2",
+            "duration": 60
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1263,
+        "duration": 60,
+        "aliases": [
+          "Euphoria A Look Back"
+        ],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/5NCgwvf1ZdlsVgJrFHQ2fTLsTtk.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/fQiNGtgo9gEpyOIxX29FtUHpcaD.jpg",
+        "realeza": {
+          "Adewale Akinnuoye-Agbaje": [
+            "aparece"
+          ],
+          "Alexa Demie": [
+            "aparece"
+          ],
+          "Angus Cloud": [
+            "aparece"
+          ],
+          "Colman Domingo": [
+            "aparece"
+          ],
+          "Hunter Schafer": [
+            "aparece"
+          ],
+          "Maude Apatow": [
+            "aparece"
+          ]
+        },
+        "genres": [
+          "Documental"
+        ],
+        "releaseDate": "2026-07-24"
       },
       {
         "title": "Rocky IV",
@@ -20039,24 +20183,29 @@
     ]
   },
   "2027": {
-    "totalWords": 8456,
-    "uniqueMovies": 48,
-    "totalDialogues": 122487,
+    "totalWords": 8844,
+    "uniqueMovies": 51,
+    "totalDialogues": 126698,
     "topWord": {
       "word": "Creepy",
-      "count": 7,
+      "count": 8,
       "translation": "espeluznante"
     },
     "topList": [
       {
         "word": "Creepy",
-        "count": 7,
+        "count": 8,
         "translation": "espeluznante"
       },
       {
         "word": "Rumbling",
         "count": 7,
         "translation": "retumbante"
+      },
+      {
+        "word": "Cellar",
+        "count": 5,
+        "translation": "sótano"
       },
       {
         "word": "Dull",
@@ -20082,11 +20231,6 @@
         "word": "Bliss",
         "count": 4,
         "translation": "felicidad"
-      },
-      {
-        "word": "Cellar",
-        "count": 4,
-        "translation": "sótano"
       },
       {
         "word": "Chomp (verbo)",
@@ -21118,7 +21262,8 @@
         "years": [
           "2027"
         ],
-        "posterUrl": "/posters/gta-san-andreas.jpg"
+        "posterUrl": "/posters/gta-san-andreas.jpg",
+        "backdropUrl": "/posters/gta-san-andreas/los-santos.jpg"
       },
       {
         "title": "Lucky",
@@ -21232,7 +21377,8 @@
         "years": [
           "2027"
         ],
-        "posterUrl": "/posters/gta-san-andreas.jpg"
+        "posterUrl": "/posters/gta-san-andreas.jpg",
+        "backdropUrl": "/posters/gta-san-andreas/grove-street.jpg"
       },
       {
         "title": "The First Lady",
@@ -21360,7 +21506,8 @@
         "years": [
           "2027"
         ],
-        "posterUrl": "/posters/gta-san-andreas.jpg"
+        "posterUrl": "/posters/gta-san-andreas.jpg",
+        "backdropUrl": "/posters/gta-san-andreas/puente-san-fierro.jpg"
       },
       {
         "title": "Live by Night",
@@ -21477,6 +21624,68 @@
           "Misterio"
         ],
         "releaseDate": "2024-07-10"
+      },
+      {
+        "title": "GTA San Andreas Commercials",
+        "count": 160,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "GTA San Andreas Commercials",
+            "count": 160,
+            "dialogues": 745,
+            "level": "B2-C1",
+            "duration": 13
+          }
+        ],
+        "level": "B2-C1",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 745,
+        "duration": 13,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "/posters/gta-san-andreas.jpg",
+        "backdropUrl": "/posters/gta-san-andreas/muelle.jpg"
+      },
+      {
+        "title": "Oh What Fun",
+        "count": 159,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Oh What Fun",
+            "count": 159,
+            "dialogues": 2203,
+            "level": "B2",
+            "duration": 108
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+14",
+        "dialogues": 2203,
+        "duration": 108,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/qynCyBKCJUUcj4wo4PE2aQVvote.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/haAekI7zBtffqILr90DkviTe9fk.jpg",
+        "realeza": {
+          "Maude Apatow": [
+            "actua"
+          ],
+          "Michelle Pfeiffer": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Comedia"
+        ],
+        "releaseDate": "2025-12-02"
       },
       {
         "title": "Trumbo",
@@ -21982,7 +22191,8 @@
         ],
         "years": [
           "2027"
-        ]
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/hOpwyT3CIyzYJhmqeGbxJ0GGywc.jpg"
       },
       {
         "title": "Toy Story V",
@@ -21994,18 +22204,32 @@
             "count": 83,
             "dialogues": 2174,
             "level": "B2",
-            "duration": 101
+            "duration": 102
           }
         ],
         "level": "B2",
         "levelRange": null,
-        "rating": "TE",
+        "rating": "TE+7",
         "dialogues": 2174,
-        "duration": 101,
+        "duration": 102,
         "aliases": [],
         "years": [
           "2027"
-        ]
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
+        "realeza": {
+          "Taylor Swift": [
+            "musica"
+          ]
+        },
+        "genres": [
+          "Animación",
+          "Familia",
+          "Comedia",
+          "Aventura"
+        ],
+        "releaseDate": "2026-06-17"
       },
       {
         "title": "A Taste of Christmas",
@@ -22017,18 +22241,30 @@
             "count": 79,
             "dialogues": 1712,
             "level": "B2",
-            "duration": 90
+            "duration": 80
           }
         ],
         "level": "B2",
         "levelRange": null,
         "rating": "TE",
         "dialogues": 1712,
-        "duration": 90,
+        "duration": 80,
         "aliases": [],
         "years": [
           "2027"
-        ]
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/3LlpRHEgNa4VzuOjkKU7ZRQ40NG.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/y19mQRh2m2APxBaHuAl7zRkniW6.jpg",
+        "realeza": {
+          "Emma Myers": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Romance",
+          "Película de TV"
+        ],
+        "releaseDate": "2020-11-20"
       },
       {
         "title": "My Salinger Year",
@@ -22206,7 +22442,59 @@
         "aliases": [],
         "years": [
           "2027"
-        ]
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/utIl43qoLn2aHBpiyp2YFOQDPPp.jpg"
+      },
+      {
+        "title": "Euphoria - A Look Back",
+        "count": 69,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "Euphoria - A Look Back",
+            "count": 69,
+            "dialogues": 1263,
+            "level": "B2",
+            "duration": 60
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1263,
+        "duration": 60,
+        "aliases": [
+          "Euphoria A Look Back"
+        ],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/5NCgwvf1ZdlsVgJrFHQ2fTLsTtk.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/fQiNGtgo9gEpyOIxX29FtUHpcaD.jpg",
+        "realeza": {
+          "Adewale Akinnuoye-Agbaje": [
+            "aparece"
+          ],
+          "Alexa Demie": [
+            "aparece"
+          ],
+          "Angus Cloud": [
+            "aparece"
+          ],
+          "Colman Domingo": [
+            "aparece"
+          ],
+          "Hunter Schafer": [
+            "aparece"
+          ],
+          "Maude Apatow": [
+            "aparece"
+          ]
+        },
+        "genres": [
+          "Documental"
+        ],
+        "releaseDate": "2026-07-24"
       },
       {
         "title": "Taylor Swift - Speak Now World Tour",
@@ -22701,8 +22989,8 @@
     },
     {
       "year": "2027",
-      "words": 8456,
-      "dialogues": 122487
+      "words": 8844,
+      "dialogues": 126698
     }
   ]
 }

@@ -1,0 +1,691 @@
+{
+  "title": "GTA San Andreas Commercials",
+  "level": "B2-C1",
+  "levelDetail": {
+    "nivel": "B2-C1",
+    "puntaje": 4.36,
+    "senales": {
+      "vocabulario": 4.56,
+      "dialogos": 4.05,
+      "temas": 4.06
+    },
+    "vocabulario": {
+      "distribucion": {
+        "A1": 10.2,
+        "A2": 10.2,
+        "B1": 12.9,
+        "B2": 24.6,
+        "C1": 14.6,
+        "C2": 27.5
+      },
+      "densidad": 21.5
+    },
+    "dialogos": {
+      "cobertura95": 3.55,
+      "ppm": 933.7
+    },
+    "temas": [
+      "médica y de salud"
+    ]
+  },
+  "englishAnalysis": "Parodia del lenguaje publicitario norteamericano: eslóganes, ofertas y testimonios falsos con mucho doble sentido y humor negro. Suma vocabulario de ventas y dinero ('home loan', 'installments', 'sweepstakes', 'overpriced') junto a frases coloquiales no literales ('get jumped', 'get a buck off me').",
+  "tmdb": {
+    "overview": "Recopilación de los anuncios que suenan en las radios de San Andreas. Hay bancos que invitan a endeudarse para impresionar a los vecinos, la cerveza Logger, la comida rápida de Cluckin' Bell, las armas de Ammu-Nation, el Programa Épsilon y propuestas políticas delirantes. Con humor negro y doble sentido, cada parodia se ríe del consumismo, la publicidad y los miedos de la sociedad estadounidense.",
+    "photos": [
+      "/posters/gta-san-andreas/muelle.jpg",
+      "/posters/gta-san-andreas/centro.jpg",
+      "/posters/gta-san-andreas/arte-chica.jpg",
+      "/posters/gta-san-andreas/los-santos.jpg",
+      "/posters/gta-san-andreas/cj-corriendo.jpg",
+      "/posters/gta-san-andreas/barrio.jpg"
+    ]
+  },
+  "posterUrl": "/posters/gta-san-andreas.jpg",
+  "backdropUrl": "/posters/gta-san-andreas/muelle.jpg",
+  "vocabulary": [
+    {
+      "word": "Home loan",
+      "translation": "préstamo hipotecario"
+    },
+    {
+      "word": "Your siding",
+      "translation": "tu revestimiento exterior"
+    },
+    {
+      "word": "Rec swing",
+      "translation": "columpio recreativo"
+    },
+    {
+      "word": "a luxury marble wet bar",
+      "translation": "una barra de bar de mármol de lujo"
+    },
+    {
+      "word": "Ride the log flume!",
+      "translation": "¡Súbete a la montaña rusa acuática!"
+    },
+    {
+      "word": "The beer that brought the forests down",
+      "translation": "la cerveza que arrasó con los bosques"
+    },
+    {
+      "word": "When it comes to numbing my mind",
+      "translation": "Cuando se trata de adormecer mi mente"
+    },
+    {
+      "word": "Cravings",
+      "translation": "anhelos, antojos"
+    },
+    {
+      "word": "fudge",
+      "translation": "dulce de chocolate"
+    },
+    {
+      "word": "I wanted to snack on something else",
+      "translation": "pero quería comer algo más como bocadillo"
+    },
+    {
+      "word": "It’s set in",
+      "translation": "tiene lugar en"
+    },
+    {
+      "word": "rustbelt",
+      "translation": "cinturón industrial"
+    },
+    {
+      "word": "Mill",
+      "translation": "molino, fábrica"
+    },
+    {
+      "word": "Heartland",
+      "translation": "corazón del país"
+    },
+    {
+      "word": "He was sticking his head out the window (forma parcialmente no literal)",
+      "translation": "Estaba asomando la cabeza por la ventana"
+    },
+    {
+      "word": "Flow (verbo)",
+      "translation": "ondear"
+    },
+    {
+      "word": "Splat (acotación)",
+      "translation": "golpe sordo"
+    },
+    {
+      "word": "Recap (verbo)",
+      "translation": "resumir"
+    },
+    {
+      "word": "Spoof",
+      "translation": "parodia"
+    },
+    {
+      "word": "Froth",
+      "translation": "espuma"
+    },
+    {
+      "word": "Own it (expresión)",
+      "translation": "asúmelo"
+    },
+    {
+      "word": "Man has combed the pages of history",
+      "translation": "El hombre ha recorrido las páginas de la historia"
+    },
+    {
+      "word": "Enlightment",
+      "translation": "iluminación"
+    },
+    {
+      "word": "Lump",
+      "translation": "trozo"
+    },
+    {
+      "word": "Wage-slaves",
+      "translation": "esclavos asalariados"
+    },
+    {
+      "word": "Overpriced",
+      "translation": "muy caro, demasiado caro"
+    },
+    {
+      "word": "It'll bring the temperature right up!",
+      "translation": "¡Esto sí que va a subir la temperatura!"
+    },
+    {
+      "word": "We use ether to kick up that fizz!",
+      "translation": "¡Usamos éter para darle ese toque efervescente!"
+    },
+    {
+      "word": "Liven up",
+      "translation": "animar"
+    },
+    {
+      "word": "Enter to the sweepstakes (parcialmente no literal)",
+      "translation": "participa en el sorteo"
+    },
+    {
+      "word": "I can't seem to scrape the paint off (parcialmemte no literal)",
+      "translation": "no logro quitar la pintura de"
+    },
+    {
+      "word": "The clean-shaven man on the go",
+      "translation": "El hombre bien afeitado que siempre está en movimiento"
+    },
+    {
+      "word": "And nailing as many women as possible",
+      "translation": "Y acostarse con tantas mujeres como sea posible"
+    },
+    {
+      "word": "You make the wrong move and get jumped (frase no literal)",
+      "translation": "Si haces un movimiento en falso, te atacan de repente"
+    },
+    {
+      "word": "We're here to capitalize on that",
+      "translation": "Estamos aquí para aprovechar esa oportunidad"
+    },
+    {
+      "word": "Ownership",
+      "translation": "propiedad"
+    },
+    {
+      "word": "Don't be bound by society, bogus medicine",
+      "translation": "No te dejes limitar por la sociedad ni por la medicina fraudulenta"
+    },
+    {
+      "word": "Don't be constrained by trying to squeeze into",
+      "translation": "No te sientas limitado por tratar de encajar a la fuerza en"
+    },
+    {
+      "word": "No shit (expresión)",
+      "translation": "no me digas"
+    },
+    {
+      "word": "The patented cough-killing concoction of codeine",
+      "translation": "El brebaje patentado a base de codeína para calmar la tos"
+    },
+    {
+      "word": "chesty cough",
+      "translation": "tos con flema"
+    },
+    {
+      "word": "I'm binging on medication",
+      "translation": "Estoy tomando medicamentos en exceso"
+    },
+    {
+      "word": "A burglar could have his way",
+      "translation": "Un ladrón podría salirse con la suya"
+    },
+    {
+      "word": "And shoulder-held submachine guns",
+      "translation": "Y metralletas que se llevan al hombro"
+    },
+    {
+      "word": "With two-for-one on maim, strafe, and kill land mines",
+      "translation": "Con la promoción de dos por uno en minas terrestres de mutilación, ametrallamiento y muerte"
+    },
+    {
+      "word": "Get ten bucks off all machine gun rentals!",
+      "translation": "¡Ahorra diez dólares en todos los alquileres de ametralladoras!"
+    },
+    {
+      "word": "dumpster diving",
+      "translation": "buscar en los contenedores de basura"
+    },
+    {
+      "word": "Pharmaceutical baking",
+      "translation": "repostería con productos farmacéuticos"
+    },
+    {
+      "word": "And the rent's due!",
+      "translation": "¡Y ya hay que pagar la renta!"
+    },
+    {
+      "word": "Settle it down!",
+      "translation": "¡Tranquilícese!"
+    },
+    {
+      "word": "Installments",
+      "translation": "cuotas"
+    },
+    {
+      "word": "The renowned German beautician and disciplinarian",
+      "translation": "El renombrado esteticista y disciplinario alemán"
+    },
+    {
+      "word": "Bandanna",
+      "translation": "pañuelo"
+    },
+    {
+      "word": "Let your fro glow wet",
+      "translation": "Deja que tu pelo afro brille cuando está mojado"
+    },
+    {
+      "word": "Don't let bad memories blow your cover",
+      "translation": "No dejes que los malos recuerdos te delaten"
+    },
+    {
+      "word": "dietary habits",
+      "translation": "hábitos alimenticios"
+    },
+    {
+      "word": "Hilarity",
+      "translation": "hilaridad"
+    },
+    {
+      "word": "There's always the worrisome less fortunate trying to storm the gates",
+      "translation": "Siempre hay gente menos afortunada que intenta asaltar las puertas, lo cual es preocupante"
+    },
+    {
+      "word": "Vindictive",
+      "translation": "vengativo"
+    },
+    {
+      "word": "Get a buck off me",
+      "translation": "sacarme un dólar"
+    },
+    {
+      "word": "Razor wire",
+      "translation": "alambre de púas"
+    },
+    {
+      "word": "Stun guns and mace",
+      "translation": "Pistolas paralizantes y gas lacrimógeno"
+    },
+    {
+      "word": "nether regions (no alusivo a Minecraft)",
+      "translation": "regiones más recónditas"
+    },
+    {
+      "word": "Hand-held gaming action is here!",
+      "translation": "¡Ya está aquí la acción de los videojuegos portátiles!"
+    },
+    {
+      "word": "When you take your fear head-on",
+      "translation": "Cuando enfrentas tu miedo de frente"
+    },
+    {
+      "word": "I need bail money bad",
+      "translation": "Necesito urgentemente dinero para la fianza"
+    },
+    {
+      "word": "Be at ease (verbo)",
+      "translation": "calmar, tranquilizar"
+    },
+    {
+      "word": "Gritty (en impacto visual)",
+      "translation": "crudo"
+    },
+    {
+      "word": "Liquid splattering (acotación)",
+      "translation": "salpicadura de líquido"
+    },
+    {
+      "word": "Undertake (verbo)",
+      "translation": "emprender (un viaje)"
+    },
+    {
+      "word": "All leading medical practitioners",
+      "translation": "todos los médicos de renombre"
+    },
+    {
+      "word": "I even coat my eyeballs",
+      "translation": "Hasta me cubro los globos oculares"
+    },
+    {
+      "word": "I'm white as a sheet and shooting blanks! (frase no literal)",
+      "translation": "¡Estoy pálido como un cadáver y no me sale nada!"
+    },
+    {
+      "word": "Submit (verbo)",
+      "translation": "presentar"
+    },
+    {
+      "word": "it's not too embarrasing to play a strip version",
+      "translation": "no da tanta vergüenza jugar a una versión en la que hay que desnudarse"
+    },
+    {
+      "word": "Run drugs (verbo)",
+      "translation": "traficar drogas"
+    },
+    {
+      "word": "high-ordinance",
+      "translation": "de alta potencia"
+    },
+    {
+      "word": "skinhead (adjetivo con traducción aproximada)",
+      "translation": "cabeza rapada"
+    },
+    {
+      "word": "Certainly beats sitting in this booth all day!",
+      "translation": "¡Sin duda es mejor que estar sentado en esta mesa todo el día!"
+    },
+    {
+      "word": "the typing pool",
+      "translation": "el equipo de mecanografía"
+    },
+    {
+      "word": "Whack off",
+      "translation": "masturbarse, hacerse una paja"
+    },
+    {
+      "word": "You've missed out on so much",
+      "translation": "te has perdido tantas cosas"
+    },
+    {
+      "word": "Midlife",
+      "translation": "mediana edad"
+    },
+    {
+      "word": "Mistress placement",
+      "translation": "ubicación de la ama de casa"
+    },
+    {
+      "word": "Trollop",
+      "translation": "mujerzuela"
+    },
+    {
+      "word": "Skidding",
+      "translation": "derrape"
+    },
+    {
+      "word": "I'm moving on now",
+      "translation": "ahora sigo adelante"
+    },
+    {
+      "word": "Bang (someone) (verbo en sentido sugerente)",
+      "translation": "follar, coger"
+    },
+    {
+      "word": "Peppy",
+      "translation": "animado, alegre"
+    },
+    {
+      "word": "Be tragically taken away",
+      "translation": "ser arrebatado trágicamente"
+    },
+    {
+      "word": "Halting",
+      "translation": "entrecortado"
+    },
+    {
+      "word": "A penile augmentation",
+      "translation": "un aumento del pene"
+    },
+    {
+      "word": "The novelty wore off",
+      "translation": "la novedad se desvaneció"
+    },
+    {
+      "word": "We're at our wits end!",
+      "translation": "¡Ya no sabemos qué hacer!"
+    },
+    {
+      "word": "I can't make it out",
+      "translation": "no lo entiendo"
+    },
+    {
+      "word": "Lapdance",
+      "translation": "baile erótico"
+    },
+    {
+      "word": "The one-armed bandits",
+      "translation": "Las máquinas tragamonedas"
+    },
+    {
+      "word": "I busted myself (frase no literal)",
+      "translation": "me metí en un lío"
+    },
+    {
+      "word": "Trough",
+      "translation": "bandeja, comedero"
+    },
+    {
+      "word": "And stand by his word",
+      "translation": "y cumple con su palabra"
+    },
+    {
+      "word": "Candy wants to fake herself for money",
+      "translation": "Candy quiere hacerse pasar por otra persona a cambio de dinero"
+    },
+    {
+      "word": "To be noticed",
+      "translation": "que la noten"
+    },
+    {
+      "word": "Maim him!",
+      "translation": "¡Mutílenlo!"
+    },
+    {
+      "word": "That's a triple roundhouse hail-smash!",
+      "translation": "¡Eso es un triple golpe giratorio demoledor!"
+    },
+    {
+      "word": "No way out but down!",
+      "translation": "¡No hay más remedio que bajar!"
+    },
+    {
+      "word": "Outright today",
+      "translation": "hoy mismo"
+    },
+    {
+      "word": "Handouts",
+      "translation": "limosnas"
+    },
+    {
+      "word": "Menial tasks",
+      "translation": "tareas rutinarias"
+    },
+    {
+      "word": "A hip, single woman on her own",
+      "translation": "Una mujer soltera y a la moda que vive sola"
+    },
+    {
+      "word": "Counter (verbo)",
+      "translation": "resistir"
+    },
+    {
+      "word": "A helping hand",
+      "translation": "un poco de ayuda"
+    },
+    {
+      "word": "What could be habit-forming about a pill",
+      "translation": "Qué podría tener una pastilla que genere adicción"
+    },
+    {
+      "word": "How could you give me away?",
+      "translation": "¿Cómo pudiste entregarme?"
+    },
+    {
+      "word": "Loafers",
+      "translation": "mocasines"
+    },
+    {
+      "word": "In a jif",
+      "translation": "en un santiamén"
+    },
+    {
+      "word": "It's just snip, chop, stuff and swallow and away you go",
+      "translation": "Solo hay que cortar, picar, rellenar, tragar y listo"
+    },
+    {
+      "word": "You want wet?",
+      "translation": "¿Quieres algo mojado?"
+    },
+    {
+      "word": "How mine had turned all dead and fell out in the back",
+      "translation": "Cómo se me habían secado todas y se me habían caído por la parte de atrás"
+    },
+    {
+      "word": "Hurling, rigor mortis",
+      "translation": "Vómitos, rigidez cadavérica"
+    },
+    {
+      "word": "as tight as a drum",
+      "translation": "tan tenso como un tambor"
+    },
+    {
+      "word": "Udders",
+      "translation": "ubres"
+    },
+    {
+      "word": "Carried the baby",
+      "translation": "llevó al bebé en su vientre"
+    },
+    {
+      "word": "Painful labor",
+      "translation": "parto doloroso"
+    },
+    {
+      "word": "If you're balding",
+      "translation": "si te estás quedando calvo"
+    },
+    {
+      "word": "And that spells trouble (parcialmente no literal)",
+      "translation": "Y eso significa problemas"
+    },
+    {
+      "word": "Disclaimer, may impair home improvement skills (parcialmente no literal)",
+      "translation": "advertencia, puede afectar tu capacidad para realizar tareas de mejora del hogar"
+    },
+    {
+      "word": "Periodic moodiness, retail addiction",
+      "translation": "Cambios de humor periódicos, adicción a las compras"
+    },
+    {
+      "word": "I paid top-dollar",
+      "translation": "pagué un precio altísimo"
+    },
+    {
+      "word": "Those shoes really pump up!",
+      "translation": "¡Esos zapatos sí que se ven geniales!"
+    },
+    {
+      "word": "Slam dunk (en básquet)",
+      "translation": "hacer un mate"
+    },
+    {
+      "word": "turntable scratching (acotación)",
+      "translation": "sonido de scratch en el tocadiscos"
+    },
+    {
+      "word": "You'll shave seconds off your personal best! (parcialmente no literal)",
+      "translation": "¡Bajarás unos segundos tu mejor marca personal!"
+    },
+    {
+      "word": "From the factory farmer",
+      "translation": "del agricultor industrial"
+    },
+    {
+      "word": "a sorry state",
+      "translation": "una lástima, un desastre"
+    },
+    {
+      "word": "Corrode (verbo)",
+      "translation": "corroer"
+    },
+    {
+      "word": "A squaw",
+      "translation": "una india"
+    },
+    {
+      "word": "Two-inch pewter model armies",
+      "translation": "Ejércitos en miniatura de peltre de dos pulgadas"
+    },
+    {
+      "word": "I only skinned my knee a little bit",
+      "translation": "Solo me raspé un poco la rodilla"
+    },
+    {
+      "word": "Outdated contraption",
+      "translation": "Aparato anticuado"
+    },
+    {
+      "word": "An overpowered sports coupe",
+      "translation": "Un cupé deportivo de gran potencia"
+    },
+    {
+      "word": "Don't make them deadly",
+      "translation": "No la conviertas en algo mortal"
+    },
+    {
+      "word": "Covet your neighbor's ass no longer",
+      "translation": "Ya no codicies el trasero de tu vecino"
+    },
+    {
+      "word": "You have to pay top dollar",
+      "translation": "tienes que pagar un precio altísimo"
+    },
+    {
+      "word": "From romper suits",
+      "translation": "de los mamelucos"
+    },
+    {
+      "word": "Outsized Hawaiian shirts",
+      "translation": "Camisas hawaianas de tallas extragrandes"
+    },
+    {
+      "word": "a run of bad luck",
+      "translation": "una racha de mala suerte"
+    },
+    {
+      "word": "Greedy",
+      "translation": "codicioso"
+    },
+    {
+      "word": "Outlook",
+      "translation": "perspectiva"
+    },
+    {
+      "word": "Unwanted vermin",
+      "translation": "plagas indeseadas"
+    },
+    {
+      "word": "Wage war (verbo)",
+      "translation": "librar una guerra"
+    },
+    {
+      "word": "Messy situation",
+      "translation": "situación complicada"
+    },
+    {
+      "word": "After successfully de-foliating Vietnam",
+      "translation": "Tras haber desforestado con éxito Vietnam"
+    },
+    {
+      "word": "Homefront",
+      "translation": "frente interno"
+    },
+    {
+      "word": "Commute",
+      "translation": "trayecto diario al trabajo"
+    },
+    {
+      "word": "Sound of car zooming by (acotación)",
+      "translation": "sonido de un auto que pasa a toda velocidad"
+    },
+    {
+      "word": "Without the attendant weight gain",
+      "translation": "Sin el aumento de peso que ello conlleva"
+    },
+    {
+      "word": "Peruvian flake (informal)",
+      "translation": "cocaína peruana pura"
+    },
+    {
+      "word": "see it cool",
+      "translation": "verlo bien"
+    },
+    {
+      "word": "then all hell breaks loose",
+      "translation": "entonces se desata el caos"
+    },
+    {
+      "word": "Bring it on (expresión)",
+      "translation": "que venga, adelante"
+    }
+  ],
+  "count": 160,
+  "dialogues": 745,
+  "duration": 13,
+  "durationEstimated": true
+}

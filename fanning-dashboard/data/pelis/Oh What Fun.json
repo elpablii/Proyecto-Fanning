@@ -1,0 +1,686 @@
+{
+  "title": "Oh What Fun",
+  "level": "B2",
+  "levelDetail": {
+    "nivel": "B2",
+    "puntaje": 3.87,
+    "senales": {
+      "vocabulario": 4.05,
+      "dialogos": 3.31,
+      "temas": 4.1
+    },
+    "vocabulario": {
+      "distribucion": {
+        "A1": 9.0,
+        "A2": 8.3,
+        "B1": 12.4,
+        "B2": 27.7,
+        "C1": 19.8,
+        "C2": 22.8
+      },
+      "densidad": 7.2
+    },
+    "dialogos": {
+      "cobertura95": 3.31,
+      "ppm": 155.2
+    },
+    "temas": [
+      "financiera y empresarial"
+    ]
+  },
+  "englishAnalysis": "Inglés norteamericano familiar y cotidiano, con mucho vocabulario navideño ('holly', 'yuletide', 'partridge', 'lawn inflatables'). Las discusiones entre hermanos y padres dejan frases coloquiales no literales ('suck it up', 'mouthing off', 'lighten up') y expresiones sobre el cansancio de una madre poco valorada ('always falling short').",
+  "tmdb": {
+    "overview": "Claire Clauster mantiene unida a su caótica, pero adorable familia durante las fiestas. Este año ha planeado un paseo familiar especial, pero ellos cometen un error crítico y la abandonan en casa. Sintiéndose harta y poco valorada, emprende una aventura espontánea. Mientras su familia intenta encontrarla, Claire descubre la inesperada magia de una Navidad que no salió como estaba planeada.",
+    "photos": [
+      "https://image.tmdb.org/t/p/w780/haAekI7zBtffqILr90DkviTe9fk.jpg",
+      "https://image.tmdb.org/t/p/w780/kxBbnazu63bGGNVNIhsslt7F9MX.jpg",
+      "https://image.tmdb.org/t/p/w780/2q7nDTb31Pmo22bwsZNP5opEFu9.jpg",
+      "https://image.tmdb.org/t/p/w780/cHXTGsVaggajV4MTXR5TqpKQcaV.jpg",
+      "https://image.tmdb.org/t/p/w780/hUlULB6SCC00ykegzZMjlhaZiYi.jpg",
+      "https://image.tmdb.org/t/p/w780/3glSzOvFTDZQWSLtXzGmUsR0tfx.jpg"
+    ]
+  },
+  "posterUrl": "https://image.tmdb.org/t/p/w500/qynCyBKCJUUcj4wo4PE2aQVvote.jpg",
+  "backdropUrl": "https://image.tmdb.org/t/p/original/haAekI7zBtffqILr90DkviTe9fk.jpg",
+  "vocabulary": [
+    {
+      "word": "holly all around",
+      "translation": "acebo por todas partes"
+    },
+    {
+      "word": "Oh, golly gee (expresión)",
+      "translation": "ay caramba"
+    },
+    {
+      "word": "Outburst",
+      "translation": "arrebato"
+    },
+    {
+      "word": "Lighthearted music",
+      "translation": "música alegre"
+    },
+    {
+      "word": "Sportscast",
+      "translation": "programa deportivo"
+    },
+    {
+      "word": "Run errands",
+      "translation": "hacer mandados"
+    },
+    {
+      "word": "So hop aboard your turntable",
+      "translation": "Así que súbete a tu tocadiscos"
+    },
+    {
+      "word": "My oldest",
+      "translation": "mi hijo mayor"
+    },
+    {
+      "word": "I'm gonna squeeze upstairs (parcialmente no literal)",
+      "translation": "Me voy a meter arriba"
+    },
+    {
+      "word": "Creepy",
+      "translation": "espeluznante, escalofriante"
+    },
+    {
+      "word": "Unhinged",
+      "translation": "fuera de control"
+    },
+    {
+      "word": "Galleys",
+      "translation": "galeras"
+    },
+    {
+      "word": "trade reviewers",
+      "translation": "críticos especializados"
+    },
+    {
+      "word": "Dusk",
+      "translation": "atardecer"
+    },
+    {
+      "word": "Pottery class",
+      "translation": "clase de cerámica"
+    },
+    {
+      "word": "Emcee",
+      "translation": "maestro de ceremonias"
+    },
+    {
+      "word": "You're somehow always falling short",
+      "translation": "De alguna manera, siempre te quedas corto"
+    },
+    {
+      "word": "You went sans lawn inflatables",
+      "translation": "Fuiste sin los inflables para el jardín"
+    },
+    {
+      "word": "Put (someone) up",
+      "translation": "colocar"
+    },
+    {
+      "word": "Air pump",
+      "translation": "bomba de aire"
+    },
+    {
+      "word": "Round yon virgin (inglés antiguo)",
+      "translation": "Alrededor de aquella virgen"
+    },
+    {
+      "word": "So tender and mild",
+      "translation": "tan tierno y suave"
+    },
+    {
+      "word": "Sleep in heavenly",
+      "translation": "duerme como en el cielo"
+    },
+    {
+      "word": "Inflatables are up",
+      "translation": "Ya están instalados los inflables"
+    },
+    {
+      "word": "Heirloom",
+      "translation": "reliquia"
+    },
+    {
+      "word": "Oh, snap (expresión)",
+      "translation": "Oh, ¡vaya!"
+    },
+    {
+      "word": "Yard sale",
+      "translation": "venta de garage, mercadillo"
+    },
+    {
+      "word": "I was a bit of a shutterbug myself (frase no literal)",
+      "translation": "Yo también era un poco aficionado a la fotografía"
+    },
+    {
+      "word": "Wise men better get themselves together (frase no literal)",
+      "translation": "Los sabios más vale que se pongan las pilas"
+    },
+    {
+      "word": "So you're a shutterbug? (pregunta parcialmente no literal)",
+      "translation": "¿Así que te encanta tomar fotos?"
+    },
+    {
+      "word": "Sirloin",
+      "translation": "lomo"
+    },
+    {
+      "word": "Where the fire huffer-puffy thing is?",
+      "translation": "¿Dónde está esa cosa que echa humo y hace puf, puf?"
+    },
+    {
+      "word": "Holiday cheer",
+      "translation": "alegría navideña"
+    },
+    {
+      "word": "Liven things up a bit",
+      "translation": "dale un poco de vida a las cosas"
+    },
+    {
+      "word": "Mirth",
+      "translation": "diversión"
+    },
+    {
+      "word": "Moody",
+      "translation": "melancólico"
+    },
+    {
+      "word": "Partridge",
+      "translation": "perdiz"
+    },
+    {
+      "word": "Pear tree",
+      "translation": "peral"
+    },
+    {
+      "word": "Turtledoves",
+      "translation": "tórtolas"
+    },
+    {
+      "word": "Selflessly",
+      "translation": "desinteresadamente"
+    },
+    {
+      "word": "Shuttlebug (no literal)",
+      "translation": "aficionado a la fotografía"
+    },
+    {
+      "word": "That's scary as heck",
+      "translation": "eso da un miedo de locos"
+    },
+    {
+      "word": "Corncob",
+      "translation": "mazorca de maíz"
+    },
+    {
+      "word": "I'm pouting",
+      "translation": "estoy haciendo pucheros"
+    },
+    {
+      "word": "We missed the deadline (frase no literal)",
+      "translation": "no cumplimos con el plazo"
+    },
+    {
+      "word": "It's lovely, and so many wicks",
+      "translation": "Es precioso, y tiene tantas mechas"
+    },
+    {
+      "word": "Little something (no literal)",
+      "translation": "regalito"
+    },
+    {
+      "word": "You made me stick my nose in it (forma no literal)",
+      "translation": "me hiciste meterme en eso"
+    },
+    {
+      "word": "Wick",
+      "translation": "mecha"
+    },
+    {
+      "word": "Potpourri",
+      "translation": "popurrí"
+    },
+    {
+      "word": "Then fit together the brace brackets",
+      "translation": "luego ensamblar los soportes de refuerzo"
+    },
+    {
+      "word": "Eyelets",
+      "translation": "ojales"
+    },
+    {
+      "word": "Grommets, rivets, set spacers and mini hex spacers",
+      "translation": "los pasacables, los remaches, los espaciadores fijos y los mini espaciadores hexagonales"
+    },
+    {
+      "word": "Plastic lattice",
+      "translation": "rejilla de plástico"
+    },
+    {
+      "word": "My world-famous pecan crunch",
+      "translation": "mi crujiente de nueces pecanas, famoso en todo el mundo"
+    },
+    {
+      "word": "Hairstyling",
+      "translation": "peinado"
+    },
+    {
+      "word": "The specs have to be off (parcialmente no literal)",
+      "translation": "Las especificaciones deben estar mal"
+    },
+    {
+      "word": "Slide (en esta película)",
+      "translation": "tobogán"
+    },
+    {
+      "word": "Bombing with your sister (parcialmente no literal)",
+      "translation": "ir/salir de fiesta con tu hermana"
+    },
+    {
+      "word": "She'd already put down the deposit on the old folks' home",
+      "translation": "Ya había pagado el depósito para el hogar de personas mayores."
+    },
+    {
+      "word": "Peak (verbo)",
+      "translation": "alcanzar el máximo nivel"
+    },
+    {
+      "word": "Hurdler",
+      "translation": "corredor de vallas"
+    },
+    {
+      "word": "Settle down (expresión)",
+      "translation": "cálmate, tranquilízate"
+    },
+    {
+      "word": "The pecan crunch!",
+      "translation": "¡El crujido de la nuez pecana!"
+    },
+    {
+      "word": "I'm gonna pull my car around",
+      "translation": "Voy a dar la vuelta con mi auto"
+    },
+    {
+      "word": "Did I just blurt out something worrisome and alarming?",
+      "translation": "¿Acabo de soltar algo preocupante y alarmante?"
+    },
+    {
+      "word": "Metal tin",
+      "translation": "lata de metal"
+    },
+    {
+      "word": "You just crunch up a shit ton of candy canes",
+      "translation": "Simplemente te comes un montón de bastones de caramelo"
+    },
+    {
+      "word": "Make the yuletide gay (frase no literal en navidad)",
+      "translation": "Haz que las fiestas sean alegres"
+    },
+    {
+      "word": "Blurt out",
+      "translation": "soltar (algo sin pensar), dejar escapar"
+    },
+    {
+      "word": "cheering swells (acotación)",
+      "translation": "oleada de vitores"
+    },
+    {
+      "word": "Santa's jacked (informal)",
+      "translation": "Santa está bien musculoso"
+    },
+    {
+      "word": "Hushed chatter",
+      "translation": "conversación en voz baja"
+    },
+    {
+      "word": "Tote bag",
+      "translation": "bolsa de mano"
+    },
+    {
+      "word": "To lump us into your sinking ship",
+      "translation": "Meternos a todos en tu barco que se hunde"
+    },
+    {
+      "word": "You're less of a sure thing (frase no literal)",
+      "translation": "no es tan seguro de que lo logres"
+    },
+    {
+      "word": "I want everybody to just suck it up (parcialmente no literal)",
+      "translation": "Quiero que todos se hagan a la idea"
+    },
+    {
+      "word": "Try a head count",
+      "translation": "intenta contar a todos"
+    },
+    {
+      "word": "The winter is flaking, snow's brushing",
+      "translation": "El invierno se desmorona, la nieve roza"
+    },
+    {
+      "word": "Your similarities to her trigger a deep-seated sense of insecurity",
+      "translation": "Tus similitudes con ella te provocan un profundo sentimiento de inseguridad"
+    },
+    {
+      "word": "I don't need you jammed up my butt playing parent",
+      "translation": "No necesito que te metas en mis asuntos y te hagas pasar por mi papá"
+    },
+    {
+      "word": "Lighten up (expresión)",
+      "translation": "Tómate las cosas con más calma"
+    },
+    {
+      "word": "Some of your dialogue is wooden (parcialmente no literal)",
+      "translation": "Algunos de tus diálogos suenan poco naturales"
+    },
+    {
+      "word": "Misconstrue (verbo)",
+      "translation": "malinterpretar"
+    },
+    {
+      "word": "Nobody utter another word",
+      "translation": "Que nadie diga ni una palabra más"
+    },
+    {
+      "word": "I have a gut feeling",
+      "translation": "tengo un presentimiento"
+    },
+    {
+      "word": "Jingle all the way",
+      "translation": "Que suene el jingle/cascabel todo el camino"
+    },
+    {
+      "word": "Clerk",
+      "translation": "recepcionista, empleado"
+    },
+    {
+      "word": "A stock boy",
+      "translation": "un reponedor"
+    },
+    {
+      "word": "Obnoxious",
+      "translation": "insoportable"
+    },
+    {
+      "word": "I was always mouthing off and always getting my ass kicked",
+      "translation": "Siempre estaba hablando de más y siempre me daban una paliza"
+    },
+    {
+      "word": "I had a big juicy shiner",
+      "translation": "Tenía un moretón enorme y jugoso"
+    },
+    {
+      "word": "Cellar",
+      "translation": "bodega, sótano, trastero"
+    },
+    {
+      "word": "To beat the crap out of him",
+      "translation": "darle una paliza"
+    },
+    {
+      "word": "Rag (verbo)",
+      "translation": "burlarse"
+    },
+    {
+      "word": "Drink away",
+      "translation": "ahogar las penas en alcohol"
+    },
+    {
+      "word": "Valuation",
+      "translation": "valoración"
+    },
+    {
+      "word": "I need it kind of loud",
+      "translation": "lo necesito un poco alto"
+    },
+    {
+      "word": "Bellowing (acotación)",
+      "translation": "bramido, rugido"
+    },
+    {
+      "word": "You drop down to ten percent, and that remains your equity (parcialmente no literal)",
+      "translation": "Tu participación baja al diez por ciento, y esa sigue siendo tu participación accionaria"
+    },
+    {
+      "word": "Dive bar",
+      "translation": "bar de mala muerte"
+    },
+    {
+      "word": "Get wild",
+      "translation": "volverse loco"
+    },
+    {
+      "word": "It's gonna be sick (frase no literal)",
+      "translation": "va a ser una locura"
+    },
+    {
+      "word": "Bib",
+      "translation": "babero"
+    },
+    {
+      "word": "It's not attached to anything",
+      "translation": "no está unido a nada"
+    },
+    {
+      "word": "Jingle bells, jingle all the way",
+      "translation": "campanitas, suenan sin cesar"
+    },
+    {
+      "word": "To ride in a one-horse",
+      "translation": "montar/viajar en una carruza tirada por un caballo"
+    },
+    {
+      "word": "Dash (verbo)",
+      "translation": "correr"
+    },
+    {
+      "word": "Striped",
+      "translation": "con rayas"
+    },
+    {
+      "word": "You can take it up with",
+      "translation": "Puedes hablarlo con"
+    },
+    {
+      "word": "Engine puttering (acotación)",
+      "translation": "ruido del motor"
+    },
+    {
+      "word": "Get it together",
+      "translation": "recomponerse"
+    },
+    {
+      "word": "To come through here and circle back around",
+      "translation": "pasar por aquí y dar la vuelta"
+    },
+    {
+      "word": "Go over to",
+      "translation": "dirigirse a"
+    },
+    {
+      "word": "Caring, generous mothers who were all so deserving",
+      "translation": "Madres cariñosas y generosas que, sin excepción, se lo merecían tanto"
+    },
+    {
+      "word": "Good tidings (expresión)",
+      "translation": "buenas noticias"
+    },
+    {
+      "word": "Dance your heart out (frase no literal)",
+      "translation": "Baila hasta que no puedas más"
+    },
+    {
+      "word": "moms squealing excitedly (acotación)",
+      "translation": "las mamás gritan emocionadas"
+    },
+    {
+      "word": "Not to go off those hormones",
+      "translation": "no dejar de tomar esas hormonas"
+    },
+    {
+      "word": "A train wreck (frase no literal)",
+      "translation": "un desastre total"
+    },
+    {
+      "word": "They blew that off",
+      "translation": "no le dieron importancia"
+    },
+    {
+      "word": "While my family tears into the gifts (parcialmente no literal)",
+      "translation": "Mientras mi familia abre los regalos"
+    },
+    {
+      "word": "Coked-up howler monkeys",
+      "translation": "Monos aulladores drogados"
+    },
+    {
+      "word": "Slap (verbo aparte de dar una bofetada)",
+      "translation": "dar una palmada"
+    },
+    {
+      "word": "An upholstery cleaner",
+      "translation": "Un limpiador para tapizados"
+    },
+    {
+      "word": "Limp",
+      "translation": "flácido"
+    },
+    {
+      "word": "I'm a boss bitch (frase no literal)",
+      "translation": "soy una mujer poderosa"
+    },
+    {
+      "word": "Globs",
+      "translation": "gotas"
+    },
+    {
+      "word": "I carried them, I birthed them",
+      "translation": "Los llevé en mi vientre, los traje al mundo"
+    },
+    {
+      "word": "Strike (someone) sad",
+      "translation": "dejar triste a alguien"
+    },
+    {
+      "word": "Her big boradcasting debut",
+      "translation": "su gran debut en la televisión"
+    },
+    {
+      "word": "She put on an impromptu dance show",
+      "translation": "Hizo un espectáculo de baile improvisado"
+    },
+    {
+      "word": "After which she walked out on me",
+      "translation": "después de eso me dejó"
+    },
+    {
+      "word": "And the dialogue wooden? (pregunta parcialmente no literal)",
+      "translation": "¿Y el diálogo es poco natural?"
+    },
+    {
+      "word": "That fell down here to lay",
+      "translation": "Que se cayó aquí y quedó tirado"
+    },
+    {
+      "word": "Fix this stuff in her hair",
+      "translation": "Arréglale esto en el cabello"
+    },
+    {
+      "word": "A live in-studio performance",
+      "translation": "Una presentación en vivo en el estudio"
+    },
+    {
+      "word": "that'll kick us right into the new year",
+      "translation": "que nos dé un buen impulso para empezar el año nuevo"
+    },
+    {
+      "word": "That's pretty much year-round",
+      "translation": "Eso es prácticamente todo el año"
+    },
+    {
+      "word": "Step up",
+      "translation": "dar un paso al frente"
+    },
+    {
+      "word": "Roll the eyes",
+      "translation": "poner los ojos en blanco"
+    },
+    {
+      "word": "Peace out y'all (expresión)",
+      "translation": "nos vemos"
+    },
+    {
+      "word": "We were going for grand gesture (frase no literal)",
+      "translation": "Queríamos hacer algo a lo grande"
+    },
+    {
+      "word": "Maybe I'm just not quite done being mad yet",
+      "translation": "Quizás todavía no haya terminado de enojarme del todo"
+    },
+    {
+      "word": "You're so in awe of Taylor",
+      "translation": "Estás tan impresionado con Taylor"
+    },
+    {
+      "word": "You just brush right over all of it (frase no literal)",
+      "translation": "Simplemente pasas por alto todo eso"
+    },
+    {
+      "word": "Too many lonely souls have drifted out to sea",
+      "translation": "Demasiadas almas solitarias se han perdido en el mar"
+    },
+    {
+      "word": "You lay your bets",
+      "translation": "haces tus apuestas"
+    },
+    {
+      "word": "The wake-up call",
+      "translation": "la llamada de atención"
+    },
+    {
+      "word": "You had me crawling up the wall (frase no literal)",
+      "translation": "me tenías enloquecido"
+    },
+    {
+      "word": "How to quit you (frase no literal)",
+      "translation": "como dejar de amarte"
+    },
+    {
+      "word": "Hug it out?",
+      "translation": "¿Nos damos un abrazo?"
+    },
+    {
+      "word": "We all came along as well",
+      "translation": "Nosotros también vinimos todos juntos"
+    },
+    {
+      "word": "Tinsel",
+      "translation": "guirnalda, oropel"
+    },
+    {
+      "word": "I had so much help that they shooed me away for a little me time",
+      "translation": "Recibí tanta ayuda que tuvieron que mandarme a un lado para que pudiera tener un rato para mí"
+    },
+    {
+      "word": "The belfries of all Chirstendom had rolled along the unbroken song",
+      "translation": "Los campanarios de toda la cristiandad habían entonado un canto ininterrumpido"
+    },
+    {
+      "word": "Step into",
+      "translation": "entrar en"
+    },
+    {
+      "word": "Hop aboard the turntable",
+      "translation": "sube a la plataforma giratoria"
+    },
+    {
+      "word": "There's no place I'd rather be than asking if you'd oblige",
+      "translation": "No hay ningún lugar en el que prefiera estar que aquí, preguntándote si me harías ese favor"
+    }
+  ],
+  "count": 159,
+  "dialogues": 2203,
+  "duration": 108
+}

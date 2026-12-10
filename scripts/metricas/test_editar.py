@@ -118,6 +118,7 @@ def test_renombrar():
             assert json.load(open(F.REALEZA, encoding='utf-8'))[0]['citas'][0]['titulo'] == 'Stitch! The Movie'
             assert open(E.ALIAS, encoding='utf-8').read().endswith('= Stitch! The Movie\n')
             assert falla(E.renombrar, 'Stitch! The Movie', 'Stitch! The Movie')
+            assert falla(E.renombrar, 'Stitch! The Movie', 'Stitch: The Movie')
         finally:
             F.CARPETA, F.TANDAS, F.REALEZA, E.ALIAS, E.DATA = antes
 
