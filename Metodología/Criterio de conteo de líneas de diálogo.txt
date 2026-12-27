@@ -39,6 +39,10 @@ Un subtítulo termina donde empieza el siguiente (su número + línea de
 tiempos). Si un subtítulo queda cortado por un salto de página del PDF, sigue
 siendo el mismo subtítulo y vale 1.
 
+Si a un subtítulo le falta la línea de tiempos pero tiene su número de orden
+(el que sigue al anterior), también es un subtítulo y vale 1. Ejemplo: en
+GTA San Andreas Commercials hay 1044 subtítulos y 299 no tienen tiempos.
+
 
 2. REGLA PRINCIPAL: QUÉ SUBTÍTULO SÍ CUENTA
 -------------------------------------------

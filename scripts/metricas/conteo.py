@@ -134,11 +134,39 @@ def _sigue_subtitulo(lineas, k):
     return len(siguientes) == 2 and INDICE.match(siguientes[0]) and TIEMPO.match(siguientes[1])
 
 
+def _ordenes_sin_tiempo(lineas):
+    """Renglones que son el número de orden de un subtítulo al que le falta la línea de tiempos (punto 1).
+
+    Para no confundirlo con un número dicho en el diálogo ("3", "1984"), tiene que seguir la numeración
+    (el anterior + 1), no ir justo después de una línea de tiempos y faltar en lo que viene: el próximo
+    subtítulo con tiempos tiene un número mayor.
+    """
+    renglones = [(k, l) for k, l in enumerate(lineas) if l]
+    con_tiempo = [bool(INDICE.match(l)) and i + 1 < len(renglones) and bool(TIEMPO.match(renglones[i + 1][1]))
+                  for i, (_, l) in enumerate(renglones)]
+    proximo, proximos = None, [None] * len(renglones)
+    for i in range(len(renglones) - 1, -1, -1):
+        proximos[i] = proximo
+        if con_tiempo[i]:
+            proximo = int(renglones[i][1])
+    ordenes, ultimo = set(), None
+    for i, (k, l) in enumerate(renglones):
+        if con_tiempo[i]:
+            ultimo = int(l)
+        elif (ultimo is not None and INDICE.match(l) and int(l) == ultimo + 1
+              and not TIEMPO.match(renglones[i - 1][1]) and (proximos[i] is None or proximos[i] > int(l))):
+            ordenes.add(k)
+            ultimo = int(l)
+    return ordenes
+
+
 def contar_dialogos(lineas, es_serie=False, temporada=1, episodio_fijo=None, detalle=False, con_textos=False):
     """Devuelve {'total', 'episodios': {clave: n}, 'creditos', 'sin_tiempos', 'registro'}.
 
     - Cuenta SUBTÍTULOS (punto 1): lo que va bajo cada número de orden + línea de
       tiempos vale 1, aunque ocupe varios renglones o lo corte un salto de página.
+    - Si a un subtítulo le falta la línea de tiempos, basta con su número de orden
+      (ver _ordenes_sin_tiempo); queda con inicio y fin en None.
     - Un subtítulo cuenta si algún renglón tiene una letra o un número (punto 2);
       no cuentan los créditos de subtítulos ni los que solo tienen símbolos (punto 3).
     - En series separa por marcador S0XEPX / EPX (punto 7); el marcador no cuenta.
@@ -185,6 +213,7 @@ def contar_dialogos(lineas, es_serie=False, temporada=1, episodio_fijo=None, det
         bloque = None
 
     numero_siguiente = None
+    sin_tiempo = _ordenes_sin_tiempo(lineas)
     for k, s in enumerate(lineas):
         if not s:
             continue
@@ -195,6 +224,12 @@ def contar_dialogos(lineas, es_serie=False, temporada=1, episodio_fijo=None, det
                       for h, m, sg, ms in re.findall(r'(\d{1,2}):(\d{2}):(\d{2})[,.](\d{1,3})', s)]
             tiempos = (marcas[0], marcas[1]) if len(marcas) == 2 else (None, None)
             numero, numero_siguiente = numero_siguiente, None
+            bloque = []
+            continue
+        if k in sin_tiempo:
+            cerrar_bloque()
+            tiempos = (None, None)
+            numero = int(s)
             bloque = []
             continue
         if INDICE.match(s):

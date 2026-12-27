@@ -46,20 +46,29 @@ function Confeti() {
 
 export default function ReinaDelDia({ candidatos, hoy }: { candidatos: CandidatoDelDia[]; hoy: string }) {
   const hoyNavegador = useHoy(hoy);
-  const turno = delDia(candidatos, hoyNavegador, a => a.titulos > 0);
-  if (!turno) return null;
-  const elegido = turno.artista;
-  const cita = elegido.citas?.length ? elegido.citas[turno.vuelta % elegido.citas.length] : null;
+  const { artistas, vuelta } = delDia(candidatos, hoyNavegador, a => a.titulos > 0);
+  if (!artistas.length) return null;
+  const varios = artistas.length > 1;
+  return (
+    <div className={`mb-10 grid gap-4 ${varios ? 'lg:grid-cols-2' : ''}`}>
+      {artistas.map(a => <Tarjeta key={a.nombre} elegido={a} vuelta={vuelta} hoy={hoyNavegador} varios={varios} />)}
+    </div>
+  );
+}
+
+// varios: hay más de un cumpleaños y las tarjetas van de a dos por fila, sin el abanico de pósters.
+function Tarjeta({ elegido, vuelta, hoy, varios }: { elegido: CandidatoDelDia; vuelta: number; hoy: string; varios: boolean }) {
+  const cita = elegido.citas?.length ? elegido.citas[vuelta % elegido.citas.length] : null;
 
   const grupo = grupoDe(elegido);
   const estilo = ESTILO[grupo];
-  const cumple = cumpleHoy(elegido, hoyNavegador);
+  const cumple = cumpleHoy(elegido, hoy);
   const Icono = grupo === 'platonicos' ? Heart : Crown;
   const titular = `${elegido.tipo === 'reina' ? 'Reina' : 'Rey'} del día`;
 
   return (
     <Link href={hrefArtista(elegido.nombre)} aria-label={`${titular}: ${elegido.nombre}. Ver su página`}
-      className={`group relative block overflow-hidden rounded-3xl border ${estilo.borde} bg-gray-900 mb-10 shadow-xl hover:shadow-2xl transition-shadow animate-fade-in`}>
+      className={`group relative block overflow-hidden rounded-3xl border ${estilo.borde} bg-gray-900 shadow-xl hover:shadow-2xl transition-shadow animate-fade-in`}>
       {/* Fondo: su foto difuminada y el resplandor de su grupo */}
       <div aria-hidden className="absolute inset-0">
         {elegido.foto && <img src={tmdb(elegido.foto, 'w185')} alt="" className="w-full h-full object-cover object-top opacity-30 blur-2xl scale-125" />}
@@ -82,11 +91,11 @@ export default function ReinaDelDia({ candidatos, hoy }: { candidatos: Candidato
             {cumple ? <Cake size={14} aria-hidden /> : <Icono size={14} fill={grupo === 'platonicos' ? 'currentColor' : 'none'} aria-hidden />}
             {cumple ? `${titular} · ¡De cumpleaños!` : titular}
           </p>
-          <h2 className={`mt-1 font-real text-3xl sm:text-4xl md:text-5xl font-bold leading-tight bg-linear-to-r ${estilo.nombre} bg-clip-text text-transparent truncate pb-1 brillo-titulo`}>
+          <h2 className={`mt-1 font-real text-3xl sm:text-4xl ${varios ? '' : 'md:text-5xl'} font-bold leading-tight bg-linear-to-r ${estilo.nombre} bg-clip-text text-transparent truncate pb-1 brillo-titulo`}>
             {elegido.nombre}
           </h2>
           <p className="text-gray-400 text-sm mt-1">{NOMBRE_RANGO[grupo]} del Proyecto Fanning</p>
-          <Cumpleanos artista={elegido} hoy={hoyNavegador} className="mt-2 text-xs sm:text-sm" />
+          <Cumpleanos artista={elegido} hoy={hoy} className="mt-2 text-xs sm:text-sm" />
           {cita && (
             <p className="mt-3 max-w-xl text-sm text-gray-200 italic line-clamp-2" lang="en"
               title={`${cita.personaje}, en ${lugarCita(cita)}`}>
@@ -105,7 +114,7 @@ export default function ReinaDelDia({ candidatos, hoy }: { candidatos: Candidato
         </div>
 
         {/* Sus pósters, en abanico (solo en pantallas anchas) */}
-        {elegido.posters.length > 0 && (
+        {!varios && elegido.posters.length > 0 && (
           <div aria-hidden className="hidden lg:flex items-center pr-4 shrink-0">
             {elegido.posters.map((p, i) => (
               <img key={p.title} src={p.posterUrl ? tmdb(p.posterUrl, 'w185') : undefined} alt="" loading="lazy"

@@ -1,8 +1,8 @@
 {
   "all": {
-    "totalWords": 41401,
-    "uniqueMovies": 225,
-    "totalDialogues": 512403,
+    "totalWords": 42063,
+    "uniqueMovies": 226,
+    "totalDialogues": 519873,
     "topWord": {
       "word": "Creepy",
       "count": 22,
@@ -50,14 +50,14 @@
         "translation": "asqueroso (alusivo a alguien)"
       },
       {
+        "word": "Please (verbo)",
+        "count": 11,
+        "translation": "complacer"
+      },
+      {
         "word": "Rely (verbo)",
         "count": 11,
         "translation": "confiar, depender"
-      },
-      {
-        "word": "Rumble (verbo)",
-        "count": 11,
-        "translation": "retumbar"
       }
     ],
     "movieList": [
@@ -2524,6 +2524,94 @@
         "releaseDate": "2021-09-30"
       },
       {
+        "title": "The Great",
+        "count": 628,
+        "type": "series",
+        "episodes": [
+          {
+            "code": "S01E01",
+            "name": "The Great (Episode 1)",
+            "count": 82,
+            "dialogues": 879,
+            "level": "B2-C1",
+            "duration": 52
+          },
+          {
+            "code": "S01E02",
+            "name": "The Great (Episode 2)",
+            "count": 105,
+            "dialogues": 1007,
+            "level": "B2-C1",
+            "duration": 55
+          },
+          {
+            "code": "S01E03",
+            "name": "The Great (Episode 3)",
+            "count": 94,
+            "dialogues": 922,
+            "level": "B2",
+            "duration": 51
+          },
+          {
+            "code": "S01E04",
+            "name": "The Great (Episode 4)",
+            "count": 112,
+            "dialogues": 957,
+            "level": "B2",
+            "duration": 52
+          },
+          {
+            "code": "S01E05",
+            "name": "The Great (Episode 5)",
+            "count": 69,
+            "dialogues": 885,
+            "level": "B2",
+            "duration": 50
+          },
+          {
+            "code": "S01E06",
+            "name": "The Great (Episode 6)",
+            "count": 76,
+            "dialogues": 1022,
+            "level": "B2-C1",
+            "duration": 55
+          },
+          {
+            "code": "S01E07",
+            "name": "The Great (Episode 7)",
+            "count": 90,
+            "dialogues": 1018,
+            "level": "B2",
+            "duration": 51
+          }
+        ],
+        "level": "B2",
+        "levelRange": [
+          "B2",
+          "B2-C1"
+        ],
+        "rating": "+18",
+        "dialogues": 6690,
+        "duration": 366,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/tpz9UQ3hUwYufNcKWVW00FCjWyc.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/2K84O2cr0jRH7ROeeHJ3zbTR8Uf.jpg",
+        "realeza": {
+          "Elle Fanning": [
+            "actua",
+            "produce"
+          ]
+        },
+        "genres": [
+          "Drama",
+          "Comedia"
+        ],
+        "releaseDate": "2020-05-15"
+      },
+      {
         "title": "Kick Buttowski",
         "count": 544,
         "type": "series",
@@ -2742,6 +2830,11 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/cUIqZd6jJCbO94Txt1CkTs7MSeP.jpg",
         "realeza": {
+          "Christopher Nolan": [
+            "produce",
+            "escribe",
+            "dirige"
+          ],
           "Cillian Murphy": [
             "actua"
           ]
@@ -2891,6 +2984,96 @@
         "releaseDate": "2023-10-13"
       },
       {
+        "title": "The First Lady",
+        "count": 410,
+        "type": "series",
+        "episodes": [
+          {
+            "code": "S01E01",
+            "name": "The First Lady (Episode 1)",
+            "count": 35,
+            "dialogues": 962,
+            "level": "B2",
+            "duration": 56
+          },
+          {
+            "code": "S01E02",
+            "name": "The First Lady (Episode 2)",
+            "count": 79,
+            "dialogues": 988,
+            "level": "B2",
+            "duration": 55
+          },
+          {
+            "code": "S01E03",
+            "name": "The First Lady (Episode 3)",
+            "count": 64,
+            "dialogues": 841,
+            "level": "B2",
+            "duration": 58
+          },
+          {
+            "code": "S01E04",
+            "name": "The First Lady (Episode 4)",
+            "count": 52,
+            "dialogues": 929,
+            "level": "B1-B2",
+            "duration": 59
+          },
+          {
+            "code": "S01E05",
+            "name": "The First Lady (Episode 5)",
+            "count": 57,
+            "dialogues": 908,
+            "level": "B2",
+            "duration": 54
+          },
+          {
+            "code": "S01E06",
+            "name": "The First Lady (Episode 6)",
+            "count": 65,
+            "dialogues": 906,
+            "level": "B2",
+            "duration": 55
+          },
+          {
+            "code": "S01E07",
+            "name": "The First Lady (Episode 7)",
+            "count": 58,
+            "dialogues": 927,
+            "level": "B1-B2",
+            "duration": 51
+          }
+        ],
+        "level": "B2",
+        "levelRange": [
+          "B1-B2",
+          "B2"
+        ],
+        "rating": "+18",
+        "dialogues": 6461,
+        "duration": 388,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/d4E8sayYfKqLfohq1gfXhNCbreC.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/jWBTRLWrUuqZWm7lcpAz7JndYzt.jpg",
+        "realeza": {
+          "Dakota Fanning": [
+            "actua"
+          ],
+          "Michelle Pfeiffer": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Drama",
+          "Familia"
+        ],
+        "releaseDate": "2022-04-17"
+      },
+      {
         "title": "Margo's Got Money Troubles",
         "count": 394,
         "type": "series",
@@ -2994,70 +3177,6 @@
           "Comedia"
         ],
         "releaseDate": "2026-04-14"
-      },
-      {
-        "title": "The Great",
-        "count": 393,
-        "type": "series",
-        "episodes": [
-          {
-            "code": "S01E01",
-            "name": "The Great (Episode 1)",
-            "count": 82,
-            "dialogues": 879,
-            "level": "B2-C1",
-            "duration": 52
-          },
-          {
-            "code": "S01E02",
-            "name": "The Great (Episode 2)",
-            "count": 105,
-            "dialogues": 1007,
-            "level": "B2-C1",
-            "duration": 55
-          },
-          {
-            "code": "S01E03",
-            "name": "The Great (Episode 3)",
-            "count": 94,
-            "dialogues": 922,
-            "level": "B2",
-            "duration": 51
-          },
-          {
-            "code": "S01E04",
-            "name": "The Great (Episode 4)",
-            "count": 112,
-            "dialogues": 957,
-            "level": "B2",
-            "duration": 52
-          }
-        ],
-        "level": "B2-C1",
-        "levelRange": [
-          "B2",
-          "B2-C1"
-        ],
-        "rating": "+18",
-        "dialogues": 3765,
-        "duration": 210,
-        "aliases": [],
-        "years": [
-          "2027"
-        ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/tpz9UQ3hUwYufNcKWVW00FCjWyc.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/original/2K84O2cr0jRH7ROeeHJ3zbTR8Uf.jpg",
-        "realeza": {
-          "Elle Fanning": [
-            "actua",
-            "produce"
-          ]
-        },
-        "genres": [
-          "Drama",
-          "Comedia"
-        ],
-        "releaseDate": "2020-05-15"
       },
       {
         "title": "Taylor Swift The Eras Tour Film",
@@ -4042,6 +4161,33 @@
         "releaseDate": "2011-03-02"
       },
       {
+        "title": "GTA San Andreas Part III (Monster - End of the Line)",
+        "count": 247,
+        "type": "movie",
+        "episodes": [
+          {
+            "name": "GTA San Andreas Part III (Monster - End of the Line)",
+            "count": 247,
+            "dialogues": 1501,
+            "level": "B2",
+            "duration": 1078
+          }
+        ],
+        "level": "B2",
+        "levelRange": null,
+        "rating": "+18",
+        "dialogues": 1501,
+        "duration": 1078,
+        "aliases": [
+          "Grand Theft Auto San Andreas Definitive Edition 100% Longplay Walkthrough with Subtitles (1440p) [English] [DownloadYoutubeSubtitles.com]"
+        ],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "/posters/gta-san-andreas.jpg",
+        "backdropUrl": "/posters/gta-san-andreas/los-santos.jpg"
+      },
+      {
         "title": "Barbie",
         "count": 243,
         "type": "movie",
@@ -4185,72 +4331,6 @@
           "Drama"
         ],
         "releaseDate": "2019-12-13"
-      },
-      {
-        "title": "The First Lady",
-        "count": 230,
-        "type": "series",
-        "episodes": [
-          {
-            "code": "S01E01",
-            "name": "The First Lady (Episode 1)",
-            "count": 35,
-            "dialogues": 962,
-            "level": "B2",
-            "duration": 56
-          },
-          {
-            "code": "S01E02",
-            "name": "The First Lady (Episode 2)",
-            "count": 79,
-            "dialogues": 988,
-            "level": "B2",
-            "duration": 55
-          },
-          {
-            "code": "S01E03",
-            "name": "The First Lady (Episode 3)",
-            "count": 64,
-            "dialogues": 841,
-            "level": "B2",
-            "duration": 58
-          },
-          {
-            "code": "S01E04",
-            "name": "The First Lady (Episode 4)",
-            "count": 52,
-            "dialogues": 929,
-            "level": "B1-B2",
-            "duration": 59
-          }
-        ],
-        "level": "B2",
-        "levelRange": [
-          "B1-B2",
-          "B2"
-        ],
-        "rating": "+18",
-        "dialogues": 3720,
-        "duration": 228,
-        "aliases": [],
-        "years": [
-          "2027"
-        ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/d4E8sayYfKqLfohq1gfXhNCbreC.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/original/jWBTRLWrUuqZWm7lcpAz7JndYzt.jpg",
-        "realeza": {
-          "Dakota Fanning": [
-            "actua"
-          ],
-          "Michelle Pfeiffer": [
-            "actua"
-          ]
-        },
-        "genres": [
-          "Drama",
-          "Familia"
-        ],
-        "releaseDate": "2022-04-17"
       },
       {
         "title": "Mary Queen of Scots",
@@ -4842,6 +4922,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
         "realeza": {
+          "Keira Knightley": [
+            "actua"
+          ],
           "Liam Neeson": [
             "actua"
           ]
@@ -4949,6 +5032,11 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/o8UhmEbWPHmTUxP0lMuCoqNkbB3.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
+        "realeza": {
+          "Keira Knightley": [
+            "actua"
+          ]
+        },
         "genres": [
           "Drama",
           "Romance"
@@ -5327,7 +5415,7 @@
           {
             "name": "GTA San Andreas Commercials",
             "count": 160,
-            "dialogues": 745,
+            "dialogues": 1044,
             "level": "B2-C1",
             "duration": 13
           }
@@ -5335,7 +5423,7 @@
         "level": "B2-C1",
         "levelRange": null,
         "rating": "+18",
-        "dialogues": 745,
+        "dialogues": 1044,
         "duration": 13,
         "aliases": [],
         "years": [
@@ -5549,6 +5637,11 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
         "realeza": {
+          "Christopher Nolan": [
+            "produce",
+            "escribe",
+            "dirige"
+          ],
           "Michael Caine": [
             "actua"
           ]
@@ -5588,6 +5681,9 @@
         "backdropUrl": "https://image.tmdb.org/t/p/original/3TeGmKJfkik1D1rIoqGb1aR4k9c.jpg",
         "realeza": {
           "Ewan McGregor": [
+            "actua"
+          ],
+          "Keira Knightley": [
             "actua"
           ],
           "Liam Neeson": [
@@ -6869,7 +6965,8 @@
           "Taylor Swift": [
             "aparece",
             "musica",
-            "produce"
+            "produce",
+            "equipo"
           ]
         },
         "genres": [
@@ -9863,7 +9960,7 @@
           {
             "name": "Taken III",
             "count": 60,
-            "dialogues": 1431,
+            "dialogues": 1435,
             "level": "B1",
             "duration": 109
           }
@@ -9871,7 +9968,7 @@
         "level": "B1",
         "levelRange": null,
         "rating": "+14",
-        "dialogues": 1431,
+        "dialogues": 1435,
         "duration": 109,
         "aliases": [],
         "years": [
@@ -11805,6 +11902,11 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/cUIqZd6jJCbO94Txt1CkTs7MSeP.jpg",
         "realeza": {
+          "Christopher Nolan": [
+            "produce",
+            "escribe",
+            "dirige"
+          ],
           "Cillian Murphy": [
             "actua"
           ]
@@ -12613,6 +12715,9 @@
         "backdropUrl": "https://image.tmdb.org/t/p/original/3TeGmKJfkik1D1rIoqGb1aR4k9c.jpg",
         "realeza": {
           "Ewan McGregor": [
+            "actua"
+          ],
+          "Keira Knightley": [
             "actua"
           ],
           "Liam Neeson": [
@@ -13511,7 +13616,7 @@
   "2025": {
     "totalWords": 11019,
     "uniqueMovies": 63,
-    "totalDialogues": 133371,
+    "totalDialogues": 133375,
     "topWord": {
       "word": "Scratch (verbo)",
       "count": 11,
@@ -15419,7 +15524,8 @@
           "Taylor Swift": [
             "aparece",
             "musica",
-            "produce"
+            "produce",
+            "equipo"
           ]
         },
         "genres": [
@@ -16322,7 +16428,7 @@
           {
             "name": "Taken III",
             "count": 60,
-            "dialogues": 1431,
+            "dialogues": 1435,
             "level": "B1",
             "duration": 109
           }
@@ -16330,7 +16436,7 @@
         "level": "B1",
         "levelRange": null,
         "rating": "+14",
-        "dialogues": 1431,
+        "dialogues": 1435,
         "duration": 109,
         "aliases": [],
         "years": [
@@ -18279,6 +18385,9 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
         "realeza": {
+          "Keira Knightley": [
+            "actua"
+          ],
           "Liam Neeson": [
             "actua"
           ]
@@ -18316,6 +18425,11 @@
         ],
         "posterUrl": "https://image.tmdb.org/t/p/w500/o8UhmEbWPHmTUxP0lMuCoqNkbB3.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
+        "realeza": {
+          "Keira Knightley": [
+            "actua"
+          ]
+        },
         "genres": [
           "Drama",
           "Romance"
@@ -18495,6 +18609,11 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/yQvGrMoipbRoddT0ZR8tPoR7NfX.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/original/8sNiAPPYU14PUepFNeSNGUTiHW.jpg",
         "realeza": {
+          "Christopher Nolan": [
+            "produce",
+            "escribe",
+            "dirige"
+          ],
           "Michael Caine": [
             "actua"
           ]
@@ -20183,9 +20302,9 @@
     ]
   },
   "2027": {
-    "totalWords": 8844,
-    "uniqueMovies": 51,
-    "totalDialogues": 126698,
+    "totalWords": 9506,
+    "uniqueMovies": 52,
+    "totalDialogues": 134164,
     "topWord": {
       "word": "Creepy",
       "count": 8,
@@ -20203,14 +20322,19 @@
         "translation": "retumbante"
       },
       {
+        "word": "Dull",
+        "count": 6,
+        "translation": "aburrido"
+      },
+      {
+        "word": "Steeple",
+        "count": 6,
+        "translation": "campanario"
+      },
+      {
         "word": "Cellar",
         "count": 5,
         "translation": "sótano"
-      },
-      {
-        "word": "Dull",
-        "count": 5,
-        "translation": "aburrido"
       },
       {
         "word": "Lingonberry",
@@ -20236,11 +20360,6 @@
         "word": "Chomp (verbo)",
         "count": 4,
         "translation": "masticar/morder con fuerza"
-      },
-      {
-        "word": "Cul-de-sac",
-        "count": 4,
-        "translation": "callejón sin salida"
       }
     ],
     "movieList": [
@@ -20573,6 +20692,94 @@
           "Comedia"
         ],
         "releaseDate": "2007-09-24"
+      },
+      {
+        "title": "The Great",
+        "count": 628,
+        "type": "series",
+        "episodes": [
+          {
+            "code": "S01E01",
+            "name": "The Great (Episode 1)",
+            "count": 82,
+            "dialogues": 879,
+            "level": "B2-C1",
+            "duration": 52
+          },
+          {
+            "code": "S01E02",
+            "name": "The Great (Episode 2)",
+            "count": 105,
+            "dialogues": 1007,
+            "level": "B2-C1",
+            "duration": 55
+          },
+          {
+            "code": "S01E03",
+            "name": "The Great (Episode 3)",
+            "count": 94,
+            "dialogues": 922,
+            "level": "B2",
+            "duration": 51
+          },
+          {
+            "code": "S01E04",
+            "name": "The Great (Episode 4)",
+            "count": 112,
+            "dialogues": 957,
+            "level": "B2",
+            "duration": 52
+          },
+          {
+            "code": "S01E05",
+            "name": "The Great (Episode 5)",
+            "count": 69,
+            "dialogues": 885,
+            "level": "B2",
+            "duration": 50
+          },
+          {
+            "code": "S01E06",
+            "name": "The Great (Episode 6)",
+            "count": 76,
+            "dialogues": 1022,
+            "level": "B2-C1",
+            "duration": 55
+          },
+          {
+            "code": "S01E07",
+            "name": "The Great (Episode 7)",
+            "count": 90,
+            "dialogues": 1018,
+            "level": "B2",
+            "duration": 51
+          }
+        ],
+        "level": "B2",
+        "levelRange": [
+          "B2",
+          "B2-C1"
+        ],
+        "rating": "+18",
+        "dialogues": 6690,
+        "duration": 366,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/tpz9UQ3hUwYufNcKWVW00FCjWyc.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/2K84O2cr0jRH7ROeeHJ3zbTR8Uf.jpg",
+        "realeza": {
+          "Elle Fanning": [
+            "actua",
+            "produce"
+          ]
+        },
+        "genres": [
+          "Drama",
+          "Comedia"
+        ],
+        "releaseDate": "2020-05-15"
       },
       {
         "title": "Euphoria",
@@ -20991,6 +21198,96 @@
         "releaseDate": "2023-10-13"
       },
       {
+        "title": "The First Lady",
+        "count": 410,
+        "type": "series",
+        "episodes": [
+          {
+            "code": "S01E01",
+            "name": "The First Lady (Episode 1)",
+            "count": 35,
+            "dialogues": 962,
+            "level": "B2",
+            "duration": 56
+          },
+          {
+            "code": "S01E02",
+            "name": "The First Lady (Episode 2)",
+            "count": 79,
+            "dialogues": 988,
+            "level": "B2",
+            "duration": 55
+          },
+          {
+            "code": "S01E03",
+            "name": "The First Lady (Episode 3)",
+            "count": 64,
+            "dialogues": 841,
+            "level": "B2",
+            "duration": 58
+          },
+          {
+            "code": "S01E04",
+            "name": "The First Lady (Episode 4)",
+            "count": 52,
+            "dialogues": 929,
+            "level": "B1-B2",
+            "duration": 59
+          },
+          {
+            "code": "S01E05",
+            "name": "The First Lady (Episode 5)",
+            "count": 57,
+            "dialogues": 908,
+            "level": "B2",
+            "duration": 54
+          },
+          {
+            "code": "S01E06",
+            "name": "The First Lady (Episode 6)",
+            "count": 65,
+            "dialogues": 906,
+            "level": "B2",
+            "duration": 55
+          },
+          {
+            "code": "S01E07",
+            "name": "The First Lady (Episode 7)",
+            "count": 58,
+            "dialogues": 927,
+            "level": "B1-B2",
+            "duration": 51
+          }
+        ],
+        "level": "B2",
+        "levelRange": [
+          "B1-B2",
+          "B2"
+        ],
+        "rating": "+18",
+        "dialogues": 6461,
+        "duration": 388,
+        "aliases": [],
+        "years": [
+          "2027"
+        ],
+        "posterUrl": "https://image.tmdb.org/t/p/w500/d4E8sayYfKqLfohq1gfXhNCbreC.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/original/jWBTRLWrUuqZWm7lcpAz7JndYzt.jpg",
+        "realeza": {
+          "Dakota Fanning": [
+            "actua"
+          ],
+          "Michelle Pfeiffer": [
+            "actua"
+          ]
+        },
+        "genres": [
+          "Drama",
+          "Familia"
+        ],
+        "releaseDate": "2022-04-17"
+      },
+      {
         "title": "Margo's Got Money Troubles",
         "count": 394,
         "type": "series",
@@ -21094,70 +21391,6 @@
           "Comedia"
         ],
         "releaseDate": "2026-04-14"
-      },
-      {
-        "title": "The Great",
-        "count": 393,
-        "type": "series",
-        "episodes": [
-          {
-            "code": "S01E01",
-            "name": "The Great (Episode 1)",
-            "count": 82,
-            "dialogues": 879,
-            "level": "B2-C1",
-            "duration": 52
-          },
-          {
-            "code": "S01E02",
-            "name": "The Great (Episode 2)",
-            "count": 105,
-            "dialogues": 1007,
-            "level": "B2-C1",
-            "duration": 55
-          },
-          {
-            "code": "S01E03",
-            "name": "The Great (Episode 3)",
-            "count": 94,
-            "dialogues": 922,
-            "level": "B2",
-            "duration": 51
-          },
-          {
-            "code": "S01E04",
-            "name": "The Great (Episode 4)",
-            "count": 112,
-            "dialogues": 957,
-            "level": "B2",
-            "duration": 52
-          }
-        ],
-        "level": "B2-C1",
-        "levelRange": [
-          "B2",
-          "B2-C1"
-        ],
-        "rating": "+18",
-        "dialogues": 3765,
-        "duration": 210,
-        "aliases": [],
-        "years": [
-          "2027"
-        ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/tpz9UQ3hUwYufNcKWVW00FCjWyc.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/original/2K84O2cr0jRH7ROeeHJ3zbTR8Uf.jpg",
-        "realeza": {
-          "Elle Fanning": [
-            "actua",
-            "produce"
-          ]
-        },
-        "genres": [
-          "Drama",
-          "Comedia"
-        ],
-        "releaseDate": "2020-05-15"
       },
       {
         "title": "Taylor Swift - The End of an Era",
@@ -21381,70 +21614,31 @@
         "backdropUrl": "/posters/gta-san-andreas/grove-street.jpg"
       },
       {
-        "title": "The First Lady",
-        "count": 230,
-        "type": "series",
+        "title": "GTA San Andreas Part III (Monster - End of the Line)",
+        "count": 247,
+        "type": "movie",
         "episodes": [
           {
-            "code": "S01E01",
-            "name": "The First Lady (Episode 1)",
-            "count": 35,
-            "dialogues": 962,
+            "name": "GTA San Andreas Part III (Monster - End of the Line)",
+            "count": 247,
+            "dialogues": 1501,
             "level": "B2",
-            "duration": 56
-          },
-          {
-            "code": "S01E02",
-            "name": "The First Lady (Episode 2)",
-            "count": 79,
-            "dialogues": 988,
-            "level": "B2",
-            "duration": 55
-          },
-          {
-            "code": "S01E03",
-            "name": "The First Lady (Episode 3)",
-            "count": 64,
-            "dialogues": 841,
-            "level": "B2",
-            "duration": 58
-          },
-          {
-            "code": "S01E04",
-            "name": "The First Lady (Episode 4)",
-            "count": 52,
-            "dialogues": 929,
-            "level": "B1-B2",
-            "duration": 59
+            "duration": 1078
           }
         ],
         "level": "B2",
-        "levelRange": [
-          "B1-B2",
-          "B2"
-        ],
+        "levelRange": null,
         "rating": "+18",
-        "dialogues": 3720,
-        "duration": 228,
-        "aliases": [],
+        "dialogues": 1501,
+        "duration": 1078,
+        "aliases": [
+          "Grand Theft Auto San Andreas Definitive Edition 100% Longplay Walkthrough with Subtitles (1440p) [English] [DownloadYoutubeSubtitles.com]"
+        ],
         "years": [
           "2027"
         ],
-        "posterUrl": "https://image.tmdb.org/t/p/w500/d4E8sayYfKqLfohq1gfXhNCbreC.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/original/jWBTRLWrUuqZWm7lcpAz7JndYzt.jpg",
-        "realeza": {
-          "Dakota Fanning": [
-            "actua"
-          ],
-          "Michelle Pfeiffer": [
-            "actua"
-          ]
-        },
-        "genres": [
-          "Drama",
-          "Familia"
-        ],
-        "releaseDate": "2022-04-17"
+        "posterUrl": "/posters/gta-san-andreas.jpg",
+        "backdropUrl": "/posters/gta-san-andreas/los-santos.jpg"
       },
       {
         "title": "Pulp Fiction",
@@ -21633,7 +21827,7 @@
           {
             "name": "GTA San Andreas Commercials",
             "count": 160,
-            "dialogues": 745,
+            "dialogues": 1044,
             "level": "B2-C1",
             "duration": 13
           }
@@ -21641,7 +21835,7 @@
         "level": "B2-C1",
         "levelRange": null,
         "rating": "+18",
-        "dialogues": 745,
+        "dialogues": 1044,
         "duration": 13,
         "aliases": [],
         "years": [
@@ -22980,7 +23174,7 @@
     {
       "year": "2025",
       "words": 11019,
-      "dialogues": 133371
+      "dialogues": 133375
     },
     {
       "year": "2026",
@@ -22989,8 +23183,8 @@
     },
     {
       "year": "2027",
-      "words": 8844,
-      "dialogues": 126698
+      "words": 9506,
+      "dialogues": 134164
     }
   ]
 }

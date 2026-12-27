@@ -201,12 +201,14 @@ def perfil_dialogos(subtitulos):
     - ppm: palabras por minuto mientras se habla.
     """
     cuenta = Counter()
-    palabras, segundos = 0, 0.0
+    palabras, sin_tiempo, segundos = 0, 0, 0.0
     for _, inicio, fin, texto in subtitulos:
         tokens = TOKEN.findall(texto)
         palabras += len(tokens)
         if inicio is not None and fin is not None and 0 < fin - inicio < 30:
             segundos += fin - inicio
+        elif inicio is None:  # sin línea de tiempos: no se sabe cuánto dura, no entra en el ritmo
+            sin_tiempo += len(tokens)
         for i, t in enumerate(tokens):
             if es_nombre_propio(t, i) or es_extranjera(t):
                 continue
@@ -228,7 +230,7 @@ def perfil_dialogos(subtitulos):
         anterior = acumulado
     return {
         'cobertura95': round(cobertura, 2),
-        'ppm': round(palabras / (segundos / 60), 1) if segundos else None,
+        'ppm': round((palabras - sin_tiempo) / (segundos / 60), 1) if segundos else None,
         'distribucion': {NIVELES[n - 1]: round(cuenta[n] / total * 100, 1) for n in range(1, 7)},
         'palabras': palabras,
     }

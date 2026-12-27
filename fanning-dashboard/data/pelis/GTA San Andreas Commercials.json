@@ -6,7 +6,7 @@
     "puntaje": 4.36,
     "senales": {
       "vocabulario": 4.56,
-      "dialogos": 4.05,
+      "dialogos": 4.07,
       "temas": 4.06
     },
     "vocabulario": {
@@ -18,11 +18,11 @@
         "C1": 14.6,
         "C2": 27.5
       },
-      "densidad": 21.5
+      "densidad": 15.3
     },
     "dialogos": {
-      "cobertura95": 3.55,
-      "ppm": 933.7
+      "cobertura95": 3.57,
+      "ppm": 569.8
     },
     "temas": [
       "médica y de salud"
@@ -685,7 +685,7 @@
     }
   ],
   "count": 160,
-  "dialogues": 745,
+  "dialogues": 1044,
   "duration": 13,
   "durationEstimated": true
 }

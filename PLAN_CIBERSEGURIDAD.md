@@ -32,11 +32,12 @@ estático en el build. Los riesgos reales están en las dependencias, el reposit
 
 ## 🟢 Fase 3 — Cabeceras HTTP (`headers()` en `next.config.ts`)
 
-- `Content-Security-Policy`: propio dominio + `image.tmdb.org`; el script del tema de `layout.tsx`
+- `Content-Security-Policy`: propio dominio + `image.tmdb.org` (y en `connect-src`, para el clima de la
+  portada, `api.open-meteo.com` y `api.bigdatacloud.net`); el script del tema de `layout.tsx`
   se permite por su hash sha256.
 - `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`,
-  `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy` (sin cámara, micrófono ni
-  ubicación), `frame-ancestors 'none'`.
+  `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy` (sin cámara ni
+  micrófono; `geolocation=(self)`, que la usa el clima de la portada), `frame-ancestors 'none'`.
 - Verificar en securityheaders.com y Mozilla Observatory (meta: A).
 
 ## 🔵 Fase 4 — Mantenimiento

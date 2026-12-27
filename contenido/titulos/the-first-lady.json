@@ -34,7 +34,8 @@
   "pdfs": {
     "vocabulario": [
       "Vocabularios/2027/Palabras desconocidas de The First Lady (EP 1-2) (lista definitiva).pdf",
-      "Vocabularios/2027/Palabras desconocidas de The First Lady (EP 3-4) (lista definitiva).pdf"
+      "Vocabularios/2027/Palabras desconocidas de The First Lady (EP 3-4) (lista definitiva).pdf",
+      "Vocabularios/2027/Palabras desconocidas de The First Lady (EP 5-7).docx"
     ],
     "dialogos": [
       "Diálogos/Diálogos Series/Dialogues from The First Lady to improve the vocabulary in English.pdf"
@@ -68,6 +69,27 @@
       "foto": "https://image.tmdb.org/t/p/w500/jZp0LUXOkzevQJaq67gbNw5ohvH.jpg",
       "sinopsis": "Años antes de ingresar por primera vez a la Casa Blanca, Eleanor descubre las indiscreciones maritales de Franklin, que la empujan a socializar con mujeres más independientes y políticamente activas en los salones de la ciudad de Nueva York. Mientras Jerry asciende de rango en el Congreso, una lesión obstinada en el hombro lleva a Betty a buscar la ayuda de un médico, quien le receta analgésicos adictivos. Después de que la pequeña Sasha es llevada de urgencia al hospital con meningitis, Michelle promete hacer que el inadecuado sistema de atención médica de Chicago funcione para mejorarlo desde adentro.",
       "duracion": 59
+    },
+    "S01E05": {
+      "nombre": "The First Lady (Episode 5)",
+      "titulo": "see saw",
+      "foto": "https://image.tmdb.org/t/p/w500/84YpOtrZOG26ABMfwh1y3qQ4vLB.jpg",
+      "sinopsis": "Frustrada por el mundo de los medios y la política dominado por los hombres, Eleanor organiza la primera conferencia de prensa de mujeres en la Casa Blanca y se acerca cada vez más a la periodista Lorena \"Hick\" Hickock. El anuncio público de Betty sobre su diagnóstico de cáncer de mama cambia la opinión de la Administración Ford sobre el controvertido indulto de Jerry a Nixon y convierte a Betty en una figura popular entre las mujeres estadounidenses. Después de que Barack recibe una paliza en las elecciones intermedias, Michelle lanza un nuevo programa de almuerzos escolares saludables, lo que lleva a un Congreso estancado a promulgar una nueva legislación.",
+      "duracion": 54
+    },
+    "S01E06": {
+      "nombre": "The First Lady (Episode 6)",
+      "titulo": "shout out",
+      "foto": "https://image.tmdb.org/t/p/w500/lmXwJTUlvgL9HYXPJucot0JEJq2.jpg",
+      "sinopsis": "Eleanor lleva a Hick a una habitación contigua en la Casa Blanca mientras Franklin hace que el FBI vigile sus acciones. Inspirada por su creciente influencia y popularidad, Betty dirige una oficina de campaña de la Casa Blanca para ratificar la Enmienda de Igualdad de Derechos, lo que irrita al personal de Jerry que se preocupa por un desafío conservador para la próxima nominación presidencial del Partido Republicano. Michelle presiona a Barack para que adopte una postura moral firme a favor del matrimonio igualitario por sus preocupaciones políticas sobre perder la reelección.",
+      "duracion": 55
+    },
+    "S01E07": {
+      "nombre": "The First Lady (Episode 7)",
+      "titulo": "nadir",
+      "foto": "https://image.tmdb.org/t/p/w500/6dUhm523zEwdPb8jvLcTTNE8x9E.jpg",
+      "sinopsis": "Después de que a la cantante de ópera afroamericana Marian Anderson se le prohibiera actuar para las Hijas de la Revolución Americana, Eleanor deja el grupo y redobla sus esfuerzos para enfrentar el racismo. La popularidad de Betty ayuda a Jerry a asegurar la nominación republicana para la reelección, pero sus crecientes problemas de adicción amenazan a la familia y su salud. Después de que las tragedias de la violencia armada golpearan tanto el escenario nacional como su propio vecindario de la infancia, Michelle se lamenta con Barack y aboga por una acción legislativa.",
+      "duracion": 51
     }
   }
 }

@@ -184,7 +184,7 @@ export function conexiones(nombre: string, todos: MovieStats[]): Conexion[] {
 }
 
 // ---------- Reina o Rey del día ----------
-// Si alguien de la Realeza está de cumpleaños, es su día. Si no, se turnan quienes tienen
+// Si alguien de la Realeza está de cumpleaños, es su día (si son varios, salen todos). Si no, se turnan quienes tienen
 // títulos en el proyecto: cada día avanza un paso fijo, así pasan todos antes de repetir.
 
 export function cumpleHoy(a: Artista, hoy: string): boolean {
@@ -201,14 +201,15 @@ export function numeroDeDia(hoy: string): number {
   return Math.floor(Date.UTC(a, m - 1, d) / 86_400_000);
 }
 
-// Quién está de turno y cuántas veces le ha tocado antes (vuelta): a cada uno le toca una vez
+// Quiénes salen hoy: todos los cumpleañeros o, si no hay, quien está de turno. También, cuántas veces le ha tocado antes (vuelta): a cada uno le toca una vez
 // cada turno.length días, así que con la vuelta sus citas se van turnando de a una.
-export function delDia<T extends Artista>(artistas: T[], hoy: string, conTitulos: (a: T) => boolean): { artista: T; vuelta: number } | null {
+export function delDia<T extends Artista>(artistas: T[], hoy: string, conTitulos: (a: T) => boolean): { artistas: T[]; vuelta: number } {
   const dia = numeroDeDia(hoy);
   const cumpleaneros = artistas.filter(x => cumpleHoy(x, hoy));
-  const turno = cumpleaneros.length ? cumpleaneros : artistas.filter(conTitulos);
-  if (!turno.length) return null;
+  if (cumpleaneros.length) return { artistas: cumpleaneros, vuelta: Number(hoy.slice(0, 4)) };   // otra cita cada año
+  const turno = artistas.filter(conTitulos);
+  if (!turno.length) return { artistas: [], vuelta: 0 };
   // Un paso que no divida al total, para que el turno no se salte a nadie.
   const paso = [7, 11, 13, 17, 19, 23].find(p => mcd(p, turno.length) === 1) ?? 1;
-  return { artista: turno[(dia * paso) % turno.length], vuelta: Math.floor(dia / turno.length) };
+  return { artistas: [turno[(dia * paso) % turno.length]], vuelta: Math.floor(dia / turno.length) };
 }

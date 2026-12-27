@@ -32,7 +32,8 @@
   "pdfs": {
     "vocabulario": [
       "Vocabularios/2027/Palabras desconocidas de The Great (S01EP1-2) (lista definitiva).pdf",
-      "Vocabularios/2027/Palabras desconocidas de The Great (S01EP3-4).docx"
+      "Vocabularios/2027/Palabras desconocidas de The Great (S01EP3-4).docx",
+      "Vocabularios/2027/Palabras desconocidas de The Great (S01EP5-7).docx"
     ],
     "dialogos": [
       "Diálogos/Diálogos Series/Dialogues from The Great to improve the vocabulary in English (Season 1).pdf"
@@ -66,6 +67,27 @@
       "foto": "https://image.tmdb.org/t/p/w500/zeg8CbHdTb13tgz3Pso5m5iO3Hr.jpg",
       "sinopsis": "Catalina intenta tomar las riendas de su reputación en la corte y de su relación con Leo, lo que la va a distraer del plan de golpe de estado. Entretanto, el influyente patriarca de la iglesia muere y deberá ser elegido uno nuevo. Orlo ve la oportunidad de influir en Pedro sobre la decisión, y Archie moverá sus hilos.",
       "duracion": 52
+    },
+    "S01E05": {
+      "nombre": "The Great (Episode 5)",
+      "titulo": "War and Vomit",
+      "foto": "https://image.tmdb.org/t/p/w500/jtnd4TUFbPoypVL8w4vp23TVb2j.jpg",
+      "sinopsis": "Mientras la guerra con Suecia continúa, Catalina y la tía Elizabeth visitan al ejército en el frente ruso. Ver a los soldados le hace recordar a Catalina su objetivo de gobernar Rusia de una forma diferente. Grigor lucha contra la relación de Pedro y Georgina y envenenará a Pedro para tratar de acabar con ella. Cuando Pedro cae enfermo, Velementov, Orlo y Marial tratan de influir los próximos pasos de Catalina hacia la toma de poder, ya que la vida de Pedro pende de un hilo.",
+      "duracion": 50
+    },
+    "S01E06": {
+      "nombre": "The Great (Episode 6)",
+      "titulo": "Parachute",
+      "foto": "https://image.tmdb.org/t/p/w500/wDQU9LMAACoWxrIKjONOcl3SBhE.jpg",
+      "sinopsis": "Después de su experiencia cercana a la muerte, Pedro ahora está abierto a las ideas progresistas de Catalina y quiere centrarse en un heredero. Orlo intenta averiguar quién envenenó a Pedro y se enfrenta a sus propios demonios.",
+      "duracion": 55
+    },
+    "S01E07": {
+      "nombre": "The Great (Episode 7)",
+      "titulo": "A Pox on Hope",
+      "foto": "https://image.tmdb.org/t/p/w500/dRhEYoQ9OvyoBtLoD7Fl6q4MyHK.jpg",
+      "sinopsis": "Catalina se siente optimista, hasta que un brote de viruela hace que Pedro vuelva a sus viejas costumbres. Mientras tanto, la relación de Leo y Catalina sufre y Georgina extraña a Pedro.",
+      "duracion": 51
     }
   }
 }

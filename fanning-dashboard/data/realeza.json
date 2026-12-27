@@ -828,5 +828,19 @@
     "tmdb": 3639583,
     "foto": "/realeza/sofia-jakobsson.jpg",
     "nacimiento": "1990-04-23"
+  },
+  {
+    "nombre": "Keira Knightley",
+    "tipo": "reina",
+    "tmdb": 116,
+    "foto": "https://image.tmdb.org/t/p/w500/bRC1B2VwV0wK3ElciFAK6QZf2wD.jpg",
+    "nacimiento": "1985-03-26"
+  },
+  {
+    "nombre": "Christopher Nolan",
+    "tipo": "rey",
+    "tmdb": 525,
+    "foto": "https://image.tmdb.org/t/p/w500/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg",
+    "nacimiento": "1970-07-30"
   }
 ]

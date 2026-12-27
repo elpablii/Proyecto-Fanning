@@ -36,4 +36,5 @@ Para agregar o quitar películas y series, ver el `README.md` de la raíz.
 | `src/app/reglas/` | Reglas del proyecto |
 | `src/components/` | Componentes de cada página y `ui/` (tarjetas, flashcards, buscador) |
 | `src/lib/formato.ts` | Formato de números (punto de miles) |
+| `src/lib/clima.ts` | El clima de la portada: se pide solo al tocar el botón, a Open-Meteo y BigDataCloud (sin clave) |
 | `src/types/manifest.ts` | Tipos de los datos de `data/manifest.json` |

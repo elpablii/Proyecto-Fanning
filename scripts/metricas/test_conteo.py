@@ -193,6 +193,20 @@ def test_leer_docx_y_srt():
         assert leer_lineas(srt_)[0] == '1'  # sin el BOM
 
 
+def test_subtitulo_sin_linea_de_tiempos():
+    # Como en GTA San Andreas Commercials: el 2 y el 3 tienen su número de orden, pero no los tiempos.
+    t = '00:00:01,000 --> 00:00:02,000'
+    lineas = ['1', t, 'Uno.', '2', 'Dos.', '3', 'Tres.', '4', t, 'Cuatro.']
+    r = contar_dialogos(lineas, con_textos=True)
+    assert r['total'] == 4
+    assert [s[3] for s in r['subtitulos']] == ['Uno.', 'Dos.', 'Tres.', 'Cuatro.']
+    assert r['subtitulos'][1][1] is None and r['subtitulos'][3][1] == 1
+    # Un número dicho en el diálogo no es un número de orden, aunque sea el que sigue.
+    assert contar_dialogos(['1', t, 'Uno.', '2', '', '2', t, 'Dos.'])['total'] == 2
+    assert contar_dialogos(['1', t, '2', 'Uno.', '3', t, 'Tres.'])['total'] == 2
+    assert contar_dialogos(['1', t, 'Uno.', '1984', '5', '2', t, 'Dos.'])['total'] == 2
+
+
 def test_tramo_de_subtitulos():
     # Un SRT con todo un juego, repartido en partes por número de subtítulo.
     import fichas as F

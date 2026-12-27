@@ -254,9 +254,9 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
                             {ev?.festivo && <ev.festivo.icono size={10} className={`absolute top-0.5 right-0.5 ${ev.festivo.clase}`} aria-hidden />}
                             {ev && ev.cumples.length > 0 && (
                               <span className="absolute -bottom-1 -right-1 flex">
-                                {ev.cumples[0].foto
-                                  ? <img src={tmdb(ev.cumples[0].foto, 'w92')} alt="" aria-hidden loading="lazy" className="w-4 h-4 rounded-full object-cover object-top border border-pink-400" />
-                                  : <Cake size={12} className="text-pink-300" aria-hidden />}
+                                {ev.cumples.map((c, j) => c.foto
+                                  ? <img key={c.nombre} src={tmdb(c.foto, 'w92')} alt="" aria-hidden loading="lazy" className={`w-4 h-4 rounded-full object-cover object-top border border-pink-400 ${j ? '-ml-1.5' : ''}`} />
+                                  : <Cake key={c.nombre} size={12} className="text-pink-300" aria-hidden />)}
                               </span>
                             )}
                           </>

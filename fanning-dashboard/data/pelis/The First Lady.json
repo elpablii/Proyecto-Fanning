@@ -3,22 +3,22 @@
   "level": "B2",
   "levelDetail": {
     "nivel": "B2",
-    "puntaje": 3.77,
+    "puntaje": 3.75,
     "senales": {
-      "vocabulario": 3.88,
+      "vocabulario": 3.89,
       "dialogos": 3.11,
-      "temas": 4.06
+      "temas": 4.05
     },
     "vocabulario": {
       "distribucion": {
-        "A1": 7.9,
-        "A2": 11.4,
-        "B1": 8.8,
-        "B2": 34.8,
-        "C1": 12.8,
-        "C2": 24.3
+        "A1": 7.1,
+        "A2": 11.8,
+        "B1": 10.6,
+        "B2": 32.5,
+        "C1": 15.3,
+        "C2": 22.7
       },
-      "densidad": 6.2
+      "densidad": 6.3
     },
     "dialogos": {
       "cobertura95": 3.2,
@@ -63,6 +63,21 @@
         "name": "cracked pot",
         "still_path": "https://image.tmdb.org/t/p/w500/jZp0LUXOkzevQJaq67gbNw5ohvH.jpg",
         "overview": "Años antes de ingresar por primera vez a la Casa Blanca, Eleanor descubre las indiscreciones maritales de Franklin, que la empujan a socializar con mujeres más independientes y políticamente activas en los salones de la ciudad de Nueva York. Mientras Jerry asciende de rango en el Congreso, una lesión obstinada en el hombro lleva a Betty a buscar la ayuda de un médico, quien le receta analgésicos adictivos. Después de que la pequeña Sasha es llevada de urgencia al hospital con meningitis, Michelle promete hacer que el inadecuado sistema de atención médica de Chicago funcione para mejorarlo desde adentro."
+      },
+      "S01E05": {
+        "name": "see saw",
+        "still_path": "https://image.tmdb.org/t/p/w500/84YpOtrZOG26ABMfwh1y3qQ4vLB.jpg",
+        "overview": "Frustrada por el mundo de los medios y la política dominado por los hombres, Eleanor organiza la primera conferencia de prensa de mujeres en la Casa Blanca y se acerca cada vez más a la periodista Lorena \"Hick\" Hickock. El anuncio público de Betty sobre su diagnóstico de cáncer de mama cambia la opinión de la Administración Ford sobre el controvertido indulto de Jerry a Nixon y convierte a Betty en una figura popular entre las mujeres estadounidenses. Después de que Barack recibe una paliza en las elecciones intermedias, Michelle lanza un nuevo programa de almuerzos escolares saludables, lo que lleva a un Congreso estancado a promulgar una nueva legislación."
+      },
+      "S01E06": {
+        "name": "shout out",
+        "still_path": "https://image.tmdb.org/t/p/w500/lmXwJTUlvgL9HYXPJucot0JEJq2.jpg",
+        "overview": "Eleanor lleva a Hick a una habitación contigua en la Casa Blanca mientras Franklin hace que el FBI vigile sus acciones. Inspirada por su creciente influencia y popularidad, Betty dirige una oficina de campaña de la Casa Blanca para ratificar la Enmienda de Igualdad de Derechos, lo que irrita al personal de Jerry que se preocupa por un desafío conservador para la próxima nominación presidencial del Partido Republicano. Michelle presiona a Barack para que adopte una postura moral firme a favor del matrimonio igualitario por sus preocupaciones políticas sobre perder la reelección."
+      },
+      "S01E07": {
+        "name": "nadir",
+        "still_path": "https://image.tmdb.org/t/p/w500/6dUhm523zEwdPb8jvLcTTNE8x9E.jpg",
+        "overview": "Después de que a la cantante de ópera afroamericana Marian Anderson se le prohibiera actuar para las Hijas de la Revolución Americana, Eleanor deja el grupo y redobla sus esfuerzos para enfrentar el racismo. La popularidad de Betty ayuda a Jerry a asegurar la nominación republicana para la reelección, pero sus crecientes problemas de adicción amenazan a la familia y su salud. Después de que las tragedias de la violencia armada golpearan tanto el escenario nacional como su propio vecindario de la infancia, Michelle se lamenta con Barack y aboga por una acción legislativa."
       }
     }
   },
@@ -1133,9 +1148,836 @@
       "count": 52,
       "dialogues": 929,
       "duration": 59
+    },
+    {
+      "code": "S01E05",
+      "name": "The First Lady (Episode 5)",
+      "level": "B2",
+      "levelDetail": {
+        "nivel": "B2",
+        "puntaje": 3.79,
+        "senales": {
+          "vocabulario": 4.01,
+          "dialogos": 3.03,
+          "temas": 4.18
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 1.8,
+            "A2": 12.3,
+            "B1": 10.5,
+            "B2": 33.3,
+            "C1": 26.3,
+            "C2": 15.8
+          },
+          "densidad": 6.3
+        },
+        "dialogos": {
+          "cobertura95": 3.13,
+          "ppm": 147.3
+        },
+        "temas": [
+          "médica y de salud"
+        ]
+      },
+      "vocabulary": [
+        {
+          "word": "No big whoop (frase no literal)",
+          "translation": "no es para tanto"
+        },
+        {
+          "word": "It's definitely a big whoop (frase no literal)",
+          "translation": "Definitivamente es para tanto"
+        },
+        {
+          "word": "In standing up and lying bold-facedly",
+          "translation": "Al defender sus ideas y mentir descaradamente"
+        },
+        {
+          "word": "shattering",
+          "translation": "devastador"
+        },
+        {
+          "word": "allegations",
+          "translation": "denuncias, alegaciones"
+        },
+        {
+          "word": "Pursuant to the pardon power conferred upon me",
+          "translation": "En virtud de la facultad de indultar que se me ha conferido"
+        },
+        {
+          "word": "his crooked deal",
+          "translation": "su negocio turbio"
+        },
+        {
+          "word": "Wiretap",
+          "translation": "escucha telefónica"
+        },
+        {
+          "word": "So you let him off!",
+          "translation": "¡Así que lo dejaste ir!"
+        },
+        {
+          "word": "Steeple",
+          "translation": "campanario"
+        },
+        {
+          "word": "Down by the welfare office",
+          "translation": "Junto a la oficina de asistencia social"
+        },
+        {
+          "word": "Candied yams",
+          "translation": "batatas confitadas"
+        },
+        {
+          "word": "Back a bill (verbo)",
+          "translation": "respaldar un proyecto de ley"
+        },
+        {
+          "word": "Allocate (verbo)",
+          "translation": "asignar"
+        },
+        {
+          "word": "There's no ethics law making veggies bribery",
+          "translation": "no haya ninguna ley de ética que considere que dar verduras es un soborno"
+        },
+        {
+          "word": "I appreciate the time you put in (frase no literal)",
+          "translation": "valoro mucho el tiempo que le dedicas"
+        },
+        {
+          "word": "Swag bags",
+          "translation": "bolsas de regalos"
+        },
+        {
+          "word": "Government overreach",
+          "translation": "intromisión excesiva del gobierno"
+        },
+        {
+          "word": "Nanny state",
+          "translation": "estado paternalista"
+        },
+        {
+          "word": "Swap out",
+          "translation": "cambiar"
+        },
+        {
+          "word": "The wrong takeaway",
+          "translation": "la conclusión errónea"
+        },
+        {
+          "word": "Puff piece (no literal)",
+          "translation": "artículo adulador"
+        },
+        {
+          "word": "Dismiss (verbo)",
+          "translation": "menospreciar"
+        },
+        {
+          "word": "widespread appeal",
+          "translation": "gran popularidad"
+        },
+        {
+          "word": "Stay in the background (verbo no literal)",
+          "translation": "mantenerse en segundo plano"
+        },
+        {
+          "word": "I know ten female reporters who've been let go now",
+          "translation": "conozco a diez reporteras a las que han despedido ahora"
+        },
+        {
+          "word": "I'm afraid you'll be sorely dissappointed (forma parcialmente no literal)",
+          "translation": "Me temo que te vas a llevar una gran decepción"
+        },
+        {
+          "word": "I'm a bit unseasoned for politics (frase no literal)",
+          "translation": "No tengo mucha experiencia en política"
+        },
+        {
+          "word": "Hack (adjetivo en términos no informáticos)",
+          "translation": "mediocre"
+        },
+        {
+          "word": "to discuss dusting",
+          "translation": "para hablar sobre cómo quitar el polvo"
+        },
+        {
+          "word": "Be screened (verbo no literal)",
+          "translation": "hacerse un examen de detección (de cáncer)"
+        },
+        {
+          "word": "Double check (verbo)",
+          "translation": "revisar/verificar de nuevo"
+        },
+        {
+          "word": "Spread (sustantivo)",
+          "translation": "extensión, envergadura"
+        },
+        {
+          "word": "I went in for a routine procedure",
+          "translation": "Fui a que me hicieran un procedimiento de rutina"
+        },
+        {
+          "word": "Everything came back clean (parcialmente no literal)",
+          "translation": "todo salió bien"
+        },
+        {
+          "word": "Finessing (sustantivo)",
+          "translation": "sutileza"
+        },
+        {
+          "word": "Send the release out wide",
+          "translation": "difunde el comunicado ampliamente"
+        },
+        {
+          "word": "Finesse (verbo)",
+          "translation": "hacer las cosas a su manera"
+        },
+        {
+          "word": "Loosen up",
+          "translation": "relajarse"
+        },
+        {
+          "word": "Powershift",
+          "translation": "cambio de poder"
+        },
+        {
+          "word": "Landmass",
+          "translation": "territorio"
+        },
+        {
+          "word": "Turnaround",
+          "translation": "cambio radical"
+        },
+        {
+          "word": "They let the GOP spin health care into socialism and death panels",
+          "translation": "dejaron que el Partido Republicano presentara el tema de la atención médica como si fuera socialismo y “comités de la muerte”"
+        },
+        {
+          "word": "Poke around",
+          "translation": "echar un vistazo"
+        },
+        {
+          "word": "Send word (verbo no literal)",
+          "translation": "dar a conocer, dar aviso"
+        },
+        {
+          "word": "I'm getting dunked on by conservative extremists (parcialmente no literal)",
+          "translation": "Los extremistas conservadores me están dando una paliza"
+        },
+        {
+          "word": "I'll just lay here",
+          "translation": "me voy a quedar aquí acostado/recostado"
+        },
+        {
+          "word": "Seems kinda fitting",
+          "translation": "parece bastante apropiado"
+        },
+        {
+          "word": "I cleared my schedule as much as possible (parcialmente no literal)",
+          "translation": "Despejé mi agenda tanto como pude"
+        },
+        {
+          "word": "Six-fold (no literal)",
+          "translation": "seis veces"
+        },
+        {
+          "word": "The entire roster (en deportes)",
+          "translation": "toda la plantilla"
+        },
+        {
+          "word": "When do you anticipate regaining your strength? (pregunta en forma parcialmente no literal)",
+          "translation": "¿Cuándo crees que recuperarás tus fuerzas?"
+        },
+        {
+          "word": "Go long (expresión)",
+          "translation": "habla más despacio"
+        },
+        {
+          "word": "The yeas are 258, the nays are 156",
+          "translation": "Hay 258 votos a favor y 156 en contra"
+        },
+        {
+          "word": "Jump on board (verbo no literal)",
+          "translation": "sumarse a la iniciativa"
+        },
+        {
+          "word": "Fucking grandstanding bastards",
+          "translation": "Malditos cabrones que solo buscan llamar la atención"
+        },
+        {
+          "word": "And get this important issue up-front and center",
+          "translation": "y poner este tema tan importante en primer plano"
+        }
+      ],
+      "count": 57,
+      "dialogues": 908,
+      "duration": 54
+    },
+    {
+      "code": "S01E06",
+      "name": "The First Lady (Episode 6)",
+      "level": "B2",
+      "levelDetail": {
+        "nivel": "B2",
+        "puntaje": 3.73,
+        "senales": {
+          "vocabulario": 3.96,
+          "dialogos": 3.0,
+          "temas": 4.02
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 4.6,
+            "A2": 10.8,
+            "B1": 20.0,
+            "B2": 30.8,
+            "C1": 10.8,
+            "C2": 23.1
+          },
+          "densidad": 7.2
+        },
+        "dialogos": {
+          "cobertura95": 3.05,
+          "ppm": 151.3
+        },
+        "temas": []
+      },
+      "vocabulary": [
+        {
+          "word": "Steeple",
+          "translation": "campanario"
+        },
+        {
+          "word": "Down by the welfare office",
+          "translation": "Junto a la oficina de asistencia social"
+        },
+        {
+          "word": "Repeal (verbo en derecho)",
+          "translation": "derogar"
+        },
+        {
+          "word": "Tell him to lead!",
+          "translation": "¡Dile que tome la iniciativa!"
+        },
+        {
+          "word": "Gate-crash (verbo)",
+          "translation": "colarse en un evento"
+        },
+        {
+          "word": "Strike down a law (verbo)",
+          "translation": "derogar una ley"
+        },
+        {
+          "word": "Tear apart",
+          "translation": "destruir, destrozar"
+        },
+        {
+          "word": "It's not as simple as you're making it out (parcialmente no literal)",
+          "translation": "no es tan sencillo como lo pintas"
+        },
+        {
+          "word": "Put (something) off",
+          "translation": "posponer"
+        },
+        {
+          "word": "Cerulean blue",
+          "translation": "azul cerúleo"
+        },
+        {
+          "word": "inane",
+          "translation": "sin sentido, absurda"
+        },
+        {
+          "word": "Furnishing",
+          "translation": "mobiliario, muebles"
+        },
+        {
+          "word": "For out-of-work farmers",
+          "translation": "Para los agricultores desempleados"
+        },
+        {
+          "word": "plum",
+          "translation": "ciruela"
+        },
+        {
+          "word": "A paint swatch",
+          "translation": "una muestra de pintura"
+        },
+        {
+          "word": "Etruscan",
+          "translation": "etrusco"
+        },
+        {
+          "word": "It hasn't been seared into our brains (frase no literal)",
+          "translation": "No se nos ha quedado grabado en la mente"
+        },
+        {
+          "word": "candor",
+          "translation": "franqueza"
+        },
+        {
+          "word": "Salve",
+          "translation": "bálsamo"
+        },
+        {
+          "word": "Do you know where the president stands on the issue?",
+          "translation": "¿Sabes cuál es la postura del presidente sobre este tema?"
+        },
+        {
+          "word": "but I know where I stand (parcialmente no literal)",
+          "translation": "pero sé cuál es mi postura"
+        },
+        {
+          "word": "Male tradition was crushed in one fell swoop",
+          "translation": "La tradición masculina quedó destrozada de un solo golpe"
+        },
+        {
+          "word": "Equal rights",
+          "translation": "igualdad de derechos"
+        },
+        {
+          "word": "Congress voted it in (frase no literal)",
+          "translation": "el Congreso lo aprobó"
+        },
+        {
+          "word": "Plucky",
+          "translation": "valiente"
+        },
+        {
+          "word": "Telethon (no alusivo a la Teletón)",
+          "translation": "telemaratón"
+        },
+        {
+          "word": "And who gives a fig now?",
+          "translation": "¿Y a quién le importa un comino eso ahora?"
+        },
+        {
+          "word": "Everything the party stands for",
+          "translation": "todo lo que representa el partido"
+        },
+        {
+          "word": "By tape recording",
+          "translation": "grabando una cinta"
+        },
+        {
+          "word": "Reportedly (aparte de según los informes)",
+          "translation": "al parecer"
+        },
+        {
+          "word": "He tracked her down within the hour",
+          "translation": "la localizó en menos de una hora"
+        },
+        {
+          "word": "We picked up rumblings (frase no literal)",
+          "translation": "Nos llegaron rumores"
+        },
+        {
+          "word": "I feel pissed and trapped",
+          "translation": "me siento enojada y atrapada"
+        },
+        {
+          "word": "I'll be kept safe",
+          "translation": "estaré a salvo"
+        },
+        {
+          "word": "I'm not sure he'll be up for it (parcialmente no literal)",
+          "translation": "No estoy seguro de que esté dispuesto a hacerlo"
+        },
+        {
+          "word": "Trustees",
+          "translation": "fidelcomisarios"
+        },
+        {
+          "word": "They're taking it out on you (frase no literal)",
+          "translation": "se están desquitando contigo"
+        },
+        {
+          "word": "Come to understand (verbo)",
+          "translation": "llegar a comprender"
+        },
+        {
+          "word": "I'm gonna walk this back (frase no literal)",
+          "translation": "Voy a retractarme de lo que dije"
+        },
+        {
+          "word": "Coven",
+          "translation": "aquelarre"
+        },
+        {
+          "word": "Bash (verbo)",
+          "translation": "criticar"
+        },
+        {
+          "word": "He's feeling up a run against you",
+          "translation": "está buscando una oportunidad para enfrentarse a ti"
+        },
+        {
+          "word": "When you pit me against my wife",
+          "translation": "Cuando me pones en contra de mi esposa"
+        },
+        {
+          "word": "No one runs against an incumbent from their own party",
+          "translation": "Nadie se postula contra un candidato que ya ocupa el cargo y pertenece a su mismo partido"
+        },
+        {
+          "word": "Those callers of yours",
+          "translation": "esos que te llaman"
+        },
+        {
+          "word": "It's just having it shouted from our doorstep",
+          "translation": "Es como si nos lo gritaran desde la puerta de nuestra casa"
+        },
+        {
+          "word": "Aide-de-camp (en francés)",
+          "translation": "ayudante de campo"
+        },
+        {
+          "word": "Your assistant editrix duties",
+          "translation": "tus funciones como editora adjunta"
+        },
+        {
+          "word": "Get a feel for things (verbo no literal)",
+          "translation": "hacerse una idea de cómo son las cosas"
+        },
+        {
+          "word": "Knocked off a liquor store?",
+          "translation": "¿Robó una licorería?"
+        },
+        {
+          "word": "I haven't the foggiest (frase no literal)",
+          "translation": "no tengo la más mínima idea"
+        },
+        {
+          "word": "Rush someone (verbo en urgencias médicas)",
+          "translation": "llevar de urgencia"
+        },
+        {
+          "word": "Give out (verbo frasal no literal)",
+          "translation": "dejar de funcionar"
+        },
+        {
+          "word": "There's just a lot going on right now (frase no literal)",
+          "translation": "Es que ahora mismo están pasando muchas cosas"
+        },
+        {
+          "word": "Discontent",
+          "translation": "descontento"
+        },
+        {
+          "word": "Sportscaster",
+          "translation": "comentarista deportivo"
+        },
+        {
+          "word": "Footage",
+          "translation": "material de video, metraje, imágenes"
+        },
+        {
+          "word": "It's a real letdown on us",
+          "translation": "Es una verdadera decepción para nosotros"
+        },
+        {
+          "word": "Dig in (expresión)",
+          "translation": "coman"
+        },
+        {
+          "word": "And I will turn a blind eye",
+          "translation": "y haré como si no viera nada"
+        },
+        {
+          "word": "Bump into",
+          "translation": "chocar con"
+        },
+        {
+          "word": "Remarks",
+          "translation": "comentarios"
+        },
+        {
+          "word": "One of the hot-button issues",
+          "translation": "Uno de los temas más polémicos"
+        },
+        {
+          "word": "It wouldn't dawn on them",
+          "translation": "ni se les ocurriría"
+        },
+        {
+          "word": "Demonstrators",
+          "translation": "manifestantes"
+        }
+      ],
+      "count": 65,
+      "dialogues": 906,
+      "duration": 55
+    },
+    {
+      "code": "S01E07",
+      "name": "The First Lady (Episode 7)",
+      "level": "B1-B2",
+      "levelDetail": {
+        "nivel": "B1-B2",
+        "puntaje": 3.65,
+        "senales": {
+          "vocabulario": 3.76,
+          "dialogos": 3.2,
+          "temas": 3.93
+        },
+        "vocabulario": {
+          "distribucion": {
+            "A1": 12.2,
+            "A2": 14.0,
+            "B1": 7.0,
+            "B2": 25.0,
+            "C1": 19.2,
+            "C2": 22.7
+          },
+          "densidad": 6.3
+        },
+        "dialogos": {
+          "cobertura95": 3.37,
+          "ppm": 141.5
+        },
+        "temas": []
+      },
+      "vocabulary": [
+        {
+          "word": "Bearing gifts we travel afar",
+          "translation": "Llevamos regalos y viajamos a lugares lejanos"
+        },
+        {
+          "word": "She shouted it right from the mountaintops (parcialmente no literal)",
+          "translation": "Lo gritó a los cuatro vientos"
+        },
+        {
+          "word": "Flock (verbo)",
+          "translation": "unirse"
+        },
+        {
+          "word": "Camp (forma no literal)",
+          "translation": "bando"
+        },
+        {
+          "word": "Maybe fine-tune her message",
+          "translation": "quizás debería ajustar su mensaje"
+        },
+        {
+          "word": "What's the harm?",
+          "translation": "¿Qué hay de malo en eso?"
+        },
+        {
+          "word": "Scapegoat",
+          "translation": "chivo expiatorio"
+        },
+        {
+          "word": "Strategize (verbo)",
+          "translation": "elaborar estrategias"
+        },
+        {
+          "word": "Bottom line (no literal)",
+          "translation": "en resumen"
+        },
+        {
+          "word": "Shore up the middle (verbo)",
+          "translation": "reforzar el centro"
+        },
+        {
+          "word": "Steeple",
+          "translation": "campanario"
+        },
+        {
+          "word": "Down by the welfare office",
+          "translation": "Junto a la oficina de asistencia social"
+        },
+        {
+          "word": "Bell tolling (acotación)",
+          "translation": "repique de campanas"
+        },
+        {
+          "word": "How is she holding up?",
+          "translation": "¿Cómo la está llevando?"
+        },
+        {
+          "word": "Business dealings",
+          "translation": "negocios"
+        },
+        {
+          "word": "While she's picking up the pieces of her own?",
+          "translation": "¿Mientras ella se recupera de lo suyo?"
+        },
+        {
+          "word": "Back off",
+          "translation": "retirarse"
+        },
+        {
+          "word": "Shoulder (verbo)",
+          "translation": "asumir, cargar, sobrellevar"
+        },
+        {
+          "word": "What a load of crap",
+          "translation": "qué montón de tonterías"
+        },
+        {
+          "word": "Schedule-wise",
+          "translation": "en cuanto al horario"
+        },
+        {
+          "word": "quite as spirited as",
+          "translation": "tan animado como"
+        },
+        {
+          "word": "Underlying an awful lot of tension",
+          "translation": "Hay muchísima tensión subyacente"
+        },
+        {
+          "word": "Cast 20 votes",
+          "translation": "emitir 20 votos"
+        },
+        {
+          "word": "Bigotry",
+          "translation": "intolerancia, fanatismo"
+        },
+        {
+          "word": "into their bylaws",
+          "translation": "en sus estatutos"
+        },
+        {
+          "word": "who could bring her political ascent to a grinding halt",
+          "translation": "quien podría frenar en seco su ascenso político"
+        },
+        {
+          "word": "My confident",
+          "translation": "mi confidente"
+        },
+        {
+          "word": "fling open out onto",
+          "translation": "abren de par en par hacia"
+        },
+        {
+          "word": "A group of tottering old ladies",
+          "translation": "Un grupo de ancianas que caminan con dificultad"
+        },
+        {
+          "word": "compelled the gracious First Lady",
+          "translation": "obligó a la amable Primera Dama"
+        },
+        {
+          "word": "for their national rudeness",
+          "translation": "por la falta de educación de su pueblo"
+        },
+        {
+          "word": "Entrenched",
+          "translation": "arraigado"
+        },
+        {
+          "word": "I hear the car wheels rumblin’",
+          "translation": "oigo el ruido de las ruedas del auto"
+        },
+        {
+          "word": "And rolling thro' the land (no literal)",
+          "translation": "y como recorren el país"
+        },
+        {
+          "word": "She's coming' round the curve",
+          "translation": "ya viene por la curva"
+        },
+        {
+          "word": "She's loosened all",
+          "translation": "ya se ha soltado/aflojado todo"
+        },
+        {
+          "word": "She was barred from",
+          "translation": "se le prohibió"
+        },
+        {
+          "word": "but First Lady, lobbied for her to sing",
+          "translation": "pero la Primera Dama presionó para que ella cantara"
+        },
+        {
+          "word": "I’m down (expresión)",
+          "translation": "estoy de acuerdo"
+        },
+        {
+          "word": "I will loop in Melanie (frase no literal)",
+          "translation": "le diré a Melanie"
+        },
+        {
+          "word": "Outdoorsy but still fly (frase no literal)",
+          "translation": "Algo para hacer al aire libre, pero que se vea bien"
+        },
+        {
+          "word": "That's all in caps",
+          "translation": "todo está en mayúsculas"
+        },
+        {
+          "word": "A stray bullet",
+          "translation": "una bala perdida"
+        },
+        {
+          "word": "A drum majorette (traducción aproximada)",
+          "translation": "una majorette de la banda"
+        },
+        {
+          "word": "Tie (something) into",
+          "translation": "relacionar con"
+        },
+        {
+          "word": "Come off as political (no literal)",
+          "translation": "interpretar como algo político"
+        },
+        {
+          "word": "Twinkle",
+          "translation": "brillo, destello"
+        },
+        {
+          "word": "That saved a wretch",
+          "translation": "eso salvó a un desdichado"
+        },
+        {
+          "word": "And bawling my eyes out",
+          "translation": "y llorando a mares"
+        },
+        {
+          "word": "They flew hard, they studied hard and they made the grade",
+          "translation": "Se esforzaron mucho, estudiaron mucho y lograron pasar el curso"
+        },
+        {
+          "word": "Invigorating",
+          "translation": "estimulante"
+        },
+        {
+          "word": "From shining a light on every ugly little nook and cranny of segregation",
+          "translation": "de sacar a la luz cada rincón y cada grieta de la segregación"
+        },
+        {
+          "word": "There's no looking forward",
+          "translation": "no hay nada que esperar"
+        },
+        {
+          "word": "Bypass (verbo)",
+          "translation": "eludir, pasar por alto"
+        },
+        {
+          "word": "We're down to",
+          "translation": "ya sólo nos quedan"
+        },
+        {
+          "word": "Tipple",
+          "translation": "trago"
+        },
+        {
+          "word": "Campaign trail",
+          "translation": "campaña electoral"
+        },
+        {
+          "word": "Being ladylike doesn't require silence (forma no literal)",
+          "translation": "Ser una dama no significa tener que callarse"
+        }
+      ],
+      "count": 58,
+      "dialogues": 927,
+      "duration": 51
     }
   ],
-  "count": 230,
-  "dialogues": 3720,
-  "duration": 228
+  "count": 410,
+  "dialogues": 6461,
+  "duration": 388
 }

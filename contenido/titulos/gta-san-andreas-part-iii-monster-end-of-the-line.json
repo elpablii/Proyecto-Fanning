@@ -1,0 +1,32 @@
+{
+  "titulo": "GTA San Andreas Part III (Monster - End of the Line)",
+  "tipo": "pelicula",
+  "clasificacion": "+18",
+  "tmdb": null,
+  "analisis": "El inglés más variado del juego: jerga británica muy vulgar de Maccer y Kent Paul ('wanker', 'geezer', 'stone me bloody crows'), lenguaje militar de Toreno ('drop zone', 'commandeer'), casinos y atracos en Las Venturas ('pull a heist', 'swipe card') y el slang de barrio al volver a Los Santos ('basehead', 'busta').",
+  "sinopsis": "CJ queda a las órdenes de Mike Toreno, un agente del gobierno que lo usa en misiones clandestinas a cambio de la libertad de Sweet. En el desierto aprende a pilotar y en Las Venturas ayuda a Woozie a levantar su casino y a preparar un gran atraco contra la mafia. De vuelta en Los Santos, con la ciudad en plena revuelta por el juicio a Tenpenny, recupera Grove Street y va por quienes traicionaron a su familia: Big Smoke y la policía corrupta.",
+  "poster": "/posters/gta-san-andreas.jpg",
+  "fondo": "/posters/gta-san-andreas/los-santos.jpg",
+  "fotos": [
+    "/posters/gta-san-andreas/los-santos.jpg",
+    "/posters/gta-san-andreas/tiroteo.jpg",
+    "/posters/gta-san-andreas/cj-corriendo.jpg",
+    "/posters/gta-san-andreas/centro.jpg",
+    "/posters/gta-san-andreas/barrio.jpg",
+    "/posters/gta-san-andreas/muelle.jpg"
+  ],
+  "pdfs": {
+    "vocabulario": [
+      "Vocabularios/2027/Palabras desconocidas de GTA San Andreas Dialogues (Part III_ Monster - End of the Line).docx"
+    ],
+    "dialogos": [
+      {
+        "ruta": "Diálogos/Diálogos pelis 2027/Grand Theft Auto San Andreas Definitive Edition 100% Longplay Walkthrough with Subtitles (1440p) [English] [DownloadYoutubeSubtitles.com].srt",
+        "subtitulos": [
+          2489,
+          3990
+        ]
+      }
+    ]
+  }
+}

@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Album, BookA, BookOpen, Calendar, CalendarHeart, Clapperboard, Crown, Gauge, Heart, Search } from 'lucide-react';
 import { tmdb } from '@/lib/tmdb';
 import { hrefArtista } from '@/lib/realeza';
+import ClimaActual from '@/components/portada/ClimaActual';
 import RelojActual from '@/components/portada/RelojActual';
 
 // Tres filas de pósters que desfilan despacio detrás del título (quietas con "reducir movimiento").
@@ -34,7 +35,10 @@ export default function HeroPortada({ posters, onBuscar }: { posters: string[]; 
       <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(168,85,247,0.25),transparent_55%),radial-gradient(ellipse_at_bottom_right,rgba(236,72,153,0.18),transparent_50%)]" />
 
       <div className="relative px-5 py-8 sm:px-8 sm:py-12 md:px-12 md:py-16">
-        <RelojActual className="mb-6 lg:mb-0 lg:absolute lg:top-8 lg:right-8" />
+        <div className="mb-6 flex flex-wrap items-stretch gap-3 lg:mb-0 lg:absolute lg:top-8 lg:right-8 lg:w-60 lg:flex-col">
+          <RelojActual />
+          <ClimaActual />
+        </div>
         <p className="text-[11px] sm:text-xs uppercase tracking-[0.3em] font-semibold text-purple-300/90">
           Aprendiendo inglés con series y películas interesantes · desde 2023
         </p>
