@@ -52,7 +52,7 @@ function Retrato({ h, lado }: { h: Hermana; lado: 0 | 1 }) {
           <span className="absolute inset-0 holo-real opacity-30 group-hover:opacity-70 transition-opacity duration-500" />
         </span>
       </Link>
-      <Link href={hrefArtista(a.nombre)} className={`mt-5 font-real text-2xl sm:text-3xl font-bold bg-linear-to-r ${TONO[lado].degradado} bg-clip-text text-transparent hover:opacity-80`}>
+      <Link href={hrefArtista(a.nombre)} className={`mt-5 text-2xl sm:text-3xl font-bold bg-linear-to-r ${TONO[lado].degradado} bg-clip-text text-transparent hover:opacity-80`}>
         {a.nombre}
       </Link>
     </div>
@@ -120,7 +120,7 @@ export default function CasaFanningClient({ hermanas, juntas, yaJuntas, hoy }: {
   const primera = hermanas.map(h => h.stats.titulos.find(t => t.tandas.length)?.tandas[0] ?? null);
 
   return (
-    <div className="min-h-screen text-gray-100 font-real overflow-x-hidden">
+    <div className="min-h-screen text-gray-100 overflow-x-hidden">
       <FondoAnimado paleta="fanning" fuerza={20} />
       <Particulas />
 
@@ -137,7 +137,7 @@ export default function CasaFanningClient({ hermanas, juntas, yaJuntas, hoy }: {
           <p className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-black/30 px-3 py-1 text-xs uppercase tracking-[0.25em] font-semibold text-pink-300">
             <Heart size={14} fill="currentColor" aria-hidden />{tr(' Amores Platónicos')}
           </p>
-          <h1 className="mt-4 font-real text-5xl md:text-7xl font-bold bg-linear-to-r from-pink-200 via-rose-300 to-violet-300 bg-clip-text text-transparent brillo-titulo pb-1">
+          <h1 className="mt-4 text-5xl md:text-7xl font-bold bg-linear-to-r from-pink-200 via-rose-300 to-violet-300 bg-clip-text text-transparent brillo-titulo pb-1">
             {tr('La Casa Fanning')}
           </h1>
           <p className="text-gray-300 mt-4 max-w-2xl mx-auto md:text-lg">
@@ -212,7 +212,7 @@ export default function CasaFanningClient({ hermanas, juntas, yaJuntas, hoy }: {
             <span className="hidden md:inline">{tr(' Dakota a la izquierda, Elle a la derecha.')}</span>
             <span className="md:hidden">{tr(' Cada rama dice de cuál de las dos es.')}</span>
           </p>
-          <div className="hidden md:grid grid-cols-[1fr_3rem_1fr] mb-4 text-center font-real text-xl font-bold">
+          <div className="hidden md:grid grid-cols-[1fr_3rem_1fr] mb-4 text-center text-xl font-bold">
             <span className={TONO[0].texto}>Dakota</span><span /><span className={TONO[1].texto}>Elle</span>
           </div>
           <ol className="relative space-y-3">

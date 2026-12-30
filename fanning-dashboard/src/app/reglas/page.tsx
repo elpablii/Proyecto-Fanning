@@ -322,7 +322,7 @@ export default function ReglasPage() {
                 <ul className="text-sm space-y-1">
                   {d.ciclos.map(c => (
                     <li key={c.anio} className="flex gap-2">
-                      <span className="font-mono text-purple-300">{c.anio}</span>
+                      <span className="text-purple-300">{c.anio}</span>
                       <span className="text-gray-300"><T>{c.nombre}</T></span>
                       <span className="text-gray-600 ml-auto shrink-0"><T>{miles(c.tandas)}</T><T>{' tandas'}</T></span>
                     </li>
@@ -487,7 +487,7 @@ export default function ReglasPage() {
           <Capitulo id="comprension" numero="IV" titulo="Métrica de Comprensión" icono={Calculator} color="emerald"
             intro={<><T>{'El éxito de cada tanda se mide con un criterio estricto: '}</T><strong className="text-gray-200"><T>una sola palabra desconocida invalida la línea de diálogo completa</T></strong>.</>}>
             <article className="rounded-2xl border border-emerald-500/20 bg-emerald-500/5 p-5 sm:p-6 space-y-5">
-              <div className="bg-black/50 border border-emerald-500/30 p-4 sm:p-6 rounded-xl text-center font-mono text-emerald-300 text-sm sm:text-base">
+              <div className="bg-black/50 border border-emerald-500/30 p-4 sm:p-6 rounded-xl text-center text-emerald-300 text-sm sm:text-base">
                 <T>% Comprensión = (Líneas totales − Líneas no entendidas) ÷ Líneas totales × 100</T>
               </div>
               <p className="text-sm text-gray-300 leading-relaxed">
@@ -520,7 +520,7 @@ export default function ReglasPage() {
                 <p className="text-sm text-gray-400 leading-relaxed">
                   <T>{'Una línea es '}</T><strong className="text-gray-200"><T>un subtítulo</T></strong><T>, aunque ocupe dos renglones. Cuenta si tiene al menos una letra o un número; las acotaciones de sonido también cuentan.</T>
                 </p>
-                <ul className="font-mono text-xs space-y-1.5 bg-black/40 rounded-xl p-4">
+                <ul className="text-xs space-y-1.5 bg-black/40 rounded-xl p-4">
                   {[
                     ['I told you we were late.', true],
                     ['[heavy breathing]', true],
@@ -543,7 +543,7 @@ export default function ReglasPage() {
                 <p className="text-sm text-gray-400 leading-relaxed">
                   <T>{'Cada entrada del vocabulario vale '}</T><strong className="text-gray-200">1</strong><T>, sea una palabra o una frase larga. Una repetida con el mismo sentido cuenta una sola vez; con otro sentido, cuenta de nuevo.</T>
                 </p>
-                <ul className="font-mono text-xs space-y-1.5 bg-black/40 rounded-xl p-4">
+                <ul className="text-xs space-y-1.5 bg-black/40 rounded-xl p-4">
                   {[
                     ['Plaster: yeso', '+1'],
                     ['Can I crash here? (no literal): ¿Puedo pasar la noche aquí?', '+1'],
@@ -607,7 +607,7 @@ export default function ReglasPage() {
                     <div key={n.nivel} className="flex flex-col items-center justify-end h-full gap-1">
                       <span className="text-xs text-gray-400">{n.cantidad}</span>
                       <div className="w-full rounded-t bg-linear-to-t from-purple-600/60 to-purple-400/80" style={{ height: `${(n.cantidad / maxNivel) * 70}%`, minHeight: n.cantidad ? 4 : 0 }} />
-                      <span className="text-xs font-mono text-gray-300">{n.nivel}</span>
+                      <span className="text-xs text-gray-300">{n.nivel}</span>
                     </div>
                   ))}
                 </div>

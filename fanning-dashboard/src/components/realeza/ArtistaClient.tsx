@@ -130,7 +130,7 @@ export default function ArtistaClient({
   const fichaCita = cita && stats.titulos.find(x => x.title === cita.titulo);
 
   return (
-    <div className="min-h-screen bg-gray-950 text-gray-100 font-real relative overflow-x-hidden pb-20">
+    <div className="min-h-screen bg-gray-950 text-gray-100 relative overflow-x-hidden pb-20">
       {/* Fondo: su foto difuminada y la aurora de su grupo */}
       <div aria-hidden className="fixed inset-0 pointer-events-none">
         {artista.foto && (
@@ -163,7 +163,7 @@ export default function ArtistaClient({
             <p className={`inline-flex items-center gap-2 rounded-full border border-white/10 bg-black/40 backdrop-blur-sm px-3 py-1 text-xs uppercase tracking-[0.25em] font-semibold ${acento.texto}`}>
               <Icono size={14} fill={grupo === 'platonicos' ? 'currentColor' : 'none'} aria-hidden /> {NOMBRE_RANGO[grupo]}
             </p>
-            <h1 className={`mt-4 font-real text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.05] bg-linear-to-r ${acento.titulo} bg-clip-text text-transparent drop-shadow-lg brillo-titulo`}>
+            <h1 className={`mt-4 text-5xl sm:text-6xl lg:text-7xl font-bold leading-[1.05] bg-linear-to-r ${acento.titulo} bg-clip-text text-transparent drop-shadow-lg brillo-titulo`}>
               {artista.nombre}
             </h1>
             <Cumpleanos artista={artista} hoy={hoyNavegador} className="justify-center md:justify-start mt-4 text-sm" />

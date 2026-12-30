@@ -37,12 +37,12 @@ Otros pesos:
 
 ## Fase 1. Arreglos rápidos ✅
 
-1. **Fuentes** (`src/app/layout.tsx`): `preload: false` en Outfit y Geist Mono. Quattrocento Sans, la general, sigue precargada. Revisar que los títulos de la Realeza no salten al cargar.
+1. **Fuentes** (`src/app/layout.tsx`): desde el 30/12/2026 toda la página usa solo Outfit, que se precarga. Se quitaron Quattrocento Sans y Geist Mono.
 2. **Conexión a TMDB** (`src/app/layout.tsx`): `preconnect` a `https://image.tmdb.org`, para que los primeros pósters lleguen antes.
 3. **Ventanas que se abren con un clic**: `SearchModal` y `FlashcardViewer` se cargan con `next/dynamic` al abrirlas. `ImageLightbox` quedó igual: son 24 líneas y no compensa otra descarga.
 4. **Fotos propias**: `python fanning.py fotos` genera versiones WebP de 342 y 1280 px, y `actualizar` lo corre solo.
 
-**Listo cuando:** solo se precargan los archivos de Quattrocento Sans y ninguna foto propia pasa de 100 KB en una tarjeta.
+**Listo cuando:** solo se precarga Outfit y ninguna foto propia pasa de 100 KB en una tarjeta.
 
 ## Fase 2. Menos HTML por página (la de mayor efecto) ✅
 

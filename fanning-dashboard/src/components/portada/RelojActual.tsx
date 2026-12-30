@@ -32,7 +32,7 @@ export default function RelojActual({ className = '' }: { className?: string }) 
     <div className={`relative inline-flex items-center gap-3 rounded-2xl border border-white/10 bg-gray-950/85 px-4 py-2.5 shadow-lg resplandor-latiendo ${className}`}>
       <Clock size={18} className="text-purple-300 shrink-0" aria-hidden />
       <div className="flex flex-col leading-tight min-w-44">
-        <time dateTime={momento?.toISOString()} className="font-mono text-xl font-bold tabular-nums text-gray-100">
+        <time dateTime={momento?.toISOString()} className="text-xl font-bold tabular-nums text-gray-100">
           {momento ? horas.format(momento) : '--:--:--'}
         </time>
         <span className="text-xs text-gray-400 first-letter:uppercase">{fecha || ' '}</span>

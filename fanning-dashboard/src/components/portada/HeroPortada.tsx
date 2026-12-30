@@ -86,7 +86,7 @@ export default function HeroPortada({ posters, onBuscar }: { posters: string[]; 
           </Link>
           <button onClick={onBuscar} title={tr("Buscar (Ctrl + K)")} className={`${BOTON} bg-white/5 hover:bg-white/10 text-gray-200 border-white/10`}>
             <Search size={16} />{tr(' Buscar')}
-            <kbd className="hidden md:inline text-[10px] text-gray-400 border border-white/15 rounded px-1.5 py-0.5 font-mono">Ctrl K</kbd>
+            <kbd className="hidden md:inline text-[10px] text-gray-400 border border-white/15 rounded px-1.5 py-0.5">Ctrl K</kbd>
           </button>
         </nav>
       </div>

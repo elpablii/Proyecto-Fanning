@@ -1,29 +1,15 @@
 import type { Metadata } from "next";
-import { Outfit, Geist_Mono, Quattrocento_Sans } from "next/font/google";
+import { Outfit } from "next/font/google";
 import "./globals.css";
 import Preferencias from "@/components/ui/Preferencias";
 import ProveedorIdioma from "@/components/ui/ProveedorIdioma";
 import TemaSelector from "@/components/ui/TemaSelector";
 import { SCRIPT_TEMA } from "@/lib/tema";
 
-// Solo para la Realeza: clase font-real (ver globals.css).
+// La letra de toda la página (ver globals.css).
 const outfit = Outfit({
   variable: "--font-outfit",
   subsets: ["latin"],
-  preload: false,
-});
-
-// Letra general de la página (font-sans): sin remates, de proporciones clásicas.
-const quattrocento = Quattrocento_Sans({
-  variable: "--font-quattrocento",
-  subsets: ["latin"],
-  weight: ["400", "700"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -40,7 +26,7 @@ export default function RootLayout({
     // data-tema lo pone el script antes de pintar (ver TemaSelector) y lang cambia con el idioma, por eso no coincide con el build.
     <html
       lang="es"
-      className={`${outfit.variable} ${geistMono.variable} ${quattrocento.variable} h-full antialiased`}
+      className={`${outfit.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <head>

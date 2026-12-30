@@ -92,7 +92,7 @@ function Tarjeta({ elegido, vuelta, hoy, varios }: { elegido: CandidatoDelDia; v
             {cumple ? <Cake size={14} aria-hidden /> : <Icono size={14} fill={grupo === 'platonicos' ? 'currentColor' : 'none'} aria-hidden />}
             {cumple ? trp`${titular} · ¡De cumpleaños!` : titular}
           </p>
-          <h2 className={`mt-1 font-real text-3xl sm:text-4xl ${varios ? '' : 'md:text-5xl'} font-bold leading-tight bg-linear-to-r ${estilo.nombre} bg-clip-text text-transparent truncate pb-1 brillo-titulo`}>
+          <h2 className={`mt-1 text-3xl sm:text-4xl ${varios ? '' : 'md:text-5xl'} font-bold leading-tight bg-linear-to-r ${estilo.nombre} bg-clip-text text-transparent truncate pb-1 brillo-titulo`}>
             {elegido.nombre}
           </h2>
           <p className="text-gray-400 text-sm mt-1">{NOMBRE_RANGO[grupo]}{tr(' del Proyecto Fanning')}</p>

@@ -10,9 +10,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-quattrocento);
-  --font-mono: var(--font-geist-mono);
-  --font-real: var(--font-outfit), sans-serif;   /* la Realeza: clase font-real */
+  --font-sans: var(--font-outfit);
+  --font-mono: var(--font-outfit);   /* también en <kbd> y <code>: Outfit es la única letra de la página */
 }
 
 body {

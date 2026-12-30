@@ -83,7 +83,7 @@ export default function IndiceSecciones({ secciones }: { secciones: Seccion[] })
                 className={`flex gap-2 -ml-px pl-4 py-1.5 text-sm border-l-2 transition-colors ${
                   activa === s.id ? 'border-purple-400 text-white font-medium' : 'border-transparent text-gray-500 hover:text-gray-300'
                 }`}>
-                <span className={`font-mono text-xs pt-0.5 ${activa === s.id ? 'text-purple-300' : 'text-gray-600'}`}>{String(i + 1).padStart(2, '0')}</span>
+                <span className={`text-xs pt-0.5 ${activa === s.id ? 'text-purple-300' : 'text-gray-600'}`}>{String(i + 1).padStart(2, '0')}</span>
                 {tr(s.titulo)}
               </a>
             </li>

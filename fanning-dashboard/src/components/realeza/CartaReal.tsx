@@ -115,7 +115,7 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
             ) : (
               <div className={`absolute inset-0 flex flex-col items-center justify-center gap-2 bg-linear-to-b ${grupo === 'reyes' || grupo === 'supremos' ? 'from-amber-950/60' : 'from-rose-950/60'} via-gray-900 to-gray-950`}>
                 <Icono size={grande ? 22 : 16} className={`${colorIcono} opacity-60`} aria-hidden />
-                <span className={`font-real font-bold tracking-widest ${colorIcono} ${grande ? 'text-6xl' : 'text-4xl'} drop-shadow-[0_0_14px_currentColor]`} aria-hidden>
+                <span className={`font-bold tracking-widest ${colorIcono} ${grande ? 'text-6xl' : 'text-4xl'} drop-shadow-[0_0_14px_currentColor]`} aria-hidden>
                   {iniciales(artista.nombre)}
                 </span>
               </div>
@@ -136,7 +136,7 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
               <p className={`flex items-center gap-1.5 uppercase tracking-[0.25em] font-semibold ${grande ? 'text-[11px]' : 'text-[9px]'} ${colorIcono}`}>
                 <span className="h-px w-4 bg-current opacity-60" aria-hidden />{RANGO[grupo]}
               </p>
-              <h3 className={`font-real font-bold text-white leading-tight drop-shadow-lg ${grande ? 'text-xl sm:text-2xl' : 'text-base'}`}>{artista.nombre}</h3>
+              <h3 className={`font-bold text-white leading-tight drop-shadow-lg ${grande ? 'text-xl sm:text-2xl' : 'text-base'}`}>{artista.nombre}</h3>
               <p className={`text-gray-300 mt-0.5 ${grande ? 'text-xs' : 'text-[11px]'}`}>
                 {stats.titulos.length
                   ? trp`${stats.titulos.length} ${stats.titulos.length === 1 ? tr('título') : tr('títulos')} · ${miles(stats.palabras)} palabras`
@@ -159,7 +159,7 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
             <div className={`relative h-full flex flex-col gap-2 overflow-y-auto ${grande ? 'p-4 text-xs' : 'p-3 text-[11px]'}`}>
               <div>
                 <p className={`uppercase tracking-[0.2em] font-semibold text-[9px] ${colorIcono}`}>{RANGO[grupo]}</p>
-                <h3 className={`font-real font-bold text-white leading-tight ${grande ? 'text-lg' : 'text-sm'}`}>{artista.nombre}</h3>
+                <h3 className={`font-bold text-white leading-tight ${grande ? 'text-lg' : 'text-sm'}`}>{artista.nombre}</h3>
                 <Link href={hrefArtista(artista.nombre)} onClick={e => e.stopPropagation()}
                   className={`inline-flex items-center gap-1 mt-1 font-semibold hover:underline ${colorIcono} ${grande ? 'text-xs' : 'text-[10px]'}`}>
                   {tr('Ver su página ')}<ArrowRight size={grande ? 12 : 10} />

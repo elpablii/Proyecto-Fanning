@@ -337,7 +337,7 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
 
         {/* Los cumpleaños del año, con la tanda más cercana */}
         <section className="mt-12" aria-labelledby="cumples">
-          <h2 id="cumples" className="font-real text-2xl md:text-3xl font-bold text-pink-200 flex items-center gap-2 mb-2">
+          <h2 id="cumples" className="text-2xl md:text-3xl font-bold text-pink-200 flex items-center gap-2 mb-2">
             <Cake className="text-pink-300" aria-hidden />{tr(' Los cumpleaños de ')}{anio}
           </h2>
           <p className="text-sm text-gray-400 mb-5 max-w-3xl">

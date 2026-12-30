@@ -77,7 +77,7 @@ export default function PodioReal({ filas }: { filas: FilaPodio[] }) {
   return (
     <section aria-labelledby="podio" className="mb-16 rounded-3xl border border-amber-300/20 bg-linear-to-b from-amber-500/[0.07] to-transparent p-5 sm:p-8">
       <header className="text-center mb-6">
-        <h2 id="podio" className="font-real text-2xl md:text-3xl font-bold inline-flex items-center gap-2 bg-linear-to-r from-amber-100 via-amber-300 to-yellow-600 bg-clip-text text-transparent">
+        <h2 id="podio" className="text-2xl md:text-3xl font-bold inline-flex items-center gap-2 bg-linear-to-r from-amber-100 via-amber-300 to-yellow-600 bg-clip-text text-transparent">
           <Trophy size={24} className="text-amber-300" aria-hidden />{tr(' El Podio Real')}
         </h2>
         <p className="text-gray-400 text-sm mt-1">{tr('Quién dejó más huella en el proyecto.')}</p>
@@ -107,7 +107,7 @@ export default function PodioReal({ filas }: { filas: FilaPodio[] }) {
                   <Foto f={f} clase={`${i === 0 ? 'w-24 h-24 sm:w-28 sm:h-28' : 'w-16 h-16 sm:w-20 sm:h-20'} border-4 ${m.anillo} group-hover:scale-105 transition-transform`} />
                   {i === 0 && <Crown size={26} className="absolute -top-5 left-1/2 -translate-x-1/2 text-amber-300 drop-shadow-[0_0_8px_rgba(251,191,36,0.8)]" fill="currentColor" aria-hidden />}
                 </span>
-                <span className="mt-2 font-real font-bold text-white leading-tight text-sm sm:text-base group-hover:text-amber-200">{f.nombre}</span>
+                <span className="mt-2 font-bold text-white leading-tight text-sm sm:text-base group-hover:text-amber-200">{f.nombre}</span>
               </Link>
               <span className="text-[10px] uppercase tracking-wider text-gray-500">{NOMBRE_RANGO[grupoDe(f)]}</span>
               <span className={`text-xs sm:text-sm font-semibold mt-1 ${m.texto}`}>{cat.texto(f)}</span>

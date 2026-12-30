@@ -88,7 +88,7 @@ const Carta = memo(function Carta({ carta }: { carta: CartaPersonaje }) {
             )}
 
             <div className="absolute bottom-0 inset-x-0 p-3">
-              <h3 className={`font-real font-bold text-white leading-tight drop-shadow-lg text-base sm:text-lg ${carta.personaje ? '' : 'italic'}`}>
+              <h3 className={`font-bold text-white leading-tight drop-shadow-lg text-base sm:text-lg ${carta.personaje ? '' : 'italic'}`}>
                 {nombrePersonaje(carta)}
               </h3>
               <p className="flex items-center gap-1.5 mt-1.5">
@@ -112,7 +112,7 @@ const Carta = memo(function Carta({ carta }: { carta: CartaPersonaje }) {
               <div>
                 <p className={`uppercase tracking-[0.2em] font-semibold text-[9px] ${color}`}>{NOMBRE_RANGO[grupo]}</p>
                 <Link href={hrefArtista(carta.artista.nombre)} onClick={e => e.stopPropagation()}
-                  className="font-real font-bold text-white text-sm hover:underline leading-tight">{carta.artista.nombre}</Link>
+                  className="font-bold text-white text-sm hover:underline leading-tight">{carta.artista.nombre}</Link>
                 <p className="text-gray-400 mt-0.5">
                   {carta.personaje
                     ? <>{tr('como ')}<span className="text-gray-200 font-semibold">{carta.personaje}</span>{carta.voz && tr(' (voz)')}</>
@@ -174,7 +174,7 @@ export default function PersonajesClient({ cartas }: { cartas: CartaPersonaje[] 
   const BOTON = 'px-4 py-1.5 rounded-full text-sm font-medium transition';
 
   return (
-    <div className="min-h-screen text-gray-100 font-real">
+    <div className="min-h-screen text-gray-100">
       <FondoAnimado paleta="salon" />
       <Particulas />
 
@@ -185,7 +185,7 @@ export default function PersonajesClient({ cartas }: { cartas: CartaPersonaje[] 
 
         <header className="text-center mb-10 animate-fade-in">
           <Drama size={40} className="mx-auto text-pink-300 drop-shadow-[0_0_18px_rgba(244,114,182,0.6)] mb-3" />
-          <h1 className="font-real text-4xl md:text-6xl font-bold bg-linear-to-r from-pink-200 via-amber-200 to-pink-300 bg-clip-text text-transparent brillo-titulo">
+          <h1 className="text-4xl md:text-6xl font-bold bg-linear-to-r from-pink-200 via-amber-200 to-pink-300 bg-clip-text text-transparent brillo-titulo">
             {tr('Galería de Personajes')}
           </h1>
           <p className="text-gray-400 mt-4 max-w-2xl mx-auto md:text-lg">
