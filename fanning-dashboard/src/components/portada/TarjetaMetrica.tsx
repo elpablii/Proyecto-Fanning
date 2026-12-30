@@ -1,5 +1,6 @@
 "use client";
 
+import { trp } from '@/lib/idioma';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import type { LucideIcon } from 'lucide-react';
 
@@ -74,7 +75,7 @@ function MiniSerie({ serie, elegido, forma, trazo }: { serie: PuntoSerie[]; eleg
           const alto = Math.max(2, ((p.valor ?? 0) / tope) * ALTO);
           return (
             <g key={p.etiqueta} className="group/punto">
-              <title>{`Ciclo ${p.etiqueta}: ${p.texto}`}</title>
+              <title>{trp`Ciclo ${p.etiqueta}: ${p.texto}`}</title>
               {/* Zona de toque más grande que la marca */}
               <rect x={x} y={0} width={ancho} height={ALTO} fill="transparent" />
               {forma === 'barras' ? (

@@ -1,3 +1,4 @@
+import { hoyEn } from '@/lib/zona';
 import CalendarioClient, { type CumpleCalendario, type TandaCalendario } from '@/components/calendario/CalendarioClient';
 import { getLineaDeTiempo, getProximamente, getRealeza, getRealezaDeTitulo, getTandasFuturas, getTodos } from '@/lib/data';
 import { hrefTitulo, ordenGrupo } from '@/lib/realeza';
@@ -50,5 +51,5 @@ export default function CalendarioPage() {
     .map(({ nombre, foto, tipo, rango, nacimiento, fallecimiento }) => ({ nombre, foto, tipo, rango, nacimiento: nacimiento!, fallecimiento }));
 
   // Fecha local del build; en el navegador se cambia por la de ese día (ver useHoy).
-  return <CalendarioClient tandas={[...hechas, ...futuras]} cumples={cumples} hoy={new Date().toLocaleDateString('sv')} />;
+  return <CalendarioClient tandas={[...hechas, ...futuras]} cumples={cumples} hoy={hoyEn()} />;
 }

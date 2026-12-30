@@ -1,5 +1,6 @@
 "use client";
 
+import { tr, trp } from '@/lib/idioma';
 import { ViewTransition } from 'react';
 import Link from 'next/link';
 import { transicionArtista } from '@/lib/transiciones';
@@ -13,7 +14,7 @@ import { lugarCita } from '@/components/realeza/CitaReal';
 import type { MovieStats } from '@/types/manifest';
 
 // Lo que la portada necesita de cada miembro para elegir y mostrar a la Reina o Rey del día.
-export type CandidatoDelDia = Artista & {
+export type CandidatoDelDia = Omit<Artista, 'origen'> & {
   titulos: number;
   palabras: number;
   posters: Pick<MovieStats, 'title' | 'posterUrl'>[];
@@ -30,7 +31,7 @@ const ESTILO: Record<IdGrupo, { texto: string; nombre: string; resplandor: strin
 const COLORES_CONFETI = ['#f9a8d4', '#fcd34d', '#c4b5fd', '#67e8f9', '#fda4af'];
 function Confeti() {
   return (
-    <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
+    <div aria-hidden className="caja-confeti adorno-en-pantalla pointer-events-none absolute inset-0 overflow-hidden">
       {Array.from({ length: 28 }, (_, i) => (
         <span key={i} className="confeti" style={{
           left: `${(i * 37) % 100}%`,
@@ -64,10 +65,10 @@ function Tarjeta({ elegido, vuelta, hoy, varios }: { elegido: CandidatoDelDia; v
   const estilo = ESTILO[grupo];
   const cumple = cumpleHoy(elegido, hoy);
   const Icono = grupo === 'platonicos' ? Heart : Crown;
-  const titular = `${elegido.tipo === 'reina' ? 'Reina' : 'Rey'} del día`;
+  const titular = trp`${elegido.tipo === 'reina' ? tr('Reina') : tr('Rey')} del día`;
 
   return (
-    <Link href={hrefArtista(elegido.nombre)} aria-label={`${titular}: ${elegido.nombre}. Ver su página`}
+    <Link href={hrefArtista(elegido.nombre)} aria-label={trp`${titular}: ${elegido.nombre}. Ver su página`}
       className={`group relative block overflow-hidden rounded-3xl border ${estilo.borde} bg-gray-900 shadow-xl hover:shadow-2xl transition-shadow animate-fade-in`}>
       {/* Fondo: su foto difuminada y el resplandor de su grupo */}
       <div aria-hidden className="absolute inset-0">
@@ -89,12 +90,12 @@ function Tarjeta({ elegido, vuelta, hoy, varios }: { elegido: CandidatoDelDia; v
         <div className="min-w-0 flex-1">
           <p className={`flex items-center gap-2 text-[11px] sm:text-xs uppercase tracking-[0.25em] font-semibold ${estilo.texto}`}>
             {cumple ? <Cake size={14} aria-hidden /> : <Icono size={14} fill={grupo === 'platonicos' ? 'currentColor' : 'none'} aria-hidden />}
-            {cumple ? `${titular} · ¡De cumpleaños!` : titular}
+            {cumple ? trp`${titular} · ¡De cumpleaños!` : titular}
           </p>
           <h2 className={`mt-1 font-real text-3xl sm:text-4xl ${varios ? '' : 'md:text-5xl'} font-bold leading-tight bg-linear-to-r ${estilo.nombre} bg-clip-text text-transparent truncate pb-1 brillo-titulo`}>
             {elegido.nombre}
           </h2>
-          <p className="text-gray-400 text-sm mt-1">{NOMBRE_RANGO[grupo]} del Proyecto Fanning</p>
+          <p className="text-gray-400 text-sm mt-1">{NOMBRE_RANGO[grupo]}{tr(' del Proyecto Fanning')}</p>
           <Cumpleanos artista={elegido} hoy={hoy} className="mt-2 text-xs sm:text-sm" />
           {cita && (
             <p className="mt-3 max-w-xl text-sm text-gray-200 italic line-clamp-2" lang="en"
@@ -105,11 +106,11 @@ function Tarjeta({ elegido, vuelta, hoy, varios }: { elegido: CandidatoDelDia; v
           )}
           <p className="mt-3 text-sm text-gray-300">
             {elegido.titulos
-              ? <><span className="font-bold text-white">{miles(elegido.titulos)}</span> {elegido.titulos === 1 ? 'título' : 'títulos'} · <span className="font-bold text-white">{miles(elegido.palabras)}</span> palabras aprendidas</>
-              : 'Aún sin títulos en el proyecto. ¡Su momento llegará!'}
+              ? <><span className="font-bold text-white">{miles(elegido.titulos)}</span> {elegido.titulos === 1 ? tr('título') : tr('títulos')} · <span className="font-bold text-white">{miles(elegido.palabras)}</span>{tr(' palabras aprendidas')}</>
+              : tr('Aún sin títulos en el proyecto. ¡Su momento llegará!')}
           </p>
           <span className={`mt-3 inline-flex items-center gap-1 text-sm font-semibold ${estilo.texto} group-hover:gap-2 transition-all`}>
-            Ver su página <ArrowRight size={16} />
+            {tr('Ver su página ')}<ArrowRight size={16} />
           </span>
         </div>
 

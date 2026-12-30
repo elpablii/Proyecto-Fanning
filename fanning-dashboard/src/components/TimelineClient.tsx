@@ -1,6 +1,7 @@
 "use client";
 
-import React, { useMemo, useState } from 'react';
+import { tr, trp } from '@/lib/idioma';
+import React, { memo, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, BookOpen, Calendar, CalendarClock, Clock, Crown, Film, Gift, Heart, Image as ImageIcon, PartyPopper, Sparkles, SplitSquareHorizontal, Tv } from 'lucide-react';
 import { duracion, miles, porcentaje } from '@/lib/formato';
@@ -8,6 +9,7 @@ import type { Ciclo, ItemTanda, Tanda } from '@/lib/data';
 import { tmdb } from '@/lib/tmdb';
 import { hrefArtista, ordenGrupo, type Artista } from '@/lib/realeza';
 import FondoAnimado from '@/components/ui/FondoAnimado';
+import { usePorPartes } from '@/components/ui/PorPartes';
 
 // Quién de la Realeza está en cada título, por "movie:Barbie" o "series:Euphoria" (ver app/timeline/page.tsx).
 export type MiembroEnTanda = Pick<Artista, 'nombre' | 'foto' | 'tipo' | 'rango'>;
@@ -75,9 +77,9 @@ function colorNivel(nivel: string | null): string {
 }
 
 const ETIQUETAS = {
-  gala: { texto: 'Tanda de Gala', icono: Sparkles, clase: 'bg-amber-500/15 text-amber-300 border-amber-500/30' },
-  navidad: { texto: 'Navidad', icono: Gift, clase: 'bg-red-500/15 text-red-300 border-red-500/30' },
-  fin: { texto: 'Fin de Año', icono: PartyPopper, clase: 'bg-fuchsia-500/15 text-fuchsia-300 border-fuchsia-500/30' },
+  gala: { get texto() { return tr('Tanda de Gala'); }, icono: Sparkles, clase: 'bg-amber-500/15 text-amber-300 border-amber-500/30' },
+  navidad: { get texto() { return tr('Navidad'); }, icono: Gift, clase: 'bg-red-500/15 text-red-300 border-red-500/30' },
+  fin: { get texto() { return tr('Fin de Año'); }, icono: PartyPopper, clase: 'bg-fuchsia-500/15 text-fuchsia-300 border-fuchsia-500/30' },
 };
 
 function Cifra({ valor, texto, clase = 'text-white' }: { valor: string; texto: string; clase?: string }) {
@@ -106,7 +108,7 @@ function TarjetaTitulo({ item, realeza }: { item: ItemTanda; realeza: MiembroEnT
           </div>
         )}
         {realeza.length > 0 && (
-          <span className="absolute -bottom-1.5 -right-2" aria-label={`Con ${realeza.map(a => a.nombre).join(', ')}`}>
+          <span className="absolute -bottom-1.5 -right-2" aria-label={trp`Con ${realeza.map(a => a.nombre).join(', ')}`}>
             <Rostros miembros={realeza} tamano="w-5 h-5" max={2} />
           </span>
         )}
@@ -119,16 +121,16 @@ function TarjetaTitulo({ item, realeza }: { item: ItemTanda; realeza: MiembroEnT
           {item.nivel && <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${colorNivel(item.nivel)}`}>{item.nivel}</span>}
           <span className="text-[11px] text-gray-500 flex items-center gap-1">
             {item.tipo === 'series' ? <Tv size={11} /> : <Film size={11} />}
-            {item.tipo === 'series' ? (item.episodios ? `${item.episodios} ep.` : 'Serie') : 'Película'}
+            {item.tipo === 'series' ? (item.episodios ? `${item.episodios} ep.` : tr('Serie')) : tr('Película')}
           </span>
           {item.duracion && (
-            <span className="text-[11px] text-gray-500 flex items-center gap-1" title={item.duracionEstimada ? 'Estimada con los subtítulos' : undefined}>
+            <span className="text-[11px] text-gray-500 flex items-center gap-1" title={item.duracionEstimada ? tr('Estimada con los subtítulos') : undefined}>
               <Clock size={11} /> {item.duracionEstimada ? '≈ ' : ''}{duracion(item.duracion)}
             </span>
           )}
         </div>
         <p className="text-[11px] text-gray-400 mt-auto">
-          {miles(item.palabras)} palabras · {miles(item.lineas)} líneas ·{' '}
+          {miles(item.palabras)}{tr(' palabras · ')}{miles(item.lineas)}{tr(' líneas ·')}{' '}
           <span className={`font-semibold ${colorComprension(item.comprension)}`}>{porcentaje(item.comprension, 1)}</span>
         </p>
       </div>
@@ -136,7 +138,7 @@ function TarjetaTitulo({ item, realeza }: { item: ItemTanda; realeza: MiembroEnT
   );
 }
 
-function TarjetaTanda({ tanda, programada, realeza }: { tanda: Tanda; programada: boolean; realeza: RealezaPorTitulo }) {
+const TarjetaTanda = memo(function TarjetaTanda({ tanda, programada, realeza }: { tanda: Tanda; programada: boolean; realeza: RealezaPorTitulo }) {
   const miembros = realezaDeTanda(tanda, realeza);
   const tono = miembros.length ? TONO[tonoReal(miembros)] : null;
   const IconoReal = miembros.some(a => a.rango === 'platonico') ? Heart : Crown;
@@ -158,43 +160,43 @@ function TarjetaTanda({ tanda, programada, realeza }: { tanda: Tanda; programada
               )}
               {tono && (
                 <span className={`text-xs font-semibold px-2.5 py-1 rounded-full border flex items-center gap-1 ${tono.insignia}`}
-                  title={`Con ${miembros.map(a => a.nombre).join(', ')}`}>
-                  <IconoReal size={12} fill={IconoReal === Heart ? 'currentColor' : 'none'} /> Tanda Real
+                  title={trp`Con ${miembros.map(a => a.nombre).join(', ')}`}>
+                  <IconoReal size={12} fill={IconoReal === Heart ? 'currentColor' : 'none'} />{tr(' Tanda Real')}
                 </span>
               )}
               {tanda.dosSesiones && (
                 <span className="text-xs font-semibold px-2.5 py-1 rounded-full border border-sky-500/30 text-sky-300 bg-sky-500/10 flex items-center gap-1"
                   title={`Supera las ${tanda.limiteSesion / 60} horas: se divide en dos sesiones (Día n-1 y Día n)`}>
-                  <SplitSquareHorizontal size={12} /> Dos sesiones
+                  <SplitSquareHorizontal size={12} />{tr(' Dos sesiones')}
                 </span>
               )}
               {programada && (
                 <span className="text-xs font-semibold px-2.5 py-1 rounded-full border border-gray-600 text-gray-300 bg-gray-800/60 flex items-center gap-1">
-                  <CalendarClock size={12} /> Programada
+                  <CalendarClock size={12} />{tr(' Programada')}
                 </span>
               )}
             </div>
-            <p className="text-sm text-blue-300 mt-1">{tanda.date}</p>
+            <p className="text-sm text-blue-300 mt-1">{tr(tanda.date)}</p>
             {miembros.length > 0 && (
               <div className="flex items-center gap-2 mt-3">
                 <Rostros miembros={miembros} />
                 <p className="text-xs text-gray-400 leading-snug">
                   {miembros.slice(0, 3).map((a, i) => (
                     <React.Fragment key={a.nombre}>
-                      {i > 0 && (i === Math.min(miembros.length, 3) - 1 && miembros.length <= 3 ? ' y ' : ', ')}
+                      {i > 0 && (i === Math.min(miembros.length, 3) - 1 && miembros.length <= 3 ? tr(' y ') : ', ')}
                       <Link href={hrefArtista(a.nombre)} className="text-gray-200 hover:text-amber-300 font-medium">{a.nombre}</Link>
                     </React.Fragment>
                   ))}
-                  {miembros.length > 3 && ` y ${miembros.length - 3} más`}
+                  {miembros.length > 3 && trp` y ${miembros.length - 3} más`}
                 </p>
               </div>
             )}
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 bg-gray-950/50 rounded-xl px-4 py-2 border border-gray-800/60 self-start">
-            <Cifra valor={`${tanda.duracionEstimada ? '≈ ' : ''}${duracion(tanda.duracion)}`} texto="duración" />
-            <Cifra valor={miles(tanda.palabras)} texto="palabras" />
-            <Cifra valor={miles(tanda.lineas)} texto="líneas" />
-            <Cifra valor={porcentaje(tanda.comprension, 1)} texto="comprensión" clase={colorComprension(tanda.comprension)} />
+            <Cifra valor={`${tanda.duracionEstimada ? '≈ ' : ''}${duracion(tanda.duracion)}`} texto={tr("duración")} />
+            <Cifra valor={miles(tanda.palabras)} texto={tr("palabras")} />
+            <Cifra valor={miles(tanda.lineas)} texto={tr("líneas")} />
+            <Cifra valor={porcentaje(tanda.comprension, 1)} texto={tr("comprensión")} clase={colorComprension(tanda.comprension)} />
           </div>
         </div>
 
@@ -204,7 +206,7 @@ function TarjetaTanda({ tanda, programada, realeza }: { tanda: Tanda; programada
       </div>
     </div>
   );
-}
+});
 
 function EncabezadoCiclo({ ciclo, tandas, marcadas, artista }: { ciclo: Ciclo; tandas: Tanda[]; marcadas: Set<number>; artista: string | null }) {
   return (
@@ -216,24 +218,24 @@ function EncabezadoCiclo({ ciclo, tandas, marcadas, artista }: { ciclo: Ciclo; t
         <div className="h-px bg-linear-to-r from-blue-500/50 to-transparent flex-1"></div>
       </div>
       <div className="ml-[45px] md:ml-[61px] bg-linear-to-br from-blue-950/60 via-gray-900/60 to-purple-950/50 border border-blue-500/20 rounded-2xl p-5 sm:p-6">
-        <p className="text-xs uppercase tracking-widest text-blue-300/80 font-semibold">Ciclo {ciclo.anio}</p>
-        <h2 className="text-2xl sm:text-3xl font-black text-white mt-1">{ciclo.nombre || `Ciclo ${ciclo.anio}`}</h2>
-        {ciclo.descripcion && <p className="text-gray-300 mt-2 text-sm sm:text-base max-w-3xl">{ciclo.descripcion}</p>}
+        <p className="text-xs uppercase tracking-widest text-blue-300/80 font-semibold">{tr('Ciclo ')}{ciclo.anio}</p>
+        <h2 className="text-2xl sm:text-3xl font-black text-white mt-1">{(ciclo.nombre && tr(ciclo.nombre)) || trp`Ciclo ${ciclo.anio}`}</h2>
+        {ciclo.descripcion && <p className="text-gray-300 mt-2 text-sm sm:text-base max-w-3xl">{tr(ciclo.descripcion)}</p>}
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 mt-5">
-          <Cifra valor={miles(ciclo.tandas)} texto="tandas" />
-          <Cifra valor={miles(ciclo.titulos)} texto="títulos" />
-          <Cifra valor={duracion(ciclo.duracion)} texto="de contenido" />
-          <Cifra valor={miles(ciclo.palabras)} texto="palabras" />
-          <Cifra valor={miles(ciclo.lineas)} texto="líneas" />
-          <Cifra valor={porcentaje(ciclo.comprension, 1)} texto="comprensión" clase={colorComprension(ciclo.comprension)} />
+          <Cifra valor={miles(ciclo.tandas)} texto={tr("tandas")} />
+          <Cifra valor={miles(ciclo.titulos)} texto={tr("títulos")} />
+          <Cifra valor={duracion(ciclo.duracion)} texto={tr("de contenido")} />
+          <Cifra valor={miles(ciclo.palabras)} texto={tr("palabras")} />
+          <Cifra valor={miles(ciclo.lineas)} texto={tr("líneas")} />
+          <Cifra valor={porcentaje(ciclo.comprension, 1)} texto={tr("comprensión")} clase={colorComprension(ciclo.comprension)} />
         </div>
         {/* comprensión de cada tanda del ciclo, de izquierda a derecha */}
         <div className="mt-5">
           <p className="text-[11px] uppercase tracking-wider text-gray-500 mb-2 flex flex-wrap items-center gap-x-3 gap-y-1">
-            Comprensión por tanda
+            {tr('Comprensión por tanda')}
             {artista && (
               <span className="normal-case tracking-normal text-amber-300/80 flex items-center gap-1">
-                <Crown size={11} aria-hidden /> {artista} en {miles(new Set(tandas.filter(t => marcadas.has(t.id)).map(t => t.numero)).size)}
+                <Crown size={11} aria-hidden /> {artista}{tr(' en ')}{miles(new Set(tandas.filter(t => marcadas.has(t.id)).map(t => t.numero)).size)}
               </span>
             )}
           </p>
@@ -241,7 +243,7 @@ function EncabezadoCiclo({ ciclo, tandas, marcadas, artista }: { ciclo: Ciclo; t
             {tandas.map(t => {
               const alto = Math.max(8, (((t.comprension ?? 75) - 75) / 25) * 100);
               return (
-                <div key={t.id} className="relative flex-1 h-full flex items-end" title={`${t.title}: ${porcentaje(t.comprension, 1)}${marcadas.has(t.id) ? ` · con ${artista}` : ''}`}>
+                <div key={t.id} className="relative flex-1 h-full flex items-end" title={`${t.title}: ${porcentaje(t.comprension, 1)}${marcadas.has(t.id) ? trp` · con ${artista}` : ''}`}>
                   {marcadas.has(t.id) && <span aria-hidden className="absolute -top-2 left-1/2 -translate-x-1/2 w-1.5 h-1.5 rounded-full bg-amber-300" />}
                   <div className={`w-full rounded-t ${fondoComprension(t.comprension)} opacity-80 hover:opacity-100 transition-opacity`} style={{ height: `${Math.min(alto, 100)}%` }} />
                 </div>
@@ -272,7 +274,13 @@ export default function TimelineClient({ ciclos, tandas, hoy, realeza }: { ciclo
   const elegido = porArtista.find(a => a.nombre === artista) ?? null;
   const marcadas = elegido?.ids ?? new Set<number>();
 
-  const visibles = useMemo(() => ciclos.filter(c => anio === 'all' || c.anio === anio), [ciclos, anio]);
+  // Los ciclos que se ven, cada uno con todas sus tandas y las que pasan el filtro.
+  const visibles = ciclos.filter(c => anio === 'all' || c.anio === anio).map(ciclo => {
+    const delCiclo = tandas.filter(t => t.anio === ciclo.anio);
+    return { ciclo, delCiclo, mostradas: elegido ? delCiclo.filter(t => marcadas.has(t.id)) : delCiclo };
+  }).filter(v => v.mostradas.length);
+  const { cuantos, verMas } = usePorPartes(
+    visibles.reduce((s, v) => s + v.mostradas.length, 0), 12, `timeline:${anio}:${artista ?? ''}`);
   const total = useMemo(() => {
     const palabras = tandas.reduce((s, t) => s + t.palabras, 0);
     const lineas = tandas.reduce((s, t) => s + t.lineas, 0);
@@ -289,22 +297,22 @@ export default function TimelineClient({ ciclos, tandas, hoy, realeza }: { ciclo
       <FondoAnimado paleta="timeline" />
       <header className="mb-10 max-w-5xl mx-auto border-b border-gray-800 pb-8">
         <Link transitionTypes={['atras']} href="/" className="inline-flex items-center text-gray-400 hover:text-white transition mb-4 text-sm font-medium">
-          <ArrowLeft size={16} className="mr-2" /> Volver al Dashboard
+          <ArrowLeft size={16} className="mr-2" />{tr(' Volver al Dashboard')}
         </Link>
         <h1 className="text-3xl md:text-5xl font-extrabold tracking-tight bg-linear-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent flex items-center gap-3 brillo-titulo">
-          <Calendar className="text-blue-500" size={36} /> Línea de Tiempo
+          <Calendar className="text-blue-500" size={36} />{tr(' Línea de Tiempo')}
         </h1>
         <p className="text-gray-400 mt-2 text-sm md:text-base">
-          Cada tanda del proyecto, con lo que se vio y cuánto se entendió.
+          {tr('Cada tanda del proyecto, con lo que se vio y cuánto se entendió.')}
         </p>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mt-6">
           {[
-            { v: miles(total.cantidad), t: 'tandas', icono: Calendar },
-            { v: miles(total.titulos), t: 'títulos', icono: Film },
-            { v: `${miles(Math.round(total.minutos / 60))} h`, t: 'de contenido', icono: Clock },
-            { v: miles(total.palabras), t: 'palabras', icono: BookOpen },
-            { v: miles(total.lineas), t: 'líneas', icono: Film },
+            { v: miles(total.cantidad), t: tr('tandas'), icono: Calendar },
+            { v: miles(total.titulos), t: tr('títulos'), icono: Film },
+            { v: `${miles(Math.round(total.minutos / 60))} h`, t: tr('de contenido'), icono: Clock },
+            { v: miles(total.palabras), t: tr('palabras'), icono: BookOpen },
+            { v: miles(total.lineas), t: tr('líneas'), icono: Film },
           ].map(({ v, t, icono: Icono }) => (
             <div key={t} className="bg-gray-900/60 border border-gray-800 rounded-xl p-3 flex items-center gap-3">
               <Icono size={18} className="text-blue-400 shrink-0" />
@@ -325,7 +333,7 @@ export default function TimelineClient({ ciclos, tandas, hoy, realeza }: { ciclo
                 ? 'bg-blue-600 text-white shadow-lg shadow-blue-900/40'
                 : 'bg-gray-800 text-gray-400 hover:bg-gray-700 hover:text-white'}`}
             >
-              {c.anio === 'all' ? 'Todos los ciclos' : `Ciclo ${c.anio}`}
+              {c.anio === 'all' ? tr('Todos los ciclos') : trp`Ciclo ${c.anio}`}
               <span className="ml-2 text-xs opacity-70">{c.tandas}</span>
             </button>
           ))}
@@ -333,10 +341,10 @@ export default function TimelineClient({ ciclos, tandas, hoy, realeza }: { ciclo
             ? 'bg-amber-400 text-gray-950 border-amber-300'
             : 'bg-amber-500/10 text-amber-300 border-amber-400/30'}`}>
             <Crown size={14} aria-hidden />
-            <span className="sr-only">Ver solo las tandas de un miembro de la Realeza</span>
+            <span className="sr-only">{tr('Ver solo las tandas de un miembro de la Realeza')}</span>
             <select value={artista ?? ''} onChange={e => setArtista(e.target.value || null)}
               className="bg-transparent outline-none cursor-pointer pr-2 max-w-56">
-              <option value="" className="bg-gray-900 text-gray-100">Ver las tandas de…</option>
+              <option value="" className="bg-gray-900 text-gray-100">{tr('Ver las tandas de…')}</option>
               {porArtista.map(a => (
                 <option key={a.nombre} value={a.nombre} className="bg-gray-900 text-gray-100">{a.nombre} ({a.cantidad})</option>
               ))}
@@ -347,29 +355,30 @@ export default function TimelineClient({ ciclos, tandas, hoy, realeza }: { ciclo
           <p className="mt-4 text-sm text-gray-300 flex flex-wrap items-center gap-x-3 gap-y-1">
             <span>
               <Link href={hrefArtista(elegido.nombre)} className="font-semibold text-amber-300 hover:underline">{elegido.nombre}</Link>
-              {' '}está en {miles(elegido.cantidad)} {elegido.cantidad === 1 ? 'tanda' : 'tandas'}.
+              {' '}{tr('está en ')}{miles(elegido.cantidad)} {elegido.cantidad === 1 ? 'tanda' : tr('tandas')}.
             </span>
-            <button onClick={() => setArtista(null)} className="text-gray-400 hover:text-white underline underline-offset-2">Ver todas</button>
+            <button onClick={() => setArtista(null)} className="text-gray-400 hover:text-white underline underline-offset-2">{tr('Ver todas')}</button>
           </p>
         )}
       </header>
 
       <main className="max-w-5xl mx-auto">
         {visibles.length === 0 ? (
-          <div className="text-center text-gray-500 py-10">No hay tandas.</div>
+          <div className="text-center text-gray-500 py-10">{tr('No hay tandas.')}</div>
         ) : (
           <div className="relative border-l-2 border-gray-800/80 ml-4 md:ml-6 pl-6 md:pl-10 space-y-10 pb-20">
-            {visibles.map(ciclo => {
-              const delCiclo = tandas.filter(t => t.anio === ciclo.anio);
-              const mostradas = elegido ? delCiclo.filter(t => marcadas.has(t.id)) : delCiclo;
-              if (!mostradas.length) return null;
+            {visibles.map(({ ciclo, delCiclo, mostradas }, i) => {
+              // Las tandas se cuentan de corrido: a este ciclo le toca lo que dejaron los de arriba.
+              const cupo = cuantos - visibles.slice(0, i).reduce((s, v) => s + v.mostradas.length, 0);
+              if (cupo <= 0) return null;
               return (
                 <section key={ciclo.anio} className="space-y-8">
                   <EncabezadoCiclo ciclo={ciclo} tandas={delCiclo} marcadas={marcadas} artista={elegido?.nombre ?? null} />
-                  {mostradas.map(t => <TarjetaTanda key={t.id} tanda={t} programada={t.fecha > hoy} realeza={realeza} />)}
+                  {mostradas.slice(0, cupo).map(t => <TarjetaTanda key={t.id} tanda={t} programada={t.fecha > hoy} realeza={realeza} />)}
                 </section>
               );
             })}
+            {verMas}
           </div>
         )}
       </main>

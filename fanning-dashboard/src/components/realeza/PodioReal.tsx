@@ -1,5 +1,6 @@
 "use client";
 
+import { tr, trp } from '@/lib/idioma';
 import { useState } from 'react';
 import Link from 'next/link';
 import { BookOpen, Clock, Crown, Gauge, Trophy, Zap } from 'lucide-react';
@@ -23,24 +24,24 @@ const MIN_LINEAS = 1000;
 
 const CATEGORIAS = [
   {
-    id: 'palabras', titulo: 'Más palabras enseñadas', icono: BookOpen,
-    explicacion: 'Las palabras y frases nuevas que dejaron sus títulos.',
-    valor: (f: FilaPodio) => f.palabras, texto: (f: FilaPodio) => `${miles(f.palabras)} palabras`, orden: 'desc',
+    id: 'palabras', get titulo() { return tr('Más palabras enseñadas'); }, icono: BookOpen,
+    get explicacion() { return tr('Las palabras y frases nuevas que dejaron sus títulos.'); },
+    valor: (f: FilaPodio) => f.palabras, texto: (f: FilaPodio) => trp`${miles(f.palabras)} palabras`, orden: 'desc',
   },
   {
-    id: 'horas', titulo: 'Más horas juntos', icono: Clock,
-    explicacion: 'El tiempo en pantalla de todos sus títulos en el proyecto.',
+    id: 'horas', get titulo() { return tr('Más horas juntos'); }, icono: Clock,
+    get explicacion() { return tr('El tiempo en pantalla de todos sus títulos en el proyecto.'); },
     valor: (f: FilaPodio) => f.minutos, texto: (f: FilaPodio) => duracion(f.minutos), orden: 'desc',
   },
   {
-    id: 'dificil', titulo: 'El inglés más difícil', icono: Gauge,
-    explicacion: `La comprensión más baja en sus títulos (con al menos ${miles(MIN_LINEAS)} líneas de diálogo).`,
-    valor: (f: FilaPodio) => (f.lineas >= MIN_LINEAS ? f.comprension : null), texto: (f: FilaPodio) => `${porcentaje(f.comprension, 1)} de comprensión`, orden: 'asc',
+    id: 'dificil', get titulo() { return tr('El inglés más difícil'); }, icono: Gauge,
+    explicacion: trp`La comprensión más baja en sus títulos (con al menos ${miles(MIN_LINEAS)} líneas de diálogo).`,
+    valor: (f: FilaPodio) => (f.lineas >= MIN_LINEAS ? f.comprension : null), texto: (f: FilaPodio) => trp`${porcentaje(f.comprension, 1)} de comprensión`, orden: 'asc',
   },
   {
-    id: 'ritmo', titulo: 'El ritmo más rápido', icono: Zap,
-    explicacion: 'Las palabras por minuto que se hablan en sus títulos.',
-    valor: (f: FilaPodio) => f.ritmo, texto: (f: FilaPodio) => `${miles(f.ritmo)} palabras por minuto`, orden: 'desc',
+    id: 'ritmo', get titulo() { return tr('El ritmo más rápido'); }, icono: Zap,
+    get explicacion() { return tr('Las palabras por minuto que se hablan en sus títulos.'); },
+    valor: (f: FilaPodio) => f.ritmo, texto: (f: FilaPodio) => trp`${miles(f.ritmo)} palabras por minuto`, orden: 'desc',
   },
 ] as const;
 
@@ -49,9 +50,9 @@ type IdCategoria = typeof CATEGORIAS[number]['id'];
 // Oro, plata y bronce en colores fijos (hexadecimales): se ven igual en el modo claro, que da vuelta
 // la paleta de Tailwind. El texto del valor sí usa la paleta, para leerse en los dos modos.
 const MEDALLA = [
-  { nombre: 'Oro', anillo: 'border-[#fcd34d] shadow-[0_0_25px_rgba(251,191,36,0.55)]', base: 'from-[#fde68a] via-[#fbbf24] to-[#a16207]', texto: 'text-amber-200', alto: 'h-28 sm:h-32' },
-  { nombre: 'Plata', anillo: 'border-[#e2e8f0] shadow-[0_0_20px_rgba(148,163,184,0.5)]', base: 'from-[#f1f5f9] via-[#cbd5e1] to-[#64748b]', texto: 'text-slate-200', alto: 'h-20 sm:h-24' },
-  { nombre: 'Bronce', anillo: 'border-[#fb923c] shadow-[0_0_20px_rgba(251,146,60,0.4)]', base: 'from-[#fed7aa] via-[#fb923c] to-[#92400e]', texto: 'text-orange-200', alto: 'h-14 sm:h-16' },
+  { get nombre() { return tr('Oro'); }, anillo: 'border-[#fcd34d] shadow-[0_0_25px_rgba(251,191,36,0.55)]', base: 'from-[#fde68a] via-[#fbbf24] to-[#a16207]', texto: 'text-amber-200', alto: 'h-28 sm:h-32' },
+  { get nombre() { return tr('Plata'); }, anillo: 'border-[#e2e8f0] shadow-[0_0_20px_rgba(148,163,184,0.5)]', base: 'from-[#f1f5f9] via-[#cbd5e1] to-[#64748b]', texto: 'text-slate-200', alto: 'h-20 sm:h-24' },
+  { get nombre() { return tr('Bronce'); }, anillo: 'border-[#fb923c] shadow-[0_0_20px_rgba(251,146,60,0.4)]', base: 'from-[#fed7aa] via-[#fb923c] to-[#92400e]', texto: 'text-orange-200', alto: 'h-14 sm:h-16' },
 ];
 
 function Foto({ f, clase }: { f: FilaPodio; clase: string }) {
@@ -77,12 +78,12 @@ export default function PodioReal({ filas }: { filas: FilaPodio[] }) {
     <section aria-labelledby="podio" className="mb-16 rounded-3xl border border-amber-300/20 bg-linear-to-b from-amber-500/[0.07] to-transparent p-5 sm:p-8">
       <header className="text-center mb-6">
         <h2 id="podio" className="font-real text-2xl md:text-3xl font-bold inline-flex items-center gap-2 bg-linear-to-r from-amber-100 via-amber-300 to-yellow-600 bg-clip-text text-transparent">
-          <Trophy size={24} className="text-amber-300" aria-hidden /> El Podio Real
+          <Trophy size={24} className="text-amber-300" aria-hidden />{tr(' El Podio Real')}
         </h2>
-        <p className="text-gray-400 text-sm mt-1">Quién dejó más huella en el proyecto.</p>
+        <p className="text-gray-400 text-sm mt-1">{tr('Quién dejó más huella en el proyecto.')}</p>
       </header>
 
-      <div role="tablist" aria-label="Categoría del podio" className="flex flex-wrap justify-center gap-2 mb-2">
+      <div role="tablist" aria-label={tr("Categoría del podio")} className="flex flex-wrap justify-center gap-2 mb-2">
         {CATEGORIAS.map(c => (
           <button key={c.id} role="tab" aria-selected={c.id === id} onClick={() => setId(c.id)}
             className={`px-4 py-1.5 rounded-full text-sm font-medium transition flex items-center gap-1.5 ${c.id === id

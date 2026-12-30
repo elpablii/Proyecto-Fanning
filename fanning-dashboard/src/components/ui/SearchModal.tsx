@@ -1,5 +1,6 @@
 'use client';
 
+import { tr, trp } from '@/lib/idioma';
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { Search, Film, Tv, X, Crown, Heart } from 'lucide-react';
@@ -109,7 +110,7 @@ export default function SearchModal({ items, artistas = [], onClose }: { items: 
         onClick={e => e.stopPropagation()}
         onKeyDown={alTeclear}
         role="dialog"
-        aria-label="Buscar películas, series o artistas"
+        aria-label={tr("Buscar películas, series o artistas")}
       >
         <div className="flex items-center gap-3 px-4 py-3 border-b border-gray-800">
           <Search size={20} className="text-gray-400 shrink-0" />
@@ -117,17 +118,17 @@ export default function SearchModal({ items, artistas = [], onClose }: { items: 
             ref={entrada}
             value={consulta}
             onChange={e => { setConsulta(e.target.value); setActivo(0); }}
-            placeholder="Buscar película, serie o alguien de la Realeza…"
+            placeholder={tr("Buscar película, serie o alguien de la Realeza…")}
             className="flex-1 bg-transparent outline-none text-gray-100 placeholder-gray-500 text-base"
-            aria-label="Texto a buscar"
+            aria-label={tr("Texto a buscar")}
           />
-          <button onClick={onClose} className="text-gray-400 hover:text-white p-1" aria-label="Cerrar">
+          <button onClick={onClose} className="text-gray-400 hover:text-white p-1" aria-label={tr("Cerrar")}>
             <X size={18} />
           </button>
         </div>
 
         <div className="flex gap-2 px-4 py-2 border-b border-gray-800 text-sm">
-          {([['todo', 'Todo'], ['movie', 'Películas'], ['series', 'Series'], ['realeza', 'Realeza']] as [Filtro, string][]).map(([valor, texto]) => (
+          {([['todo', tr('Todo')], ['movie', tr('Películas')], ['series', tr('Series')], ['realeza', tr('Realeza')]] as [Filtro, string][]).map(([valor, texto]) => (
             <button
               key={valor}
               onClick={() => { setFiltro(valor); setActivo(0); entrada.current?.focus(); }}
@@ -136,7 +137,7 @@ export default function SearchModal({ items, artistas = [], onClose }: { items: 
               {texto}
             </button>
           ))}
-          <span className="ml-auto text-gray-500 self-center">{miles(resultados.length)} resultados</span>
+          <span className="ml-auto text-gray-500 self-center">{miles(resultados.length)}{tr(' resultados')}</span>
         </div>
 
         <ul className="max-h-[60vh] overflow-y-auto">
@@ -158,7 +159,7 @@ export default function SearchModal({ items, artistas = [], onClose }: { items: 
                     <div className="min-w-0 flex-1">
                       <p className="font-semibold text-gray-100 truncate">{r.artista.nombre}</p>
                       <p className="text-xs text-gray-400">
-                        {r.titulos ? `${miles(r.titulos)} ${r.titulos === 1 ? 'título' : 'títulos'} en el proyecto` : 'Aún sin títulos en el proyecto'}
+                        {r.titulos ? trp`${miles(r.titulos)} ${r.titulos === 1 ? tr('título') : tr('títulos')} en el proyecto` : tr('Aún sin títulos en el proyecto')}
                       </p>
                     </div>
                     <span className={`text-xs font-semibold px-2 py-1 rounded-full flex items-center gap-1 shrink-0 ${rosa ? 'bg-pink-500/15 text-pink-300' : 'bg-amber-500/15 text-amber-300'}`}>
@@ -185,27 +186,27 @@ export default function SearchModal({ items, artistas = [], onClose }: { items: 
                   <div className="min-w-0 flex-1">
                     <p className="font-semibold text-gray-100 truncate">{item.title}</p>
                     {via
-                      ? <p className="text-xs text-amber-300/80 truncate flex items-center gap-1"><Crown size={11} /> Con {via}</p>
+                      ? <p className="text-xs text-amber-300/80 truncate flex items-center gap-1"><Crown size={11} />{tr(' Con ')}{via}</p>
                       : alias.length > 0 && <p className="text-xs text-gray-500 truncate">{alias.join(' · ')}</p>}
                     <p className="text-xs text-gray-400">
-                      {miles(item.count)} palabras · {miles(item.dialogues)} líneas
+                      {miles(item.count)}{tr(' palabras · ')}{miles(item.dialogues)}{tr(' líneas')}
                       {item.years && item.years.length > 0 && <> · {item.years.join(', ')}</>}
                     </p>
                   </div>
                   <span className={`text-xs font-semibold px-2 py-1 rounded-full flex items-center gap-1 shrink-0 ${item.type === 'series' ? 'bg-pink-500/15 text-pink-300' : 'bg-blue-500/15 text-blue-300'}`}>
-                    {item.type === 'series' ? <><Tv size={12} /> Serie</> : <><Film size={12} /> Película</>}
+                    {item.type === 'series' ? <><Tv size={12} />{tr(' Serie')}</> : <><Film size={12} />{tr(' Película')}</>}
                   </span>
                 </button>
               </li>
             );
           })}
           {resultados.length === 0 && (
-            <li className="px-4 py-10 text-center text-gray-500">No hay películas, series ni artistas con ese nombre.</li>
+            <li className="px-4 py-10 text-center text-gray-500">{tr('No hay películas, series ni artistas con ese nombre.')}</li>
           )}
         </ul>
 
         <div className="px-4 py-2 border-t border-gray-800 text-xs text-gray-500 hidden sm:flex gap-4">
-          <span>↑ ↓ moverse</span><span>Enter abrir</span><span>Esc cerrar</span><span>Ctrl + K buscar desde cualquier parte</span>
+          <span>{tr('↑ ↓ moverse')}</span><span>{tr('Enter abrir')}</span><span>{tr('Esc cerrar')}</span><span>{tr('Ctrl + K buscar desde cualquier parte')}</span>
         </div>
       </div>
     </div>

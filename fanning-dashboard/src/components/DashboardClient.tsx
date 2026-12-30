@@ -1,5 +1,7 @@
 "use client";
 
+import dynamic from 'next/dynamic';
+import { tr, trp } from '@/lib/idioma';
 import React, { useDeferredValue, useEffect, useMemo, useState, useSyncExternalStore } from 'react';
 import Link from 'next/link';
 import { Film, BookOpen, Sparkles, TrendingUp, MessageSquare, Crown, Shapes, X } from 'lucide-react';
@@ -7,21 +9,35 @@ import { Film, BookOpen, Sparkles, TrendingUp, MessageSquare, Crown, Shapes, X }
 import { miles, porcentaje } from '@/lib/formato';
 import { comprension } from '@/lib/stats';
 import MovieCard, { type ArtistaEnCarta } from '@/components/ui/MovieCard';
-import SearchModal from '@/components/ui/SearchModal';
 import EvolucionComprension, { type TandaResumen } from '@/components/charts/EvolucionComprension';
 import ReinaDelDia, { type CandidatoDelDia } from '@/components/realeza/ReinaDelDia';
 import HeroPortada from '@/components/portada/HeroPortada';
 import PalabraDelDia from '@/components/portada/PalabraDelDia';
 import TarjetaMetrica, { TONOS, type PuntoSerie } from '@/components/portada/TarjetaMetrica';
-import { PortadaAnio, PortadaData } from '@/types/manifest';
+import { PortadaAnio, PortadaCompacta, PortadaData } from '@/types/manifest';
 import { agrupar, hrefArtista, ordenGrupo } from '@/lib/realeza';
 import { transicionPoster } from '@/lib/transiciones';
 import FondoAnimado from '@/components/ui/FondoAnimado';
+import { usePorPartes } from '@/components/ui/PorPartes';
+
+// Se descarga al abrirse: no hace falta para ver la página.
+const SearchModal = dynamic(() => import('@/components/ui/SearchModal'));
 
 const VACIO: PortadaAnio = {
   totalWords: 0, totalDialogues: 0, uniqueMovies: 0,
   topWord: { word: 'N/A', count: 0, translation: '' }, topList: [], movieList: [],
 };
+
+// Rearma la lista de cada ciclo con los títulos del histórico (ver PortadaCompacta).
+function desplegar({ all, ciclos }: PortadaCompacta): PortadaData {
+  return {
+    all,
+    ...Object.fromEntries(Object.entries(ciclos).map(([anio, { titulos, ...cifras }]) => [anio, {
+      ...cifras,
+      movieList: titulos.map(([i, count, lineas]) => ({ ...all.movieList[i], count, dialogues: lineas ?? undefined })),
+    }])),
+  };
+}
 
 function aniosDisponibles(portada: PortadaData): string[] {
   return ['all', ...Object.keys(portada).filter(k => k !== 'all').sort()];
@@ -50,14 +66,15 @@ const anioEnUrl = () => new URLSearchParams(window.location.search).get('year') 
 const anioDelBuild = () => 'all';
 
 interface PropsPortada {
-  portada: PortadaData;
+  portada: PortadaCompacta;
   tandas: TandaResumen[];
   artistas: ArtistasPorNombre;
   delDia: CandidatoDelDia[];
   hoy: string;               // fecha del build; en el navegador se usa la de ese día
 }
 
-export default function DashboardClient({ portada, tandas, artistas, delDia, hoy }: PropsPortada) {
+export default function DashboardClient({ portada: compacta, tandas, artistas, delDia, hoy }: PropsPortada) {
+  const portada = useMemo(() => desplegar(compacta), [compacta]);
   const pedido = useSyncExternalStore(suscribirAnio, anioEnUrl, anioDelBuild);
   const [showSearch, setShowSearch] = useState(false);
   const [artista, setArtista] = useState<string | null>(null);
@@ -77,9 +94,9 @@ export default function DashboardClient({ portada, tandas, artistas, delDia, hoy
         return { etiqueta: c, valor, texto: texto(valor) };
       });
     return {
-      palabras: de(d => d.totalWords, n => `${miles(n)} palabras`),
-      lineas: de(d => d.totalDialogues, n => `${miles(n)} líneas`),
-      titulos: de(d => d.uniqueMovies, n => `${miles(n)} títulos`),
+      palabras: de(d => d.totalWords, n => trp`${miles(n)} palabras`),
+      lineas: de(d => d.totalDialogues, n => trp`${miles(n)} líneas`),
+      titulos: de(d => d.uniqueMovies, n => trp`${miles(n)} títulos`),
       comprension: de(d => comprension(d.totalDialogues, d.totalWords), n => porcentaje(n)),
     };
   }, [availableYears, portada]);
@@ -132,6 +149,8 @@ export default function DashboardClient({ portada, tandas, artistas, delDia, hoy
     ));
   }, [filtroCatalogo, stats.movieList, artistas]);
 
+  const { cuantos, verMas } = usePorPartes(catalogo.length, 24, `inicio:${selectedYear}:${filtroCatalogo ?? ''}`);
+
   // Pósters para el mosaico del encabezado.
   const posters = useMemo(
     () => (portada.all?.movieList ?? []).map(m => m.posterUrl).filter((u): u is string => !!u).slice(0, 42),
@@ -179,29 +198,29 @@ export default function DashboardClient({ portada, tandas, artistas, delDia, hoy
               : "bg-gray-900 text-gray-400 hover:text-white hover:bg-gray-800"
               }`}
           >
-            {year === "all" ? "Histórico Global" : `Ciclo ${year}`}
+            {year === "all" ? tr("Histórico Global") : trp`Ciclo ${year}`}
           </button>
         ))}
       </div>
 
       {/* Tarjetas de métricas: el número sube al cargar y abajo va cada ciclo */}
       <div className={`grid grid-cols-1 md:grid-cols-2 ${selectedYear === 'all' ? 'lg:grid-cols-4' : 'lg:grid-cols-5'} gap-6 mb-10`}>
-        <TarjetaMetrica titulo="Total Extraído" icono={BookOpen} tono="azul" valor={stats.totalWords} formato={miles}
-          nota={`Palabras en ${selectedYear === 'all' ? 'total' : selectedYear}`} serie={series.palabras} elegido={elegido} />
-        <TarjetaMetrica titulo="Líneas de Diálogo" icono={MessageSquare} tono="verde" valor={stats.totalDialogues} formato={miles}
-          nota={`Líneas totales en ${selectedYear === 'all' ? 'histórico' : selectedYear}`} serie={series.lineas} elegido={elegido} />
-        <TarjetaMetrica titulo="Películas / Series" icono={Film} tono="morado" valor={stats.uniqueMovies} formato={miles}
-          nota="Obras únicas visualizadas" serie={series.titulos} elegido={elegido} />
+        <TarjetaMetrica titulo={tr("Total Extraído")} icono={BookOpen} tono="azul" valor={stats.totalWords} formato={miles}
+          nota={trp`Palabras en ${selectedYear === 'all' ? tr('total') : selectedYear}`} serie={series.palabras} elegido={elegido} />
+        <TarjetaMetrica titulo={tr("Líneas de Diálogo")} icono={MessageSquare} tono="verde" valor={stats.totalDialogues} formato={miles}
+          nota={trp`Líneas totales en ${selectedYear === 'all' ? tr('histórico') : selectedYear}`} serie={series.lineas} elegido={elegido} />
+        <TarjetaMetrica titulo={tr("Películas / Series")} icono={Film} tono="morado" valor={stats.uniqueMovies} formato={miles}
+          nota={tr("Obras únicas visualizadas")} serie={series.titulos} elegido={elegido} />
 
         <div className={`borde-giratorio bg-gray-900 border border-gray-800 p-6 rounded-2xl shadow-xl transition-all duration-300 hover:-translate-y-0.5 ${TONOS.rosa.hover}`}
           style={{ '--tono-borde': TONOS.rosa.trazo } as React.CSSProperties}>
           <div className="flex justify-between items-start mb-4">
-            <h3 className="text-gray-400 font-medium">Más Frecuente</h3>
+            <h3 className="text-gray-400 font-medium">{tr('Más Frecuente')}</h3>
             <div className={`p-2 rounded-lg ${TONOS.rosa.icono}`}><TrendingUp size={20} /></div>
           </div>
           <p className="text-2xl font-bold capitalize truncate">{stats.topWord.word}</p>
           {stats.topWord.translation && <p className="text-sm text-gray-400 italic truncate">{stats.topWord.translation}</p>}
-          <p className={`text-sm mt-2 ${TONOS.rosa.nota}`}>{miles(stats.topWord.count)} apariciones</p>
+          <p className={`text-sm mt-2 ${TONOS.rosa.nota}`}>{miles(stats.topWord.count)}{tr(' apariciones')}</p>
           {stats.topList.length > 1 && (
             <ul className="mt-4 flex flex-wrap gap-1.5">
               {stats.topList.slice(1, 5).map(w => (
@@ -213,8 +232,8 @@ export default function DashboardClient({ portada, tandas, artistas, delDia, hoy
         </div>
 
         {selectedYear !== 'all' && (
-          <TarjetaMetrica titulo="Comprensión Global" icono={Sparkles} tono="cian" valor={pctAnual} formato={n => porcentaje(n)}
-            nota={`Porcentaje en ${selectedYear}`} serie={series.comprension} elegido={elegido} forma="linea" />
+          <TarjetaMetrica titulo={tr("Comprensión Global")} icono={Sparkles} tono="cian" valor={pctAnual} formato={n => porcentaje(n)}
+            nota={trp`Porcentaje en ${selectedYear}`} serie={series.comprension} elegido={elegido} forma="linea" />
         )}
       </div>
 
@@ -224,7 +243,7 @@ export default function DashboardClient({ portada, tandas, artistas, delDia, hoy
         {/* Evolución de la comprensión */}
         <div className="lg:col-span-2 bg-gray-900 border border-gray-800 p-6 rounded-2xl shadow-xl">
           <h3 className="text-xl font-bold mb-6 flex items-center gap-2">
-            <TrendingUp className="text-purple-500" size={24} /> ¿Entiendes cada vez más?
+            <TrendingUp className="text-purple-500" size={24} />{tr(' ¿Entiendes cada vez más?')}
           </h3>
           <EvolucionComprension tandas={tandas} anio={selectedYear} />
         </div>
@@ -236,8 +255,8 @@ export default function DashboardClient({ portada, tandas, artistas, delDia, hoy
             <table className="w-full text-left">
               <thead>
                 <tr className="text-gray-400 border-b border-gray-800">
-                  <th className="pb-3 font-medium">Palabra</th>
-                  <th className="pb-3 font-medium text-right">Rep.</th>
+                  <th className="pb-3 font-medium">{tr('Palabra')}</th>
+                  <th className="pb-3 font-medium text-right">{tr('Rep.')}</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-gray-800">
@@ -263,7 +282,7 @@ export default function DashboardClient({ portada, tandas, artistas, delDia, hoy
       <div className="mt-12">
         <div className="mb-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-gray-800 pb-4">
           <h2 className="text-2xl font-bold flex items-center gap-2">
-            <Film className="text-pink-500" size={28} /> Catálogo de Visualización {selectedYear !== 'all' ? `(${selectedYear})` : ''}
+            <Film className="text-pink-500" size={28} />{tr(' Catálogo de Visualización ')}{selectedYear !== 'all' ? `(${selectedYear})` : ''}
           </h2>
           {(gruposFiltro.length > 0 || miscelanea > 0) && (
             <div className="flex items-center gap-2 flex-wrap">
@@ -273,10 +292,10 @@ export default function DashboardClient({ portada, tandas, artistas, delDia, hoy
                   ? 'bg-amber-400 text-gray-950 border-amber-300'
                   : 'bg-amber-500/10 text-amber-300 border-amber-400/30'}`}>
                 {esMiscelanea ? <Shapes size={14} aria-hidden /> : <Crown size={14} aria-hidden />}
-                <span className="sr-only">Ver solo los títulos de un miembro de la Realeza, o los que no tienen a nadie</span>
+                <span className="sr-only">{tr('Ver solo los títulos de un miembro de la Realeza, o los que no tienen a nadie')}</span>
                 <select value={filtro ?? ''} onChange={e => setArtista(e.target.value || null)}
                   className="bg-transparent outline-none cursor-pointer pr-2 max-w-60">
-                  <option value="" className="bg-gray-900 text-gray-100">Con alguien de la Realeza…</option>
+                  <option value="" className="bg-gray-900 text-gray-100">{tr('Con alguien de la Realeza…')}</option>
                   {gruposFiltro.map(g => (
                     <optgroup key={g.nombre} label={g.nombre} className="bg-gray-900 text-gray-400">
                       {g.miembros.map(([n, c]) => (
@@ -285,16 +304,16 @@ export default function DashboardClient({ portada, tandas, artistas, delDia, hoy
                     </optgroup>
                   ))}
                   {miscelanea > 0 && (
-                    <optgroup label="El resto" className="bg-gray-900 text-gray-400">
-                      <option value={MISCELANEA} className="bg-gray-900 text-gray-100">Miscelánea ({miscelanea})</option>
+                    <optgroup label={tr("El resto")} className="bg-gray-900 text-gray-400">
+                      <option value={MISCELANEA} className="bg-gray-900 text-gray-100">{tr('Miscelánea (')}{miscelanea})</option>
                     </optgroup>
                   )}
                 </select>
               </label>
               {filtro && (
                 <>
-                  {!esMiscelanea && <Link href={hrefArtista(filtro)} className="text-sm text-amber-300 hover:underline">Ver su página</Link>}
-                  <button onClick={() => setArtista(null)} className="text-gray-400 hover:text-white p-1" aria-label="Quitar el filtro">
+                  {!esMiscelanea && <Link href={hrefArtista(filtro)} className="text-sm text-amber-300 hover:underline">{tr('Ver su página')}</Link>}
+                  <button onClick={() => setArtista(null)} className="text-gray-400 hover:text-white p-1" aria-label={tr("Quitar el filtro")}>
                     <X size={16} />
                   </button>
                 </>
@@ -304,8 +323,9 @@ export default function DashboardClient({ portada, tandas, artistas, delDia, hoy
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8 gap-6">
-          {catalogo}
+          {catalogo.slice(0, cuantos)}
         </div>
+        {verMas}
       </div>
     </div>
   );

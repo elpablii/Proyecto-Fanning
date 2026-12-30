@@ -1,3 +1,4 @@
+import { hoyEn } from '@/lib/zona';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import ArtistaClient, { type TituloEnPagina, type Vecino } from '@/components/realeza/ArtistaClient';
@@ -64,7 +65,7 @@ export default async function ArtistaPage({ params }: { params: Promise<{ slug: 
       anterior={vecino(orden[(i - 1 + orden.length) % orden.length])}
       siguiente={vecino(orden[(i + 1) % orden.length])}
       // Fecha local del build; en el navegador se cambia por la de ese día (ver useHoy).
-      hoy={new Date().toLocaleDateString('sv')}
+      hoy={hoyEn()}
     />
   );
 }

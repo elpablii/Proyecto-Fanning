@@ -1,13 +1,17 @@
 import { getDiccionario, getFrasesDiccionario, getTodos } from '@/lib/data';
-import { slugsDiccionario } from '@/lib/diccionario';
+import { CANDIDATAS_DEL_DIA, slugsDiccionario } from '@/lib/diccionario';
 import { hrefTitulo } from '@/lib/realeza';
 import type { PalabraDelDia } from '@/components/portada/PalabraDelDia';
 
-// Las candidatas a palabra o frase del día, como un JSON aparte que se genera en el build.
-// La portada lo pide al abrirse y elige la de hoy con la fecha del navegador (una por día, en orden).
+// Las candidatas a palabra o frase del día, cada una en un JSON que se genera en el build.
+// La portada pide solo la de hoy, con la fecha del navegador (una por día, en orden).
 export const dynamic = 'force-static';
+export const dynamicParams = false;
 
-const CANDIDATAS = 366;
+export function generateStaticParams() {
+  return Array.from({ length: CANDIDATAS_DEL_DIA }, (_, n) => ({ n: String(n) }));
+}
+
 // Las acotaciones ("[menacing music playing]"), siglas, insultos y palabras de otro idioma no van.
 const FUERA = new Set(['acotacion', 'sigla', 'despectivo']);
 
@@ -19,7 +23,9 @@ function huella(texto: string): number {
   return h >>> 0;
 }
 
-export function GET() {
+let listas: PalabraDelDia[] | null = null;   // se arman una vez y sirven para todas
+function candidatasDelDia(): PalabraDelDia[] {
+  if (listas) return listas;
   const { titulos, tandas, palabras } = getDiccionario();
   const frases = getFrasesDiccionario();
   const slugs = slugsDiccionario(palabras);
@@ -40,5 +46,12 @@ export function GET() {
     });
   });
   candidatas.sort((a, b) => huella(a.palabra) - huella(b.palabra) || a.slug.localeCompare(b.slug));
-  return Response.json(candidatas.slice(0, CANDIDATAS));
+  listas = candidatas.slice(0, CANDIDATAS_DEL_DIA);
+  return listas;
+}
+
+export async function GET(_pedido: Request, { params }: { params: Promise<{ n: string }> }) {
+  const candidatas = candidatasDelDia();
+  // Si hubiera menos candidatas que días, se repiten desde el comienzo.
+  return Response.json(candidatas[Number((await params).n) % candidatas.length] ?? null);
 }

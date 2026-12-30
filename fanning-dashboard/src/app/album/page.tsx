@@ -1,3 +1,4 @@
+import { hoyEn } from '@/lib/zona';
 import AlbumClient, { type Lamina, type PaginaAlbum } from '@/components/album/AlbumClient';
 import { getLineaDeTiempo, getRealezaDeTitulo, getTandasFuturas, getTodos } from '@/lib/data';
 import { hrefTitulo } from '@/lib/realeza';
@@ -57,5 +58,5 @@ export default function AlbumPage() {
   }
 
   // Fecha local del build; en el navegador se cambia por la de ese día (ver useHoy).
-  return <AlbumClient paginas={paginas} hoy={new Date().toLocaleDateString('sv')} />;
+  return <AlbumClient paginas={paginas} hoy={hoyEn()} />;
 }

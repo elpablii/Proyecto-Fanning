@@ -1,11 +1,13 @@
 "use client";
 
+import { tr, trp } from '@/lib/idioma';
 import React, { useRef, useState, ViewTransition } from 'react';
 import Link from 'next/link';
 import { ArrowRight, Briefcase, Clapperboard, Crown, Film, Heart, Mic, Music, PenLine, RotateCw, User, Wrench, type LucideIcon } from 'lucide-react';
 import { duracion, miles, porcentaje } from '@/lib/formato';
 import { tmdb } from '@/lib/tmdb';
 import { cuandoLlega, grupoDe, hrefArtista, hrefTitulo, NOMBRE_RANGO, nombreProximo, PAPELES, slugArtista, type Artista, type EstadisticasArtista, type IdGrupo, type Papel, type Proximo } from '@/lib/realeza';
+import { useReverso } from '@/components/realeza/useReverso';
 import Cumpleanos from '@/components/realeza/Cumpleanos';
 import { transicionArtista } from '@/lib/transiciones';
 
@@ -53,6 +55,7 @@ function Dato({ etiqueta, valor, color }: { etiqueta: string; valor: string; col
 export default function CartaReal({ artista, hoy, grande = false }: { artista: ArtistaSalon; hoy: string; grande?: boolean }) {
   const carta = useRef<HTMLDivElement>(null);
   const [volteada, setVolteada] = useState(false);
+  const [conReverso, prepararReverso] = useReverso();
   const grupo = grupoDe(artista);
   const superior = grupo === 'supremos' || grupo === 'platonicos';
   const Icono = grupo === 'platonicos' ? Heart : Crown;
@@ -80,7 +83,7 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
     el.style.setProperty('--rx', '0deg');
     el.style.setProperty('--ry', '0deg');
   };
-  const voltear = () => setVolteada(v => !v);
+  const voltear = () => { prepararReverso(); setVolteada(v => !v); };
 
   const cara = `absolute inset-0 backface-hidden rounded-2xl ${MARCO[grupo]}`;
   const interior = 'relative h-full rounded-[13px] overflow-hidden bg-gray-900';
@@ -92,9 +95,10 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
         role="button"
         tabIndex={0}
         aria-pressed={volteada}
-        aria-label={`${artista.nombre}, ${RANGO[grupo]}. ${volteada ? 'Ver la foto' : 'Ver sus datos en el proyecto'}`}
+        aria-label={`${artista.nombre}, ${RANGO[grupo]}. ${volteada ? tr('Ver la foto') : tr('Ver sus datos en el proyecto')}`}
         onClick={voltear}
         onKeyDown={e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); voltear(); } }}
+        onPointerEnter={prepararReverso}
         onPointerMove={mover}
         onPointerLeave={soltar}
         style={{ '--giro': volteada ? '180deg' : '0deg' } as React.CSSProperties}
@@ -123,7 +127,7 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
             <div className="absolute inset-0 bg-linear-to-t from-black via-black/30 to-transparent" />
             <div className={`absolute inset-0 pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-300 ${superior ? 'holo-real' : 'reflejo-real'}`} />
 
-            <span className={`absolute top-3 left-3 rounded-full bg-black/50 backdrop-blur-sm p-1.5 border border-white/10 ${colorIcono}`}>
+            <span className={`absolute top-3 left-3 rounded-full bg-black/65 p-1.5 border border-white/10 ${colorIcono}`}>
               <Icono size={grande ? 18 : 14} fill={grupo === 'platonicos' ? 'currentColor' : 'none'} aria-hidden />
             </span>
             <RotateCw size={14} className="absolute top-3 right-3 text-white/40 group-hover:text-white/80 transition" aria-hidden />
@@ -135,17 +139,17 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
               <h3 className={`font-real font-bold text-white leading-tight drop-shadow-lg ${grande ? 'text-xl sm:text-2xl' : 'text-base'}`}>{artista.nombre}</h3>
               <p className={`text-gray-300 mt-0.5 ${grande ? 'text-xs' : 'text-[11px]'}`}>
                 {stats.titulos.length
-                  ? `${stats.titulos.length} ${stats.titulos.length === 1 ? 'título' : 'títulos'} · ${miles(stats.palabras)} palabras`
+                  ? trp`${stats.titulos.length} ${stats.titulos.length === 1 ? tr('título') : tr('títulos')} · ${miles(stats.palabras)} palabras`
                   : artista.proximo?.tandas.length
-                    ? `Llega en la Tanda ${artista.proximo.tandas[0]}`
-                    : 'Aún sin títulos en el proyecto'}
+                    ? trp`Llega en la Tanda ${artista.proximo.tandas[0]}`
+                    : tr('Aún sin títulos en el proyecto')}
               </p>
             </div>
           </div>
         </div>
 
         {/* ---------- Reverso: sus datos en el proyecto ---------- */}
-        <div className={`${cara} rotate-y-180`} inert={!volteada}>
+        {conReverso && <div className={`${cara} rotate-y-180`} inert={!volteada}>
           {/* Volteada, es el reverso el que vuela a la página del artista (el frente se vería al revés). */}
           <ViewTransition name={volteada ? transicionArtista(artista.nombre) : undefined} share="morph" default="none">
           <div className={interior}>
@@ -158,7 +162,7 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
                 <h3 className={`font-real font-bold text-white leading-tight ${grande ? 'text-lg' : 'text-sm'}`}>{artista.nombre}</h3>
                 <Link href={hrefArtista(artista.nombre)} onClick={e => e.stopPropagation()}
                   className={`inline-flex items-center gap-1 mt-1 font-semibold hover:underline ${colorIcono} ${grande ? 'text-xs' : 'text-[10px]'}`}>
-                  Ver su página <ArrowRight size={grande ? 12 : 10} />
+                  {tr('Ver su página ')}<ArrowRight size={grande ? 12 : 10} />
                 </Link>
               </div>
               <Cumpleanos artista={artista} hoy={hoy} />
@@ -166,17 +170,17 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
               {stats.titulos.length ? (
                 <>
                   <dl className="grid grid-cols-2 gap-1.5">
-                    <Dato etiqueta="Palabras" valor={miles(stats.palabras)} color="text-pink-400" />
-                    <Dato etiqueta="Líneas" valor={miles(stats.lineas)} color="text-emerald-400" />
-                    <Dato etiqueta="Comprensión" valor={porcentaje(stats.comprension, 1)} color="text-cyan-400" />
-                    <Dato etiqueta="Nivel" valor={stats.nivel ?? '—'} color="text-purple-400" />
+                    <Dato etiqueta={tr("Palabras")} valor={miles(stats.palabras)} color="text-pink-400" />
+                    <Dato etiqueta={tr("Líneas")} valor={miles(stats.lineas)} color="text-emerald-400" />
+                    <Dato etiqueta={tr("Comprensión")} valor={porcentaje(stats.comprension, 1)} color="text-cyan-400" />
+                    <Dato etiqueta={tr("Nivel")} valor={stats.nivel ?? '—'} color="text-purple-400" />
                     <div className="col-span-2">
-                      <Dato etiqueta="En pantalla" valor={duracion(stats.minutos)} color="text-amber-300" />
+                      <Dato etiqueta={tr("En pantalla")} valor={duracion(stats.minutos)} color="text-amber-300" />
                     </div>
                   </dl>
                   <div className="mt-auto">
                     <p className="text-[9px] uppercase tracking-wider text-gray-400">
-                      {stats.titulos.length} {stats.titulos.length === 1 ? 'título' : 'títulos'}
+                      {stats.titulos.length} {stats.titulos.length === 1 ? tr('título') : tr('títulos')}
                     </p>
                     <p className="text-[10px] text-gray-500 mb-1 leading-snug">{resumenPapeles(stats)}</p>
                     <ul className="flex flex-wrap gap-1">
@@ -207,14 +211,14 @@ export default function CartaReal({ artista, hoy, grande = false }: { artista: A
               ) : (
                 <p className="mt-auto text-gray-400 italic">
                   {artista.proximo
-                    ? <>Llega con <span className="not-italic font-semibold text-gray-200">{nombreProximo(artista.proximo)}</span>: {cuandoLlega(artista.proximo)}.</>
-                    : 'Todavía no aparece en ningún título del proyecto. ¡Su momento llegará!'}
+                    ? <>{tr('Llega con ')}<span className="not-italic font-semibold text-gray-200">{nombreProximo(artista.proximo)}</span>: {cuandoLlega(artista.proximo)}.</>
+                    : tr('Todavía no aparece en ningún título del proyecto. ¡Su momento llegará!')}
                 </p>
               )}
             </div>
           </div>
           </ViewTransition>
-        </div>
+        </div>}
       </div>
     </div>
   );

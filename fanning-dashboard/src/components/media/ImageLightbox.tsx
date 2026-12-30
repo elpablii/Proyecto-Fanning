@@ -1,3 +1,4 @@
+import { tr } from '@/lib/idioma';
 import React from 'react';
 import { X } from 'lucide-react';
 
@@ -9,7 +10,7 @@ export default function ImageLightbox({ src, onClose }: { src: string | null; on
       <button
         onClick={onClose}
         className="absolute top-6 right-6 text-white/60 hover:text-white p-2 transition-colors bg-white/10 hover:bg-white/20 rounded-full"
-        aria-label="Cerrar"
+        aria-label={tr("Cerrar")}
       >
         <X size={24} />
       </button>

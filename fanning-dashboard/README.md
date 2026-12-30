@@ -38,3 +38,9 @@ Para agregar o quitar películas y series, ver el `README.md` de la raíz.
 | `src/lib/formato.ts` | Formato de números (punto de miles) |
 | `src/lib/clima.ts` | El clima de la portada: se pide solo al tocar el botón, a Open-Meteo y BigDataCloud (sin clave) |
 | `src/types/manifest.ts` | Tipos de los datos de `data/manifest.json` |
+
+## Idioma y zona horaria
+
+- El código se escribe en español y los textos visibles van con `tr('…')` o, con valores, ``trp`${n} palabras` `` (`src/lib/idioma.ts`). En componentes de servidor: `<T>…</T>`.
+- La versión en inglés de cada texto va en `src/lib/textos-en.ts`. Si falta, se ve en español.
+- Para saber qué día es hoy: `useHoy` en el navegador y `hoyEn()` en el servidor (`src/lib/zona.ts`), nunca `new Date()` directo.

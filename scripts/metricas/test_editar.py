@@ -153,3 +153,30 @@ def test_nacimiento_y_foto_de_la_realeza():
     url = 'https://image.tmdb.org/t/p/w500/abc.jpg'
     assert E.leer_foto(url) == url
     assert falla(E.leer_foto, '/realeza/no-existe-esta-foto.jpg')
+
+
+def test_origen_de_la_realeza():
+    import origen_realeza as O
+    assert O.limpiar_lugar('Gary, Indiana, USA') == 'Gary, Indiana'
+    assert O.limpiar_lugar('Wellington, New Zealand') == 'Wellington'
+    assert O.lugar_en_espanol('Philadelphia, Pennsylvania') == 'Filadelfia, Pensilvania'
+    assert O.lugar_en_espanol('Washington, D.C.') == 'Washington D. C.'
+    assert E.leer_paises('us, GB us') == ['US', 'GB']
+    assert falla(E.leer_paises, 'Chile')
+    a = {'nombre': 'X', 'origen': {'pais': 'US', 'lugar': 'Bath', 'lugar_en': 'Bath, UK'}}
+    E.cambiar_origen(a, lugar='Londres | London', nacionalidades='gb')
+    assert a['origen'] == {'lugar': 'Londres', 'lugar_en': 'London', 'pais': 'US', 'nacionalidades': ['GB']}
+
+
+def test_personajes_a_mano():
+    import personajes as P
+    ficha = {'titulo': 'Pan Am', 'realeza_manual': {'Ashley Greene': ['actua']}, 'personajes_manual': {'Ashley Greene': ['Amanda Mason']}}
+    papeles = {}
+    P.agregar_manuales('Ashley Greene', [ficha], papeles)
+    P.agregar_manuales('Margot Robbie', [ficha], papeles)
+    assert papeles == {'Pan Am': {'titulo': 'Pan Am', 'personajes': ['Amanda Mason'], 'papel': 'actua'}}
+
+
+def test_copias_livianas():
+    import fotos
+    assert fotos.copias('a/cj.jpg') == {342: 'a/cj-342.webp', 1280: 'a/cj-1280.webp'}

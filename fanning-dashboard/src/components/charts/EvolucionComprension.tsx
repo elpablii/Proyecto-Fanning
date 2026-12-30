@@ -1,5 +1,6 @@
 "use client";
 
+import { tr, trp } from '@/lib/idioma';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Clock, Flag, Sparkles } from 'lucide-react';
 import { miles, porcentaje } from '@/lib/formato';
@@ -19,9 +20,9 @@ export interface TandaResumen {
 }
 
 const PARTES_INGLES = [
-  { clave: 'vista', nombre: 'Primera vista', color: 'bg-purple-400' },
-  { clave: 'repaso', nombre: 'Repaso diario del vocabulario', color: 'bg-pink-400' },
-  { clave: 'revision', nombre: 'Segunda vista', color: 'bg-sky-400' },
+  { clave: 'vista', get nombre() { return tr('Primera vista'); }, color: 'bg-purple-400' },
+  { clave: 'repaso', get nombre() { return tr('Repaso diario del vocabulario'); }, color: 'bg-pink-400' },
+  { clave: 'revision', get nombre() { return tr('Segunda vista'); }, color: 'bg-sky-400' },
 ] as const;
 
 // Tendencia: comprensión de las últimas VENTANA tandas juntas (misma fórmula que el resto
@@ -49,9 +50,9 @@ function Detalle({ p }: { p: Punto }) {
     <div className="bg-gray-950/95 border border-gray-700 rounded-xl p-3 shadow-xl text-sm">
       <p className="font-semibold text-white">{p.title}</p>
       <p className="text-xs text-gray-500 mb-2">{p.date}</p>
-      <p className="text-gray-300">Comprensión: <span className="font-semibold text-white">{porcentaje(p.comprension)}</span></p>
-      <p className="text-gray-300">Tendencia: <span className="font-semibold text-white">{porcentaje(p.tendencia)}</span></p>
-      <p className="text-gray-400">{miles(p.palabras)} palabras</p>
+      <p className="text-gray-300">{tr('Comprensión: ')}<span className="font-semibold text-white">{porcentaje(p.comprension)}</span></p>
+      <p className="text-gray-300">{tr('Tendencia: ')}<span className="font-semibold text-white">{porcentaje(p.tendencia)}</span></p>
+      <p className="text-gray-400">{miles(p.palabras)}{tr(' palabras')}</p>
       <p className="text-xs text-gray-500 mt-2 line-clamp-3">{p.titulos.join(' · ')}</p>
     </div>
   );
@@ -207,14 +208,14 @@ export default function EvolucionComprension({ tandas, anio }: { tandas: TandaRe
       {inicio !== null && fin !== null && (
         <div>
           <p className="text-sm text-gray-400">
-            Comprensión de tus primeras {ventana} tandas {anio === 'all' ? '' : `de ${anio} `}frente a las últimas {ventana}
+            {tr('Comprensión de tus primeras ')}{ventana}{tr(' tandas ')}{anio === 'all' ? '' : `de ${anio} `}{tr('frente a las últimas ')}{ventana}
           </p>
           <p className="text-3xl sm:text-4xl font-bold text-white mt-1 flex flex-wrap items-baseline gap-x-3">
             <span className="text-gray-400">{porcentaje(inicio, 1)}</span>
             <span className="text-gray-600 text-2xl">→</span>
             <span>{porcentaje(fin, 1)}</span>
             <span className={`text-base font-semibold ${fin >= inicio ? 'text-emerald-400' : 'text-orange-400'}`}>
-              {fin >= inicio ? '+' : '−'}{porcentaje(Math.abs(Math.round(fin * 10) - Math.round(inicio * 10)) / 10, 1).replace('%', '')} puntos
+              {fin >= inicio ? '+' : '−'}{porcentaje(Math.abs(Math.round(fin * 10) - Math.round(inicio * 10)) / 10, 1).replace('%', '')}{tr(' puntos')}
             </span>
           </p>
         </div>
@@ -223,21 +224,21 @@ export default function EvolucionComprension({ tandas, anio }: { tandas: TandaRe
       {/* Comprensión por tanda */}
       <div>
         <div className="flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-gray-400 mb-2">
-          <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-gray-500" /> Cada tanda</span>
-          <span className="flex items-center gap-1.5"><span className="w-4 h-0.5 rounded bg-purple-400" /> Tendencia (últimas {VENTANA} tandas)</span>
-          {rango && <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-purple-500/15 border border-purple-500/30" /> Ciclo {anio}</span>}
+          <span className="flex items-center gap-1.5"><span className="w-2.5 h-2.5 rounded-full bg-gray-500" />{tr(' Cada tanda')}</span>
+          <span className="flex items-center gap-1.5"><span className="w-4 h-0.5 rounded bg-purple-400" />{tr(' Tendencia (últimas ')}{VENTANA}{tr(' tandas)')}</span>
+          {rango && <span className="flex items-center gap-1.5"><span className="w-3 h-3 rounded-sm bg-purple-500/15 border border-purple-500/30" />{tr(' Ciclo ')}{anio}</span>}
         </div>
-        <div className="h-72 w-full" role="img" aria-label="Comprensión por tanda y su tendencia">
+        <div className="h-72 w-full" role="img" aria-label={tr("Comprensión por tanda y su tendencia")}>
           <Grafico puntos={puntos} piso={piso} techo={techo} rango={rango} />
         </div>
-        <p className="text-xs text-gray-500 mt-1">Eje horizontal: número de tanda. Pasa el cursor (o toca) sobre el gráfico para ver cada tanda.</p>
+        <p className="text-xs text-gray-500 mt-1">{tr('Eje horizontal: número de tanda. Pasa el cursor (o toca) sobre el gráfico para ver cada tanda.')}</p>
       </div>
 
       {/* Datos que dan escala */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-        <Tarjeta icono={Clock} titulo={`Horas en inglés${anio === 'all' ? '' : ` (${anio})`}`}>
+        <Tarjeta icono={Clock} titulo={trp`Horas en inglés${anio === 'all' ? '' : ` (${anio})`}`}>
           <p className="text-2xl font-bold text-white">{miles(Math.round(minutos / 60))} h</p>
-          <p className="text-xs text-gray-500">≈ {miles(Math.round(minutos / 60 / 24))} días seguidos</p>
+          <p className="text-xs text-gray-500">≈ {miles(Math.round(minutos / 60 / 24))}{tr(' días seguidos')}</p>
           {minutos > 0 && (
             <div className="pt-2 space-y-1.5">
               <div className="flex h-2 rounded-full overflow-hidden gap-0.5">
@@ -257,7 +258,7 @@ export default function EvolucionComprension({ tandas, anio }: { tandas: TandaRe
             </div>
           )}
         </Tarjeta>
-        <Tarjeta icono={Sparkles} titulo={`Mejor tanda${anio === 'all' ? '' : ` (${anio})`}`}>
+        <Tarjeta icono={Sparkles} titulo={trp`Mejor tanda${anio === 'all' ? '' : ` (${anio})`}`}>
           {mejor && (
             <>
               <p className="text-2xl font-bold text-white">{porcentaje(comprensionDe([mejor]))}</p>
@@ -265,7 +266,7 @@ export default function EvolucionComprension({ tandas, anio }: { tandas: TandaRe
             </>
           )}
         </Tarjeta>
-        <Tarjeta icono={Flag} titulo="Hitos de palabras">
+        <Tarjeta icono={Flag} titulo={tr("Hitos de palabras")}>
           <ul className="space-y-1">
             {hitos.map(h => (
               <li key={h.meta} className="flex items-baseline justify-between gap-2 text-sm">

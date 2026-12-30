@@ -37,7 +37,18 @@
         "personaje": "Oskar Schindler",
         "segundo": 10727
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Ballymena, Condado de Antrim, Irlanda del Norte",
+      "lugar_en": "Ballymena, County Antrim, Northern Ireland",
+      "pais": "GB",
+      "nacionalidades": [
+        "GB",
+        "IE",
+        "US"
+      ],
+      "nombre_completo": "William John Neeson"
+    }
   },
   {
     "nombre": "Colman Domingo",
@@ -54,7 +65,15 @@
         "episodio": "SP01",
         "segundo": 1972
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Filadelfia, Pensilvania",
+      "lugar_en": "Philadelphia, Pennsylvania",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Michael Jackson",
@@ -63,7 +82,15 @@
     "tmdb": 82702,
     "foto": "https://image.tmdb.org/t/p/w500/7n395uswvEXjVLk7784q8yxugvx.jpg",
     "nacimiento": "1958-08-29",
-    "fallecimiento": "2009-06-25"
+    "fallecimiento": "2009-06-25",
+    "origen": {
+      "lugar": "Gary, Indiana",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Michael Joseph Jackson"
+    }
   },
   {
     "nombre": "Taylor Swift",
@@ -91,7 +118,16 @@
         "personaje": "Ella misma",
         "segundo": 894
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "West Reading, Pensilvania",
+      "lugar_en": "West Reading, Pennsylvania",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Taylor Alison Swift"
+    }
   },
   {
     "nombre": "Margot Robbie",
@@ -131,7 +167,15 @@
         "personaje": "Tonya Harding",
         "segundo": 6651
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Dalby, Queensland",
+      "pais": "AU",
+      "nacionalidades": [
+        "AU"
+      ],
+      "nombre_completo": "Margot Elise Robbie"
+    }
   },
   {
     "nombre": "Anya Taylor-Joy",
@@ -160,7 +204,16 @@
         "personaje": "Margot",
         "segundo": 5426
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Miami, Florida",
+      "pais": "US",
+      "nacionalidades": [
+        "US",
+        "GB"
+      ],
+      "nombre_completo": "Anya-Josephine Marie Taylor-Joy"
+    }
   },
   {
     "nombre": "Dakota Fanning",
@@ -182,7 +235,15 @@
         "personaje": "Coraline Jones",
         "segundo": 4319
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Conyers, Georgia",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Hannah Dakota Fanning"
+    }
   },
   {
     "nombre": "Elle Fanning",
@@ -198,7 +259,15 @@
         "personaje": "Aurora",
         "segundo": 2955
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Conyers, Georgia",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Mary Elle Fanning"
+    }
   },
   {
     "nombre": "Meghan Trainor",
@@ -213,7 +282,15 @@
         "personaje": "El Hada Madrina",
         "segundo": 4148
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Nantucket, Massachusetts",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Meghan Elizabeth Trainor"
+    }
   },
   {
     "nombre": "Olivia Rodrigo",
@@ -222,6 +299,14 @@
     "tmdb": 1713725,
     "foto": "https://image.tmdb.org/t/p/w500/dLtOE7LHFl5LxDUx5RAz07KqQPX.jpg",
     "nacimiento": "2003-02-20",
+    "origen": {
+      "lugar": "Murrieta, California",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Olivia Isabel Rodrigo"
+    },
     "citas": [
       {
         "texto": "I think being a songwriter is actually, like, the best job and the best craft.",
@@ -236,7 +321,16 @@
     "tipo": "reina",
     "tmdb": 579551,
     "foto": "https://image.tmdb.org/t/p/w500/6yAdwglAlUZHm90y6ChRKyoQQ6i.jpg",
-    "nacimiento": "1986-06-21"
+    "nacimiento": "1986-06-21",
+    "origen": {
+      "lugar": "Manhattan, Nueva York",
+      "lugar_en": "Manhattan, New York",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Elizabeth Woolridge Grant"
+    }
   },
   {
     "nombre": "Sabrina Carpenter",
@@ -252,7 +346,16 @@
         "personaje": "Quinn Ackerman",
         "segundo": 2811
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Quakertown, Pensilvania",
+      "lugar_en": "Quakertown, Pennsylvania",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Sabrina Annlynn Carpenter"
+    }
   },
   {
     "nombre": "Hunter Schafer",
@@ -268,7 +371,15 @@
         "episodio": "S01E01",
         "segundo": 2791
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Trenton, Nueva Jersey",
+      "lugar_en": "Trenton, New Jersey",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Margaret Qualley",
@@ -284,7 +395,14 @@
         "episodio": "S01E10",
         "segundo": 2955
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Kalispell, Montana",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Emma Myers",
@@ -299,21 +417,45 @@
         "personaje": "Natalie",
         "segundo": 2996
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Orlando, Florida",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Emma Elizabeth Myers"
+    }
   },
   {
     "nombre": "Hayley Williams",
     "tipo": "reina",
     "tmdb": 1176276,
     "foto": "https://image.tmdb.org/t/p/w500/haVmnxOkq4rMt8kj9c6CdUKBgo9.jpg",
-    "nacimiento": "1988-12-27"
+    "nacimiento": "1988-12-27",
+    "origen": {
+      "lugar": "Meridian, Misisipi",
+      "lugar_en": "Meridian, Mississippi",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Hayley Nichole Williams"
+    }
   },
   {
     "nombre": "Aurora Aksnes",
     "tipo": "reina",
     "tmdb": 1682648,
     "foto": "https://image.tmdb.org/t/p/w500/7XOkASQZUkOZ1PYHABZgkn8W2XW.jpg",
-    "nacimiento": "1996-06-15"
+    "nacimiento": "1996-06-15",
+    "origen": {
+      "lugar": "Stavanger, Rogaland",
+      "pais": "NO",
+      "nacionalidades": [
+        "NO"
+      ]
+    }
   },
   {
     "nombre": "Maude Apatow",
@@ -329,7 +471,15 @@
         "episodio": "S02E07",
         "segundo": 1047
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Los Ángeles, California",
+      "lugar_en": "Los Angeles, California",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Thomasin McKenzie",
@@ -350,7 +500,15 @@
         "personaje": "Elsa Korr",
         "segundo": 3881
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Wellington",
+      "pais": "NZ",
+      "nacionalidades": [
+        "NZ"
+      ],
+      "nombre_completo": "Thomasin Harcourt McKenzie"
+    }
   },
   {
     "nombre": "Elizabeth Lail",
@@ -365,7 +523,15 @@
         "personaje": "Vanessa",
         "segundo": 5236
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Condado de Williamson, Texas",
+      "lugar_en": "Williamson County, Texas",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Kristen Stewart",
@@ -386,7 +552,16 @@
         "personaje": "Bella Swan",
         "segundo": 3445
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Los Ángeles, California",
+      "lugar_en": "Los Angeles, California",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Kristen Jaymes Stewart"
+    }
   },
   {
     "nombre": "Ava Michelle",
@@ -394,6 +569,14 @@
     "tmdb": 2398197,
     "foto": "https://image.tmdb.org/t/p/w500/fdZCrDLJ1ccR6KyMZwy4VSJs39Y.jpg",
     "nacimiento": "2002-04-10",
+    "origen": {
+      "lugar": "Fenton, Míchigan",
+      "lugar_en": "Fenton, Michigan",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    },
     "citas": [
       {
         "texto": "I'm tall, really, really tall, and it's the thing that's haunted me my entire life.",
@@ -422,7 +605,15 @@
         "personaje": "Elvira Hancock",
         "segundo": 2493
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Santa Ana, California",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Michelle Marie Pfeiffer"
+    }
   },
   {
     "nombre": "Zendaya",
@@ -445,7 +636,15 @@
         "episodio": "S01E01",
         "segundo": 531
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Oakland, California",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Zendaya Maree Stoermer Coleman"
+    }
   },
   {
     "nombre": "Alexa Demie",
@@ -453,6 +652,15 @@
     "tmdb": 1497557,
     "foto": "https://image.tmdb.org/t/p/w500/onU85U3QTP00gHZL9bA8aTclra7.jpg",
     "nacimiento": "1990-12-11",
+    "origen": {
+      "lugar": "Los Ángeles, California",
+      "lugar_en": "Los Angeles, California",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Alexa Demie Wilson-Vanerstrom"
+    },
     "citas": [
       {
         "texto": "I think being single's really stressing you out.",
@@ -484,7 +692,14 @@
         "episodio": "S01E02",
         "segundo": 299
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Milford, Connecticut",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Ewan McGregor",
@@ -512,7 +727,17 @@
         "personaje": "Obi-Wan Kenobi",
         "segundo": 7232
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Perth, Escocia",
+      "lugar_en": "Perth, Scotland",
+      "pais": "GB",
+      "nacionalidades": [
+        "GB",
+        "US"
+      ],
+      "nombre_completo": "Ewan Gordon McGregor"
+    }
   },
   {
     "nombre": "Cillian Murphy",
@@ -533,14 +758,31 @@
         "personaje": "J. Robert Oppenheimer",
         "segundo": 5746
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Douglas, Condado de Cork",
+      "lugar_en": "Douglas, Cork",
+      "pais": "IE",
+      "nacionalidades": [
+        "IE"
+      ]
+    }
   },
   {
     "nombre": "Eminem",
     "tipo": "rey",
     "tmdb": 325,
     "foto": "https://image.tmdb.org/t/p/w500/bRrrk9r1cYG6KVnYzjwYGT0g1Qi.jpg",
-    "nacimiento": "1972-10-17"
+    "nacimiento": "1972-10-17",
+    "origen": {
+      "lugar": "St. Joseph, Misuri",
+      "lugar_en": "St. Joseph, Missouri",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Marshall Bruce Mathers III"
+    }
   },
   {
     "nombre": "Samuel L. Jackson",
@@ -567,21 +809,47 @@
         "personaje": "Mace Windu",
         "segundo": 6611
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Washington D. C.",
+      "lugar_en": "Washington, D.C.",
+      "pais": "US",
+      "nacionalidades": [
+        "US",
+        "GA"
+      ],
+      "nombre_completo": "Samuel Leroy Jackson"
+    }
   },
   {
     "nombre": "iShowSpeed",
     "tipo": "rey",
     "tmdb": 4536441,
     "foto": "https://image.tmdb.org/t/p/w500/roX5cMVeMyuRPPcsHKdGDjGstVd.jpg",
-    "nacimiento": "2005-01-21"
+    "nacimiento": "2005-01-21",
+    "origen": {
+      "lugar": "Cincinnati, Ohio",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Darren Jason Watkins Jr."
+    }
   },
   {
     "nombre": "Rick Astley",
     "tipo": "rey",
     "tmdb": 1226179,
     "foto": "https://image.tmdb.org/t/p/w500/8vYowaMhWBNpMhiRZv5Z90jCDHg.jpg",
-    "nacimiento": "1966-02-06"
+    "nacimiento": "1966-02-06",
+    "origen": {
+      "lugar": "Newton-le-Willows, Inglaterra",
+      "lugar_en": "Newton-le-Willows, England",
+      "pais": "GB",
+      "nacionalidades": [
+        "GB"
+      ]
+    }
   },
   {
     "nombre": "Robert Pattinson",
@@ -608,7 +876,16 @@
         "personaje": "Edward Cullen",
         "segundo": 4166
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Barnes, Londres, Inglaterra",
+      "lugar_en": "Barnes, London, England",
+      "pais": "GB",
+      "nacionalidades": [
+        "GB"
+      ],
+      "nombre_completo": "Robert Douglas Thomas Pattinson"
+    }
   },
   {
     "nombre": "Taylor Lautner",
@@ -623,14 +900,32 @@
         "personaje": "Jacob Black",
         "segundo": 5163
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Grand Rapids, Míchigan",
+      "lugar_en": "Grand Rapids, Michigan",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Taylor Daniel Lautner"
+    }
   },
   {
     "nombre": "Peter Facinelli",
     "tipo": "rey",
     "tmdb": 56857,
     "foto": "https://image.tmdb.org/t/p/w500/mmha3A5INmromiCsN8FBSLScVpZ.jpg",
-    "nacimiento": "1973-11-26"
+    "nacimiento": "1973-11-26",
+    "origen": {
+      "lugar": "Queens, Nueva York",
+      "lugar_en": "Queens, New York",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Peter Alexander Joseph Facinelli Jr"
+    }
   },
   {
     "nombre": "Angus Cloud",
@@ -647,7 +942,15 @@
         "episodio": "S02E08",
         "segundo": 404
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Oakland, California",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Conor Angus Cloud Hickey"
+    }
   },
   {
     "nombre": "Adewale Akinnuoye-Agbaje",
@@ -662,14 +965,31 @@
         "personaje": "Killer Croc",
         "segundo": 5862
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Islington, Londres, Inglaterra",
+      "lugar_en": "Islington, London, England",
+      "pais": "GB",
+      "nacionalidades": [
+        "GB",
+        "NG",
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Darrell Britt-Gibson",
     "tipo": "rey",
     "tmdb": 1307543,
     "foto": "https://image.tmdb.org/t/p/w500/cCfTL6qkctE088J3qr8qtgGrZa1.jpg",
-    "nacimiento": "1986-08-04"
+    "nacimiento": "1986-08-04",
+    "origen": {
+      "lugar": "Silver Spring, Maryland",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Will Friedle",
@@ -685,84 +1005,179 @@
         "episodio": "S02E10",
         "segundo": 302
       }
-    ]
+    ],
+    "origen": {
+      "lugar": "Hartford, Connecticut",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Karine Vanasse",
     "tipo": "reina",
     "tmdb": 81418,
     "foto": "https://image.tmdb.org/t/p/w500/9WAJ7Vgy0M61HNhZiNPOcKSvEgq.jpg",
-    "nacimiento": "1983-11-24"
+    "nacimiento": "1983-11-24",
+    "origen": {
+      "lugar": "Drummondville, Quebec",
+      "lugar_en": "Drummondville, Québec",
+      "pais": "CA",
+      "nacionalidades": [
+        "CA"
+      ]
+    }
   },
   {
     "nombre": "Michael Mosley",
     "tipo": "rey",
     "tmdb": 72994,
     "foto": "https://image.tmdb.org/t/p/w500/puRHN4OMPBXKiJdW0yyMIN9ju4r.jpg",
-    "nacimiento": "1978-09-16"
+    "nacimiento": "1978-09-16",
+    "origen": {
+      "lugar": "Iowa City, Iowa",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Mike Vogel",
     "tipo": "rey",
     "tmdb": 6858,
     "foto": "https://image.tmdb.org/t/p/w500/s85Qt8oUJZ3QnUeAmQjh5amq6R6.jpg",
-    "nacimiento": "1979-07-17"
+    "nacimiento": "1979-07-17",
+    "origen": {
+      "lugar": "Abington, Pensilvania",
+      "lugar_en": "Abington, Pennsylvania",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Ashley Greene",
     "tipo": "reina",
     "tmdb": 45827,
     "foto": "https://image.tmdb.org/t/p/w500/7crsfr0klw5iaYvZ3n9ps6RCIhp.jpg",
-    "nacimiento": "1987-02-21"
+    "nacimiento": "1987-02-21",
+    "origen": {
+      "lugar": "Jacksonville, Florida",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Kaley Cuoco",
     "tipo": "reina",
     "tmdb": 53862,
     "foto": "https://image.tmdb.org/t/p/w500/c01Ma8Jrr2OJ6uoikPwDK34Y8eK.jpg",
-    "nacimiento": "1985-11-30"
+    "nacimiento": "1985-11-30",
+    "origen": {
+      "lugar": "Camarillo, California",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Kaley Christine Cuoco"
+    }
   },
   {
     "nombre": "Melissa Rauch",
     "tipo": "reina",
     "tmdb": 1221716,
     "foto": "https://image.tmdb.org/t/p/w500/2gdX9GwWL8ulRSYFv8iQ4ZP69Yp.jpg",
-    "nacimiento": "1980-06-23"
+    "nacimiento": "1980-06-23",
+    "origen": {
+      "lugar": "Marlboro Township, Nueva Jersey",
+      "lugar_en": "Marlboro Township, New Jersey",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "Melissa Ivy Rauch"
+    }
   },
   {
     "nombre": "Kunal Nayyar",
     "tipo": "rey",
     "tmdb": 208099,
     "foto": "https://image.tmdb.org/t/p/w500/oG2dZRzA790XhSoSG7HE7zWH9C1.jpg",
-    "nacimiento": "1981-04-30"
+    "nacimiento": "1981-04-30",
+    "origen": {
+      "lugar": "Londres, Inglaterra",
+      "lugar_en": "London, England",
+      "pais": "GB",
+      "nacionalidades": [
+        "GB"
+      ]
+    }
   },
   {
     "nombre": "Jim Parsons",
     "tipo": "rey",
     "tmdb": 5374,
     "foto": "https://image.tmdb.org/t/p/w500/4D5oAUeM2wlejSwJJ6TmKoM9Abn.jpg",
-    "nacimiento": "1973-03-24"
+    "nacimiento": "1973-03-24",
+    "origen": {
+      "lugar": "Houston, Texas",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ],
+      "nombre_completo": "James Joseph Parsons"
+    }
   },
   {
     "nombre": "Simon Helberg",
     "tipo": "rey",
     "tmdb": 53863,
     "foto": "https://image.tmdb.org/t/p/w500/zGrQSfQEw0vO6otWdSXiBHfwv7S.jpg",
-    "nacimiento": "1980-12-09"
+    "nacimiento": "1980-12-09",
+    "origen": {
+      "lugar": "Los Ángeles, California",
+      "lugar_en": "Los Angeles, California",
+      "pais": "US",
+      "nacionalidades": [
+        "US",
+        "FR"
+      ],
+      "nombre_completo": "Simon Maxwell Helberg"
+    }
   },
   {
     "nombre": "Johnny Galecki",
     "tipo": "rey",
     "tmdb": 16478,
     "foto": "https://image.tmdb.org/t/p/w500/5zTHvvKpR9VUkzHxGnbrdB51Kyc.jpg",
-    "nacimiento": "1975-04-30"
+    "nacimiento": "1975-04-30",
+    "origen": {
+      "lugar": "Bree",
+      "pais": "BE",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Kevin Sussman",
     "tipo": "rey",
     "tmdb": 60633,
     "foto": "https://image.tmdb.org/t/p/w500/tLqrE9uz6GKoeoDC7LU7cE6oF2Q.jpg",
-    "nacimiento": "1970-12-04"
+    "nacimiento": "1970-12-04",
+    "origen": {
+      "lugar": "Staten Island, Nueva York",
+      "lugar_en": "Staten Island, New York City, New York",
+      "pais": "US",
+      "nacionalidades": [
+        "US"
+      ]
+    }
   },
   {
     "nombre": "Michael Caine",
@@ -770,21 +1185,45 @@
     "tmdb": 3895,
     "foto": "https://image.tmdb.org/t/p/w500/bVZRMlpjTAO2pJK6v90buFgVbSW.jpg",
     "nacimiento": "1933-03-14",
-    "fallecimiento": "2026-12-01"
+    "fallecimiento": "2026-12-01",
+    "origen": {
+      "lugar": "Rotherhithe, Londres, Inglaterra",
+      "lugar_en": "Rotherhithe, London, England",
+      "pais": "GB",
+      "nacionalidades": [
+        "GB"
+      ],
+      "nombre_completo": "Maurice Joseph Micklewhite Jr"
+    }
   },
   {
     "nombre": "Marco Antonio Solís",
     "tipo": "rey",
     "tmdb": 2068520,
     "foto": "https://image.tmdb.org/t/p/w500/ya1Kb8Zwvo3Wq28eiVVjUXqDOld.jpg",
-    "nacimiento": "1959-12-29"
+    "nacimiento": "1959-12-29",
+    "origen": {
+      "lugar": "Ario de Rosales, Michoacán",
+      "pais": "MX",
+      "nacionalidades": [
+        "MX"
+      ]
+    }
   },
   {
     "nombre": "Luis Miguel",
     "tipo": "rey",
     "tmdb": 150645,
     "foto": "https://image.tmdb.org/t/p/w500/vdU5RqzFTzN4kEQ6J1qcY1fMqIc.jpg",
-    "nacimiento": "1970-04-19"
+    "nacimiento": "1970-04-19",
+    "origen": {
+      "lugar": "San Juan",
+      "pais": "PR",
+      "nacionalidades": [
+        "MX"
+      ],
+      "nombre_completo": "Luis Miguel Gallego Basteri"
+    }
   },
   {
     "nombre": "Gustavo Cerati",
@@ -792,55 +1231,122 @@
     "tmdb": 585644,
     "foto": "https://image.tmdb.org/t/p/w500/CpCGWYwtpvJ4AdWnPI8yVALj30.jpg",
     "nacimiento": "1959-08-11",
-    "fallecimiento": "2014-09-04"
+    "fallecimiento": "2014-09-04",
+    "origen": {
+      "lugar": "Buenos Aires",
+      "pais": "AR",
+      "nacionalidades": [
+        "AR"
+      ]
+    }
   },
   {
     "nombre": "Álvaro Salas",
     "tipo": "rey",
     "tmdb": 1109644,
     "foto": "https://image.tmdb.org/t/p/w500/6VUxxlNrChM8EJtI6K9Z45tapy.jpg",
-    "nacimiento": "1952-12-27"
+    "nacimiento": "1952-12-27",
+    "origen": {
+      "lugar": "Cachagua, Región de Valparaíso",
+      "lugar_en": "Cachagua, Valparaíso Region",
+      "pais": "CL",
+      "nacionalidades": [
+        "CL"
+      ]
+    }
   },
   {
     "nombre": "Francisca Valenzuela",
     "tipo": "reina",
     "tmdb": 2550190,
     "foto": "https://image.tmdb.org/t/p/w500/6XgTx5Ns9Ihkzi1cUfLTsEkKjlR.jpg",
-    "nacimiento": "1987-03-17"
+    "nacimiento": "1987-03-17",
+    "origen": {
+      "lugar": "San Francisco, California",
+      "pais": "US",
+      "nacionalidades": [
+        "US",
+        "CL"
+      ]
+    }
   },
   {
     "nombre": "PinkPantheress",
     "tipo": "reina",
     "tmdb": 3946916,
     "foto": "https://image.tmdb.org/t/p/w500/spHjTOGOeRuqJPBeqs4Ze0279FW.jpg",
-    "nacimiento": "2001-04-18"
+    "nacimiento": "2001-04-18",
+    "origen": {
+      "lugar": "Bath, Somerset, Inglaterra",
+      "lugar_en": "Bath, Somerset, England",
+      "pais": "GB",
+      "nacionalidades": [
+        "GB"
+      ],
+      "nombre_completo": "Victoria Beverley Walker"
+    }
   },
   {
     "nombre": "Kosovare Asllani",
     "tipo": "reina",
     "tmdb": 3228850,
     "foto": "https://image.tmdb.org/t/p/w500/66vtGLyxRDbgsIOWConbQwnR8D1.jpg",
-    "nacimiento": "1989-07-29"
+    "nacimiento": "1989-07-29",
+    "origen": {
+      "lugar": "Kristianstad, Escania",
+      "lugar_en": "Kristianstad, Scania",
+      "pais": "SE",
+      "nacionalidades": [
+        "SE"
+      ]
+    }
   },
   {
     "nombre": "Sofia Jakobsson",
     "tipo": "reina",
     "tmdb": 3639583,
     "foto": "/realeza/sofia-jakobsson.jpg",
-    "nacimiento": "1990-04-23"
+    "nacimiento": "1990-04-23",
+    "origen": {
+      "lugar": "Örnsköldsvik",
+      "pais": "SE",
+      "nacionalidades": [
+        "SE"
+      ],
+      "nombre_completo": "Eva Sofia Jakobsson"
+    }
   },
   {
     "nombre": "Keira Knightley",
     "tipo": "reina",
     "tmdb": 116,
     "foto": "https://image.tmdb.org/t/p/w500/bRC1B2VwV0wK3ElciFAK6QZf2wD.jpg",
-    "nacimiento": "1985-03-26"
+    "nacimiento": "1985-03-26",
+    "origen": {
+      "lugar": "Teddington, Londres, Inglaterra",
+      "lugar_en": "Teddington, London, England",
+      "pais": "GB",
+      "nacionalidades": [
+        "GB"
+      ],
+      "nombre_completo": "Keira Christina Knightley"
+    }
   },
   {
     "nombre": "Christopher Nolan",
     "tipo": "rey",
     "tmdb": 525,
     "foto": "https://image.tmdb.org/t/p/w500/xuAIuYSmsUzKlUMBFGVZaWsY3DZ.jpg",
-    "nacimiento": "1970-07-30"
+    "nacimiento": "1970-07-30",
+    "origen": {
+      "lugar": "Westminster, Londres, Inglaterra",
+      "lugar_en": "Westminster, London, England",
+      "pais": "GB",
+      "nacionalidades": [
+        "GB",
+        "US"
+      ],
+      "nombre_completo": "Christopher Edward Nolan"
+    }
   }
 ]

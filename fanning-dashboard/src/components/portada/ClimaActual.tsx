@@ -1,5 +1,7 @@
 "use client";
 
+import { decimales } from '@/lib/formato';
+import { tr } from '@/lib/idioma';
 import { createElement, useRef, useState } from 'react';
 import {
   Cloud, CloudDrizzle, CloudFog, CloudLightning, CloudRain, CloudSnow, CloudSun, Droplets, Eye, Gauge, Loader2,
@@ -26,21 +28,21 @@ function IconoClima({ clima, tamano }: { clima: Clima | null; tamano: number }) 
 }
 
 const grados = (n: number) => `${Math.round(n)}°`;
-const decimal = (n: number) => n.toFixed(1).replace('.', ',');
+const decimal = (n: number) => decimales(n.toFixed(1));
 
 function metricas(c: Clima): [LucideIcon, string, string][] {
   return [
-    [Droplets, 'Humedad', `${Math.round(c.humedad)}%`],
-    [Wind, 'Viento', `${Math.round(c.viento)} km/h ${rumbo(c.direccionViento)}`],
-    [Wind, 'Ráfagas', `${Math.round(c.rafagas)} km/h`],
-    [CloudRain, 'Precipitación', `${decimal(c.lluvia)} mm`],
-    [Umbrella, 'Prob. de lluvia hoy', c.probabilidadLluvia === null ? '—' : `${c.probabilidadLluvia}%`],
-    [Sun, 'Índice UV máximo', c.uv === null ? '—' : `${Math.round(c.uv)} (${nivelUv(c.uv)})`],
-    [Cloud, 'Nubosidad', `${Math.round(c.nubes)}%`],
-    [Gauge, 'Presión', `${Math.round(c.presion)} hPa`],
-    [Eye, 'Visibilidad', c.visibilidad === null ? '—' : `${Math.round(c.visibilidad)} km`],
-    [Sunrise, 'Amanecer', c.amanecer],
-    [Sunset, 'Atardecer', c.atardecer],
+    [Droplets, tr('Humedad'), `${Math.round(c.humedad)}%`],
+    [Wind, tr('Viento'), `${Math.round(c.viento)} km/h ${rumbo(c.direccionViento)}`],
+    [Wind, tr('Ráfagas'), `${Math.round(c.rafagas)} km/h`],
+    [CloudRain, tr('Precipitación'), `${decimal(c.lluvia)} mm`],
+    [Umbrella, tr('Prob. de lluvia hoy'), c.probabilidadLluvia === null ? '—' : `${c.probabilidadLluvia}%`],
+    [Sun, tr('Índice UV máximo'), c.uv === null ? '—' : `${Math.round(c.uv)} (${nivelUv(c.uv)})`],
+    [Cloud, tr('Nubosidad'), `${Math.round(c.nubes)}%`],
+    [Gauge, tr('Presión'), `${Math.round(c.presion)} hPa`],
+    [Eye, tr('Visibilidad'), c.visibilidad === null ? '—' : `${Math.round(c.visibilidad)} km`],
+    [Sunrise, tr('Amanecer'), c.amanecer],
+    [Sunset, tr('Atardecer'), c.atardecer],
   ];
 }
 
@@ -58,8 +60,8 @@ export default function ClimaActual({ className = '' }: { className?: string }) 
       setClima(await pedirClima());
     } catch (e) {
       setError(e instanceof UbicacionDenegada
-        ? 'El navegador no tiene permiso para usar tu ubicación. Actívalo en el candado junto a la dirección de la página y vuelve a intentarlo.'
-        : 'No se pudo consultar el clima. Revisa tu conexión y vuelve a intentarlo.');
+        ? tr('El navegador no tiene permiso para usar tu ubicación. Actívalo en el candado junto a la dirección de la página y vuelve a intentarlo.')
+        : tr('No se pudo consultar el clima. Revisa tu conexión y vuelve a intentarlo.'));
     } finally {
       setCargando(false);
     }
@@ -77,23 +79,23 @@ export default function ClimaActual({ className = '' }: { className?: string }) 
         <IconoClima clima={clima} tamano={18} />
         <span className="flex flex-col leading-tight min-w-0">
           <span className="text-sm font-bold text-gray-100">
-            {clima ? `${grados(clima.temperatura)}C · ${descripcionClima(clima.codigo)}` : 'Ver el clima'}
+            {clima ? `${grados(clima.temperatura)}C · ${descripcionClima(clima.codigo)}` : tr('Ver el clima')}
           </span>
           <span className="text-xs text-gray-400 truncate">
-            {clima ? [clima.ciudad, clima.pais].filter(Boolean).join(', ') : 'Donde estás ahora'}
+            {clima ? [clima.ciudad, clima.pais].filter(Boolean).join(', ') : tr('Donde estás ahora')}
           </span>
         </span>
       </button>
 
       {/* Tocar fuera del cuadro lo cierra: el clic en el fondo llega al propio <dialog> */}
-      <dialog ref={dialogo} aria-label="El clima donde estás" onClick={e => { if (e.target === e.currentTarget) e.currentTarget.close(); }}
+      <dialog ref={dialogo} aria-label={tr("El clima donde estás")} onClick={e => { if (e.target === e.currentTarget) e.currentTarget.close(); }}
         className="m-auto w-[min(32rem,calc(100vw-2rem))] max-h-[90dvh] overflow-y-auto rounded-3xl border border-white/10 bg-gray-900 text-gray-100 shadow-2xl backdrop:bg-black/70">
         <div className="p-5 sm:p-6">
           <div className="flex items-start justify-between gap-3">
             <div className="min-w-0">
               <h2 className="flex items-center gap-2 text-xl font-bold text-white">
                 <MapPin size={18} className="text-sky-300 shrink-0" aria-hidden />
-                <span className="break-words">{clima?.ciudad ?? 'El clima donde estás'}</span>
+                <span className="break-words">{clima?.ciudad ?? tr('El clima donde estás')}</span>
               </h2>
               {clima && (
                 <p className="mt-0.5 text-sm text-gray-400">
@@ -102,11 +104,11 @@ export default function ClimaActual({ className = '' }: { className?: string }) 
               )}
             </div>
             <div className="flex gap-1 shrink-0">
-              <button type="button" onClick={cargar} disabled={cargando} aria-label="Actualizar el clima" title="Actualizar"
+              <button type="button" onClick={cargar} disabled={cargando} aria-label={tr("Actualizar el clima")} title={tr("Actualizar")}
                 className="p-2 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition disabled:opacity-50">
                 <RefreshCw size={16} className={cargando ? 'animate-spin' : ''} />
               </button>
-              <button type="button" onClick={() => dialogo.current?.close()} aria-label="Cerrar" title="Cerrar"
+              <button type="button" onClick={() => dialogo.current?.close()} aria-label={tr("Cerrar")} title={tr("Cerrar")}
                 className="p-2 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition">
                 <X size={16} />
               </button>
@@ -117,7 +119,7 @@ export default function ClimaActual({ className = '' }: { className?: string }) 
             {error && <p className="mt-4 rounded-xl border border-rose-400/30 bg-rose-500/10 p-3 text-sm text-rose-200">{error}</p>}
             {cargando && !clima && (
               <p className="mt-6 mb-2 flex items-center gap-2 text-sm text-gray-300">
-                <Loader2 size={16} className="animate-spin" aria-hidden /> Buscando tu ubicación y el clima…
+                <Loader2 size={16} className="animate-spin" aria-hidden />{tr(' Buscando tu ubicación y el clima…')}
               </p>
             )}
             {clima && (
@@ -126,8 +128,8 @@ export default function ClimaActual({ className = '' }: { className?: string }) 
                   <IconoClima clima={clima} tamano={56} />
                   <div>
                     <p className="text-5xl font-black tabular-nums text-white">{decimal(clima.temperatura)} °C</p>
-                    <p className="text-gray-300">{descripcionClima(clima.codigo)} · sensación de {grados(clima.sensacion)}</p>
-                    <p className="text-sm text-gray-400">Máxima {grados(clima.maxima)} · mínima {grados(clima.minima)}</p>
+                    <p className="text-gray-300">{descripcionClima(clima.codigo)}{tr(' · sensación de ')}{grados(clima.sensacion)}</p>
+                    <p className="text-sm text-gray-400">{tr('Máxima ')}{grados(clima.maxima)}{tr(' · mínima ')}{grados(clima.minima)}</p>
                   </div>
                 </div>
                 <dl className="mt-5 grid grid-cols-2 sm:grid-cols-3 gap-2">
@@ -139,10 +141,10 @@ export default function ClimaActual({ className = '' }: { className?: string }) 
                   ))}
                 </dl>
                 {clima.aproximada && (
-                  <p className="mt-4 text-xs text-amber-300">Ubicación aproximada, según tu conexión a internet: el dispositivo no entregó la suya.</p>
+                  <p className="mt-4 text-xs text-amber-300">{tr('Ubicación aproximada, según tu conexión a internet: el dispositivo no entregó la suya.')}</p>
                 )}
                 <p className="mt-4 text-xs text-gray-500">
-                  Medido a las {clima.hora} · Datos de{' '}
+                  {tr('Medido a las ')}{clima.hora}{tr(' · Datos de')}{' '}
                   <a href="https://open-meteo.com/" target="_blank" rel="noreferrer" className="underline hover:text-gray-300">Open-Meteo</a> y{' '}
                   <a href="https://www.bigdatacloud.com/" target="_blank" rel="noreferrer" className="underline hover:text-gray-300">BigDataCloud</a>
                 </p>

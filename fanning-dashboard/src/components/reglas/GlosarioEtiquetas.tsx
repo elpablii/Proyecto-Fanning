@@ -1,3 +1,4 @@
+import T from '@/components/ui/T';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { getDiccionario } from '@/lib/data';
@@ -30,7 +31,7 @@ export default function GlosarioEtiquetas() {
     <div className="space-y-6">
       {(Object.keys(GRUPOS_ETIQUETA) as GrupoEtiqueta[]).map(g => (
         <div key={g} className="space-y-3">
-          <h3 className="text-sm font-semibold uppercase tracking-[0.15em] text-gray-400">{GRUPOS_ETIQUETA[g]}</h3>
+          <h3 className="text-sm font-semibold uppercase tracking-[0.15em] text-gray-400"><T>{GRUPOS_ETIQUETA[g]}</T></h3>
           <dl className="grid sm:grid-cols-2 gap-3">
             {filas.filter(([, e]) => e.grupo === g).map(([clave, e]) => {
               const { cantidad, ejemplo } = datos.get(clave)!;
@@ -38,17 +39,17 @@ export default function GlosarioEtiquetas() {
               return (
                 <div key={clave} className="bg-white/3 border border-white/10 rounded-xl px-4 py-3 space-y-1.5">
                   <dt className="flex items-center justify-between gap-2">
-                    <span className={`rounded-full border px-2.5 py-0.5 text-xs font-semibold ${COLOR_GRUPO[e.grupo]}`}>{e.nombre}</span>
+                    <span className={`rounded-full border px-2.5 py-0.5 text-xs font-semibold ${COLOR_GRUPO[e.grupo]}`}><T>{e.nombre}</T></span>
                     {cantidad > 0 && (
                       <Link href={`/diccionario?etiqueta=${clave}`} className="inline-flex items-center gap-1 text-xs text-emerald-300 hover:underline">
-                        {miles(cantidad)} {cantidad === 1 ? 'palabra' : 'palabras'} <ArrowRight size={12} aria-hidden />
+                        <T>{miles(cantidad)}</T> <T>{cantidad === 1 ? 'palabra' : 'palabras'}</T> <ArrowRight size={12} aria-hidden />
                       </Link>
                     )}
                   </dt>
-                  <dd className="text-sm text-gray-400 leading-relaxed">{e.definicion}</dd>
+                  <dd className="text-sm text-gray-400 leading-relaxed"><T>{e.definicion}</T></dd>
                   {p && (
                     <dd className="text-sm text-gray-500">
-                      Ej.: <Link href={hrefPalabra(slugs[ejemplo])} className="text-gray-200 hover:underline">{p[0]}</Link>: {p[1]}
+                      <T>{'Ej.: '}</T><Link href={hrefPalabra(slugs[ejemplo])} className="text-gray-200 hover:underline">{p[0]}</Link>: {p[1]}
                     </dd>
                   )}
                 </div>
@@ -58,8 +59,7 @@ export default function GlosarioEtiquetas() {
         </div>
       ))}
       <p className="text-sm text-gray-400 leading-relaxed bg-white/3 border border-white/10 rounded-xl px-4 py-3">
-        <span className="font-semibold text-white">Contexto.</span> Lo que la nota dice y no es una etiqueta («en música», «en algunos
-        contextos», «alusivo a una persona») queda en cursiva junto a la palabra: es el ámbito donde vale esa traducción.
+        <span className="font-semibold text-white"><T>Contexto.</T></span><T>{' Lo que la nota dice y no es una etiqueta («en música», «en algunos contextos», «alusivo a una persona») queda en cursiva junto a la palabra: es el ámbito donde vale esa traducción.'}</T>
       </p>
     </div>
   );

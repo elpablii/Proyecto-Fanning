@@ -85,11 +85,17 @@ python fanning.py realeza cambiar "Nombre" --rango supremo        # o platonico,
 python fanning.py realeza cambiar "Nombre" --rey                  # o --reina
 python fanning.py realeza cambiar "Nombre" --nacimiento 29/07/1989 # si TMDB no tiene su cumpleaños
 python fanning.py realeza cambiar "Nombre" --foto /realeza/nombre.jpg   # o un enlace https://…
+python fanning.py realeza cambiar "Nombre" --lugar "Londres, Inglaterra | London, England" --pais GB --nacionalidades "GB, US"
+python fanning.py realeza cambiar "Nombre" --nombre-completo "Nombre Segundo Apellido"
+python fanning.py realeza origen                                  # completa lo que falte (y las banderas)
 python fanning.py realeza quitar "Nombre"                         # lo quita también de las fichas
 python fanning.py realeza papel "Eminem" "8 Mile" musica          # lo que TMDB no sabe (una canción, un cameo)
 python fanning.py realeza papel "Eminem" "8 Mile" --quitar
+python fanning.py realeza papel "Ashley Greene" "Pan Am" actua --personaje "Amanda Mason"   # el personaje, si TMDB no lo tiene
 python fanning.py realeza                                          # vuelve a pedir a TMDB los títulos de todos
 ```
+
+**De dónde es:** el lugar de nacimiento, las nacionalidades y el nombre completo se traen solos de TMDB y Wikidata al agregar a la persona. Se corrigen con `cambiar`: los países van con su código de dos letras (CL, US, GB) y el lugar puede llevar su versión en inglés después de `|`. Lo corregido a mano no se vuelve a tocar.
 
 **Foto propia** (si TMDB no tiene foto de la persona): guarda la imagen en `fanning-dashboard/public/realeza/` y usa `--foto /realeza/<archivo>.jpg`; si la sacaste de internet con licencia libre, anota el autor en `fanning-dashboard/public/realeza/CREDITOS.txt`. TMDB nunca reemplaza la foto ni el cumpleaños que pusiste a mano.
 
@@ -155,6 +161,8 @@ Muestra los candidatos, cada uno con su enlace y el comando `imagenes … --id N
 ### Un título que no está en TMDB (una entrevista, una radio de un juego)
 
 Guarda la imagen en `fanning-dashboard/public/posters/` y en la ficha (`contenido/titulos/<titulo>.json`) escribe `"poster": "/posters/<archivo>.jpg"` (y `"fondo"` si quieres). Después: `python fanning.py actualizar`. Sirve también para usar una imagen propia en un título que sí está en TMDB: TMDB nunca reemplaza una imagen `/posters/…`. Todo lo de GTA San Andreas usa la carátula del juego: `"poster": "/posters/gta-san-andreas.jpg"`. Las fotos de la galería (`"fotos"`) también pueden ser propias: las del juego están en `fanning-dashboard/public/posters/gta-san-andreas/` (`"fotos": ["/posters/gta-san-andreas/lowrider.jpg"]`). Anota de dónde salieron en `fanning-dashboard/public/posters/CREDITOS.txt`.
+
+De cada imagen propia la página usa dos copias livianas (`…-342.webp` y `…-1280.webp`). `actualizar` las hace solo; para hacerlas al tiro: `python fanning.py fotos`.
 
 ### Clasificación por edad
 
@@ -305,7 +313,7 @@ Para ver si la clave sigue sirviendo: `python fanning.py clave`. La clave no se 
 ```
 python fanning.py subir [--probar] [--sin-tmdb]
 python fanning.py tanda --fecha DD/MM/AAAA "Título" "Serie: T1 EP 1-3" … [--gala|--navidad|--fin-de-anio] [--parte] [--probar] [--deshacer]
-python fanning.py realeza [agregar|cambiar|quitar|papel|lista] "Nombre" [--reina|--rey] [--rango supremo|platonico|ninguno] [--tmdb N] [--nacimiento DD/MM/AAAA] [--foto RUTA]
+python fanning.py realeza [agregar|cambiar|quitar|papel|lista|origen] "Nombre" [--reina|--rey] [--rango supremo|platonico|ninguno] [--tmdb N] [--nacimiento DD/MM/AAAA] [--foto RUTA] [--lugar "…"] [--pais XX] [--nacionalidades "XX, YY"] [--nombre-completo "…"] [--personaje "…"]
 python fanning.py cita "Nombre" "texto" --titulo "Título" [--principal] [--personaje "…"]  |  --lista  |  --quitar N
 python fanning.py asignar "ruta.pdf" "Título" [--episodio SP01]
 python fanning.py buscar "Título"
@@ -324,6 +332,7 @@ python fanning.py quitar "Título" [--retirar-pdfs]
 python fanning.py pendientes
 python fanning.py ids [--guardar]
 python fanning.py origen [--rehacer]
+python fanning.py fotos
 python fanning.py colores [--rehacer]
 python fanning.py personajes
 python fanning.py citas

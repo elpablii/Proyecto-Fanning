@@ -1,3 +1,4 @@
+import { hoyEn } from '@/lib/zona';
 import DashboardClient, { type ArtistasPorNombre } from '@/components/DashboardClient';
 import { agruparTandas, getLineaDeTiempo, getPortada, getRealeza, getTodos } from '@/lib/data';
 import { estadisticas } from '@/lib/realeza';
@@ -21,11 +22,11 @@ export default function Page() {
   const delDia: CandidatoDelDia[] = getRealeza().map(a => {
     const { titulos, palabras } = estadisticas(a.nombre, todos);
     return {
-      ...a, titulos: titulos.length, palabras,
+      ...a, origen: undefined, titulos: titulos.length, palabras,
       posters: titulos.filter(t => t.posterUrl).slice(0, 5).map(({ title, posterUrl }) => ({ title, posterUrl })),
     };
   });
-  const hoy = new Date().toLocaleDateString('sv');
+  const hoy = hoyEn();
   // La portada lee el año elegido de la URL (?year=2025) ya en el navegador; el HTML del build
   // trae el histórico completo y se aprovecha tal cual (ver DashboardClient).
   return <DashboardClient portada={portada} tandas={tandas} artistas={artistas} delDia={delDia} hoy={hoy} />;

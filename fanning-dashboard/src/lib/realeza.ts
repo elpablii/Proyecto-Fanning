@@ -1,6 +1,7 @@
 // La Realeza del proyecto (ver Reglas 5, 7 y 8). La lista está en contenido/realeza.json;
 // `python fanning.py realeza` le pone la foto y el nacimiento desde TMDB y marca en cada
 // ficha qué artistas aparecen. Los rangos superiores van aparte: una persona está en un solo grupo.
+import { tr, trp } from '@/lib/idioma';
 import { comprension } from '@/lib/stats';
 import type { MovieStats } from '@/types/manifest';
 
@@ -12,7 +13,17 @@ export interface Artista {
   foto?: string;
   nacimiento?: string;        // "1952-06-07"
   fallecimiento?: string;
+  origen?: OrigenArtista;
   citas?: CitaArtista[];      // la primera es la principal (su página, la Casa Fanning)
+}
+
+// De dónde es (lo trae scripts/metricas/origen_realeza.py). Los países, con su código de dos letras.
+export interface OrigenArtista {
+  lugar?: string;             // "Filadelfia, Pensilvania"
+  lugar_en?: string;          // solo si en inglés se escribe distinto
+  pais?: string;
+  nacionalidades?: string[];
+  nombre_completo?: string;
 }
 
 // Una línea de diálogo del artista, elegida a mano y verificada contra los subtítulos
@@ -29,8 +40,8 @@ export interface CitaArtista {
 export type Papel = 'actua' | 'voz' | 'aparece' | 'musica' | 'produce' | 'escribe' | 'dirige' | 'equipo';
 
 export const PAPELES: Record<Papel, string> = {
-  actua: 'Actúa', voz: 'Pone la voz', aparece: 'Aparece', musica: 'Su música', produce: 'Produce',
-  escribe: 'Escribe', dirige: 'Dirige', equipo: 'En el equipo',
+  get actua() { return tr('Actúa'); }, get voz() { return tr('Pone la voz'); }, get aparece() { return tr('Aparece'); }, get musica() { return tr('Su música'); }, get produce() { return tr('Produce'); },
+  get escribe() { return tr('Escribe'); }, get dirige() { return tr('Dirige'); }, get equipo() { return tr('En el equipo'); },
 };
 
 export type IdGrupo = 'supremos' | 'platonicos' | 'reinas' | 'reyes';
@@ -43,10 +54,10 @@ export interface GrupoRealeza {
 }
 
 const GRUPOS: Omit<GrupoRealeza, 'miembros'>[] = [
-  { id: 'supremos', nombre: 'Reyes Supremos', descripcion: 'El rango más alto entre los reyes.' },
-  { id: 'platonicos', nombre: 'Amores Platónicos', descripcion: 'El rango más alto entre las reinas.' },
-  { id: 'reinas', nombre: 'Reinas', descripcion: '' },
-  { id: 'reyes', nombre: 'Reyes', descripcion: '' },
+  { id: 'supremos', get nombre() { return tr('Reyes Supremos'); }, get descripcion() { return tr('El rango más alto entre los reyes.'); } },
+  { id: 'platonicos', get nombre() { return tr('Amores Platónicos'); }, get descripcion() { return tr('El rango más alto entre las reinas.'); } },
+  { id: 'reinas', get nombre() { return tr('Reinas'); }, descripcion: '' },
+  { id: 'reyes', get nombre() { return tr('Reyes'); }, descripcion: '' },
 ];
 
 export function grupoDe(a: Artista): IdGrupo {
@@ -135,21 +146,21 @@ export function cuandoLlega(p: Proximo): string {
   if (p.tandas.length && p.fecha) {
     const [a, m, d] = p.fecha.split('-');
     const fecha = `${d}/${m}/${a}`;
-    if (p.tandas.length === 1) return `Tanda ${p.tandas[0]} · ${fecha}`;
-    return `Tandas ${p.tandas[0]}–${p.tandas[p.tandas.length - 1]} · desde el ${fecha}`;
+    if (p.tandas.length === 1) return trp`Tanda ${p.tandas[0]} · ${fecha}`;
+    return trp`Tandas ${p.tandas[0]}–${p.tandas[p.tandas.length - 1]} · desde el ${fecha}`;
   }
-  if (p.anio && /^\d{4}$/.test(p.anio)) return `Tentativo ${p.anio}`;
-  return 'Algún día';
+  if (p.anio && /^\d{4}$/.test(p.anio)) return trp`Tentativo ${p.anio}`;
+  return tr('Algún día');
 }
 
 export function nombreProximo(p: Proximo): string {
-  return p.temporada ? `${p.titulo} (temporada ${p.temporada})` : p.titulo;
+  return p.temporada ? trp`${p.titulo} (temporada ${p.temporada})` : p.titulo;
 }
 
 // ---------- Página de cada artista (/realeza/margot-robbie) ----------
 
 export const NOMBRE_RANGO: Record<IdGrupo, string> = {
-  supremos: 'Rey Supremo', platonicos: 'Amor Platónico', reinas: 'Reina', reyes: 'Rey',
+  get supremos() { return tr('Rey Supremo'); }, get platonicos() { return tr('Amor Platónico'); }, get reinas() { return tr('Reina'); }, get reyes() { return tr('Rey'); },
 };
 
 // Un miembro de la Realeza tal como aparece en la ficha de un título.

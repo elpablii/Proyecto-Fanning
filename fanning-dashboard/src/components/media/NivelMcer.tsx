@@ -1,6 +1,7 @@
+import { tr } from '@/lib/idioma';
 import React from 'react';
 import { GraduationCap } from 'lucide-react';
-import { miles } from '@/lib/formato';
+import { decimales, miles } from '@/lib/formato';
 import { NivelDetalle } from '@/types/media';
 
 const NIVELES = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -9,7 +10,7 @@ const COLORES: Record<string, string> = {
 };
 
 // 4.37 -> "4,4"
-const decimal = (n: number) => n.toFixed(1).replace('.', ',');
+const decimal = (n: number) => decimales(n.toFixed(1));
 
 function Senal({ nombre, peso, valor }: { nombre: string; peso: string; valor: number }) {
   return (
@@ -31,29 +32,29 @@ export default function NivelMcer({ detalle, tipo }: { detalle: NivelDetalle; ti
   return (
     <section className="bg-white/5 border border-white/10 p-6 sm:p-8 rounded-3xl backdrop-blur-xl mb-6">
       <h2 className="text-2xl font-bold mb-6 flex items-center gap-2">
-        <GraduationCap className="text-cyan-400" /> Nivel de inglés (MCER)
+        <GraduationCap className="text-cyan-400" />{tr(' Nivel de inglés (MCER)')}
       </h2>
 
       <div className="flex flex-col md:flex-row gap-8">
         <div className="flex flex-col items-center justify-center md:w-48 shrink-0">
           <span className="text-5xl font-black text-white">{detalle.nivel}</span>
-          <span className="text-sm text-gray-400 mt-2">puntaje {decimal(detalle.puntaje)} de 6</span>
+          <span className="text-sm text-gray-400 mt-2">{tr('puntaje ')}{decimal(detalle.puntaje)}{tr(' de 6')}</span>
           {detalle.rango && (
             <span className="text-xs text-gray-400 mt-2 text-center">
-              episodios entre {detalle.rango[0]} y {detalle.rango[1]}
+              {tr('episodios entre ')}{detalle.rango[0]}{tr(' y ')}{detalle.rango[1]}
             </span>
           )}
         </div>
 
         <div className="flex-1 space-y-4">
-          <Senal nombre="Vocabulario" peso="60 %" valor={senales.vocabulario} />
-          <Senal nombre="Diálogos" peso="25 %" valor={senales.dialogos} />
-          <Senal nombre="Temas" peso="15 %" valor={senales.temas} />
+          <Senal nombre={tr("Vocabulario")} peso="60 %" valor={senales.vocabulario} />
+          <Senal nombre={tr("Diálogos")} peso="25 %" valor={senales.dialogos} />
+          <Senal nombre={tr("Temas")} peso="15 %" valor={senales.temas} />
         </div>
       </div>
 
       <div className="mt-8">
-        <p className="text-sm text-gray-300 mb-2">Nivel de las palabras y frases no entendidas</p>
+        <p className="text-sm text-gray-300 mb-2">{tr('Nivel de las palabras y frases no entendidas')}</p>
         <div className="flex h-4 rounded-full overflow-hidden bg-white/10">
           {NIVELES.map(n => (vocabulario.distribucion[n] ?? 0) > 0 && (
             <div key={n} className={COLORES[n]} style={{ width: `${vocabulario.distribucion[n]}%` }} title={`${n}: ${vocabulario.distribucion[n]}%`} />
@@ -71,23 +72,23 @@ export default function NivelMcer({ detalle, tipo }: { detalle: NivelDetalle; ti
 
       <ul className="mt-6 space-y-1 text-sm text-gray-400">
         {dialogos && (
-          <li>Para conocer el 95 % de las palabras de los diálogos hace falta un nivel {decimal(dialogos.cobertura95)} de 6.</li>
+          <li>{tr('Para conocer el 95 % de las palabras de los diálogos hace falta un nivel ')}{decimal(dialogos.cobertura95)}{tr(' de 6.')}</li>
         )}
-        {dialogos?.ppm && <li>Se habla a {miles(dialogos.ppm)} palabras por minuto.</li>}
-        {vocabulario.densidad !== null && <li>Hay {decimal(vocabulario.densidad)} palabras o frases no entendidas por cada 100 líneas.</li>}
+        {dialogos?.ppm && <li>{tr('Se habla a ')}{miles(dialogos.ppm)}{tr(' palabras por minuto.')}</li>}
+        {vocabulario.densidad !== null && <li>{tr('Hay ')}{decimal(vocabulario.densidad)}{tr(' palabras o frases no entendidas por cada 100 líneas.')}</li>}
       </ul>
       {detalle.temas.length > 0 && (
         <div className="mt-3 flex flex-wrap items-center gap-2 text-sm text-gray-400">
-          Vocabulario especializado:
+          {tr('Vocabulario especializado:')}
           {detalle.temas.map(t => (
             <span key={t} className="px-2.5 py-0.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-200 text-xs">
-              {t}
+              {tr(t)}
             </span>
           ))}
         </div>
       )}
       <p className="mt-4 text-xs text-gray-500">
-        Calculado para esta {tipo} con listas de vocabulario por nivel (CEFR-J y Octanove) y la frecuencia de cada palabra.
+        {tr('Calculado para esta ')}{tr(tipo)}{tr(' con listas de vocabulario por nivel (CEFR-J y Octanove) y la frecuencia de cada palabra.')}
       </p>
     </section>
   );

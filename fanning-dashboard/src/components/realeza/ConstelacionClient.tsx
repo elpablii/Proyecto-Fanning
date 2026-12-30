@@ -1,5 +1,6 @@
 "use client";
 
+import { tr, trp } from '@/lib/idioma';
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Crown, Heart, Sparkles } from 'lucide-react';
@@ -51,39 +52,38 @@ export default function ConstelacionClient({ estrellas, hilos }: { estrellas: Es
   const solitarias = estrellas.filter(e => !vecinos.has(e.nombre));
 
   return (
-    <div className="min-h-screen text-gray-100 font-sans">
+    <div className="min-h-screen text-gray-100 font-real">
       <FondoAnimado paleta="constelacion" />
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-10">
         <Link transitionTypes={['atras']} href="/realeza" className="inline-flex items-center text-gray-400 hover:text-white transition mb-6 text-sm font-medium">
-          <ArrowLeft size={16} className="mr-2" /> Volver al Salón del Trono
+          <ArrowLeft size={16} className="mr-2" />{tr(' Volver al Salón del Trono')}
         </Link>
 
         <header className="text-center mb-8">
           <Sparkles size={34} className="mx-auto text-indigo-300 mb-2" aria-hidden />
           <h1 className="font-real text-4xl md:text-5xl font-bold bg-linear-to-r from-indigo-200 via-pink-300 to-amber-200 bg-clip-text text-transparent brillo-titulo">
-            La Constelación Real
+            {tr('La Constelación Real')}
           </h1>
           <p className="text-gray-400 mt-3 max-w-2xl mx-auto">
-            Cada estrella es alguien de la Realeza y cada hilo, un título que comparten. Mientras más grande la estrella,
-            más títulos tiene en el proyecto; mientras más grueso el hilo, más títulos en común.
+            {tr('Cada estrella es alguien de la Realeza y cada hilo, un título que comparten. Mientras más grande la estrella, más títulos tiene en el proyecto; mientras más grueso el hilo, más títulos en común.')}
           </p>
-          <p className="text-sm text-gray-500 mt-2">{miles(estrellas.length)} estrellas · {miles(hilos.length)} hilos</p>
+          <p className="text-sm text-gray-500 mt-2">{miles(estrellas.length)}{tr(' estrellas · ')}{miles(hilos.length)}{tr(' hilos')}</p>
         </header>
 
         {/* Leyenda */}
-        <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-gray-300 mb-4" aria-label="Leyenda">
-          <li className="flex items-center gap-2"><span className="w-3.5 h-3.5 rounded-full border-[3px]" style={{ borderColor: ORO }} /> Rey</li>
-          <li className="flex items-center gap-2"><span className="w-3.5 h-3.5 rounded-full border-[3px]" style={{ borderColor: ROSA }} /> Reina</li>
-          <li className="flex items-center gap-2"><Crown size={14} className="text-gray-300" /> Rey Supremo</li>
-          <li className="flex items-center gap-2"><Heart size={14} className="text-gray-300" /> Amor Platónico</li>
-          <li className="flex items-center gap-2"><span className="w-6 h-0.5 bg-gray-400 rounded" /> Títulos en común</li>
+        <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-gray-300 mb-4" aria-label={tr("Leyenda")}>
+          <li className="flex items-center gap-2"><span className="w-3.5 h-3.5 rounded-full border-[3px]" style={{ borderColor: ORO }} />{tr(' Rey')}</li>
+          <li className="flex items-center gap-2"><span className="w-3.5 h-3.5 rounded-full border-[3px]" style={{ borderColor: ROSA }} />{tr(' Reina')}</li>
+          <li className="flex items-center gap-2"><Crown size={14} className="text-gray-300" />{tr(' Rey Supremo')}</li>
+          <li className="flex items-center gap-2"><Heart size={14} className="text-gray-300" />{tr(' Amor Platónico')}</li>
+          <li className="flex items-center gap-2"><span className="w-6 h-0.5 bg-gray-400 rounded" />{tr(' Títulos en común')}</li>
         </ul>
 
         <div className="grid lg:grid-cols-[1fr_20rem] gap-6 items-start">
           {/* El mapa */}
           <div className="rounded-3xl border border-white/10 bg-[#050816] overflow-hidden">
             <svg viewBox={`0 0 ${ANCHO} ${ALTO}`} className="w-full h-auto block select-none" role="img"
-              aria-label="Mapa de las conexiones entre los miembros de la Realeza; el detalle está en la lista de abajo"
+              aria-label={tr("Mapa de las conexiones entre los miembros de la Realeza; el detalle está en la lista de abajo")}
               onClick={() => setElegida(null)}>
               <defs>
                 {estrellas.map((e, i) => (
@@ -121,7 +121,7 @@ export default function ConstelacionClient({ estrellas, hilos }: { estrellas: Es
                 const Icono = e.rango === 'platonico' ? Heart : Crown;
                 return (
                   <g key={e.nombre} role="button" tabIndex={0}
-                    aria-label={`${e.nombre}, ${NOMBRE_RANGO[grupoDe(e)]}, ${e.titulos} títulos, ${(vecinos.get(e.nombre) ?? []).length} conexiones`}
+                    aria-label={trp`${e.nombre}, ${NOMBRE_RANGO[grupoDe(e)]}, ${e.titulos} títulos, ${(vecinos.get(e.nombre) ?? []).length} conexiones`}
                     aria-pressed={elegida === e.nombre}
                     onClick={ev => { ev.stopPropagation(); setElegida(n => (n === e.nombre ? null : e.nombre)); }}
                     onKeyDown={ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); setElegida(e.nombre); } }}
@@ -163,11 +163,11 @@ export default function ConstelacionClient({ estrellas, hilos }: { estrellas: Es
                   <div>
                     <p className="text-[11px] uppercase tracking-wider text-gray-400">{NOMBRE_RANGO[grupoDe(detalle)]}</p>
                     <p className="text-lg font-bold text-white leading-tight">{detalle.nombre}</p>
-                    <p className="text-xs text-gray-400">{miles(detalle.titulos)} {detalle.titulos === 1 ? 'título' : 'títulos'} · {miles(detalle.palabras)} palabras</p>
+                    <p className="text-xs text-gray-400">{miles(detalle.titulos)} {detalle.titulos === 1 ? tr('título') : tr('títulos')} · {miles(detalle.palabras)}{tr(' palabras')}</p>
                   </div>
                 </div>
                 <p className="text-sm text-gray-300 mt-4 mb-2">
-                  {lazos.length ? `Comparte títulos con ${lazos.length} ${lazos.length === 1 ? 'miembro' : 'miembros'} de la Realeza:` : 'Una estrella solitaria: aún no comparte títulos con nadie de la Realeza.'}
+                  {lazos.length ? trp`Comparte títulos con ${lazos.length} ${lazos.length === 1 ? tr('miembro') : tr('miembros')} de la Realeza:` : tr('Una estrella solitaria: aún no comparte títulos con nadie de la Realeza.')}
                 </p>
                 <ul className="space-y-2 max-h-80 overflow-y-auto pr-1">
                   {lazos.map(l => (
@@ -178,15 +178,15 @@ export default function ConstelacionClient({ estrellas, hilos }: { estrellas: Es
                   ))}
                 </ul>
                 <Link href={hrefArtista(detalle.nombre)} className="mt-4 inline-flex items-center gap-1 text-sm font-semibold text-amber-300 hover:gap-2 transition-all">
-                  Ver su página <ArrowRight size={14} />
+                  {tr('Ver su página ')}<ArrowRight size={14} />
                 </Link>
               </>
             ) : (
               <div className="text-sm text-gray-400 space-y-2">
-                <p className="text-gray-200 font-semibold">Toca una estrella</p>
-                <p>Se iluminan sus hilos y aquí aparece con quién comparte títulos.</p>
+                <p className="text-gray-200 font-semibold">{tr('Toca una estrella')}</p>
+                <p>{tr('Se iluminan sus hilos y aquí aparece con quién comparte títulos.')}</p>
                 {solitarias.length > 0 && (
-                  <p>Estrellas solitarias por ahora: {solitarias.map(s => s.nombre).join(' y ')}.</p>
+                  <p>{tr('Estrellas solitarias por ahora: ')}{solitarias.map(s => s.nombre).join(tr(' y '))}.</p>
                 )}
               </div>
             )}
@@ -195,13 +195,13 @@ export default function ConstelacionClient({ estrellas, hilos }: { estrellas: Es
 
         {/* La misma información como lista (también para lectores de pantalla) */}
         <section aria-labelledby="lazos" className="mt-12 max-w-3xl mx-auto">
-          <h2 id="lazos" className="text-xl font-bold mb-4">Los lazos más fuertes</h2>
+          <h2 id="lazos" className="text-xl font-bold mb-4">{tr('Los lazos más fuertes')}</h2>
           <table className="w-full text-sm">
             <thead>
               <tr className="text-left text-gray-400 border-b border-white/10">
-                <th className="py-2 font-medium">Entre</th>
-                <th className="py-2 font-medium text-right">Títulos</th>
-                <th className="py-2 font-medium pl-4 hidden sm:table-cell">Cuáles</th>
+                <th className="py-2 font-medium">{tr('Entre')}</th>
+                <th className="py-2 font-medium text-right">{tr('Títulos')}</th>
+                <th className="py-2 font-medium pl-4 hidden sm:table-cell">{tr('Cuáles')}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-white/5">
@@ -209,7 +209,7 @@ export default function ConstelacionClient({ estrellas, hilos }: { estrellas: Es
                 <tr key={`${h.a}|${h.b}`}>
                   <td className="py-2 text-gray-100">
                     <Link href={hrefArtista(h.a)} className="hover:underline">{h.a}</Link>
-                    <span className="text-gray-500"> y </span>
+                    <span className="text-gray-500">{tr(' y ')}</span>
                     <Link href={hrefArtista(h.b)} className="hover:underline">{h.b}</Link>
                   </td>
                   <td className="py-2 text-right tabular-nums text-gray-200">{h.titulos.length}</td>

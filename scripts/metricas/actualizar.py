@@ -35,6 +35,7 @@ import nivel as N  # noqa: E402
 import linea_tiempo  # noqa: E402
 import diccionario  # noqa: E402
 import contexto  # noqa: E402
+import fotos  # noqa: E402
 from conteo import (clave_episodio, contar_dialogos, leer_lineas, leer_vocabulario,  # noqa: E402
                     sin_repetidas)
 
@@ -468,6 +469,7 @@ def main():
     escribir_json(os.path.join(DATA, 'manifest.json'), manifest)
     escribir_json(os.path.join(DATA, 'realeza.json'), F.cargar_realeza())
     linea_tiempo.generar()
+    fotos.main()
     contexto.escribir({t: r['contextos'] for t, r in resultados.items()})  # antes del diccionario, que lo usa
     diccionario.generar()
     reporte(manifest, viejo, avisos + avisos_fichas, resultados, borrados)

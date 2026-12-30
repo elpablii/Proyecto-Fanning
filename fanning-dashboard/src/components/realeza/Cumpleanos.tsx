@@ -1,22 +1,26 @@
 "use client";
 
+import { idiomaActual, trp } from '@/lib/idioma';
+import { hoyEn, suscribirZona, zonaActual } from '@/lib/zona';
 import { useSyncExternalStore } from 'react';
 import { Cake } from 'lucide-react';
 import { cumpleHoy, type Artista } from '@/lib/realeza';
 
-// La fecha de hoy en el navegador (no la del build), para que el cumpleaños y la Reina o Rey
-// del día salgan el día que es. "sv" escribe la fecha local como 2026-10-16.
-const nada = () => () => {};
-const hoyLocal = () => new Date().toLocaleDateString('sv');
+// La fecha de hoy en el navegador (no la del build) y en la zona horaria elegida, para que el cumpleaños y la Reina o Rey
+// del día salgan el día que es.
+const hoyLocal = () => hoyEn(zonaActual());
 
 export function useHoy(hoyBuild: string): string {
-  return useSyncExternalStore(nada, hoyLocal, () => hoyBuild);
+  return useSyncExternalStore(suscribirZona, hoyLocal, () => hoyBuild);
 }
 
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 
 export function fechaLarga(iso: string, conAnio = false): string {
   const [a, m, d] = iso.split('-').map(Number);
+  if (idiomaActual() === 'en') {
+    return new Date(Date.UTC(a, m - 1, d)).toLocaleDateString('en-US', { timeZone: 'UTC', month: 'long', day: 'numeric', ...(conAnio && { year: 'numeric' }) });
+  }
   return `${d} de ${MESES[m - 1]}${conAnio ? ` de ${a}` : ''}`;
 }
 
@@ -36,8 +40,8 @@ export default function Cumpleanos({ artista, hoy, className = '' }: { artista: 
       {fallecimiento
         ? <span>{fechaLarga(nacimiento, true)} – {fechaLarga(fallecimiento, true)}</span>
         : esHoy
-          ? <span>¡Hoy cumple {edad(nacimiento, hoy)} años!</span>
-          : <span>{fechaLarga(nacimiento)} · {edad(nacimiento, hoy)} años</span>}
+          ? <span>{trp`¡Hoy cumple ${edad(nacimiento, hoy)} años!`}</span>
+          : <span>{trp`${fechaLarga(nacimiento)} · ${edad(nacimiento, hoy)} años`}</span>}
     </p>
   );
 }

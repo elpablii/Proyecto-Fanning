@@ -1,5 +1,7 @@
 "use client";
 
+import dynamic from 'next/dynamic';
+import { tr, trp } from '@/lib/idioma';
 import { useRef, useState, ViewTransition } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, BookOpen, CalendarClock, Clock, Crown, Film, GraduationCap, Heart, Layers, MessageSquare, Quote, Sparkles, Tv, Users } from 'lucide-react';
@@ -12,10 +14,13 @@ import {
 import type { VocabItem } from '@/types/media';
 import Cumpleanos, { useHoy } from '@/components/realeza/Cumpleanos';
 import { MARCO, resumenPapeles } from '@/components/realeza/CartaReal';
-import FlashcardViewer from '@/components/ui/FlashcardViewer';
+import DatosPersonales from '@/components/realeza/DatosPersonales';
 import CitaReal from '@/components/realeza/CitaReal';
 import { transicionArtista, transicionPoster } from '@/lib/transiciones';
 import FondoAnimado from '@/components/ui/FondoAnimado';
+
+// Se descarga al abrirse: no hace falta para ver la página.
+const FlashcardViewer = dynamic(() => import('@/components/ui/FlashcardViewer'));
 
 export type TituloEnPagina = TituloArtista & { tandas: number[]; fecha: string | null };
 export type Vecino = Pick<Artista, 'nombre' | 'foto' | 'tipo' | 'rango'>;
@@ -47,13 +52,13 @@ const ACENTO: Record<IdGrupo, { texto: string; titulo: string; boton: string; an
 
 // [1] -> "Tanda 1"; [5, 6, 7] -> "Tandas 5–7"; [5, 9] -> "Tandas 5 y 9".
 function textoTandas(numeros: number[]): string {
-  if (!numeros.length) return 'Aún sin tanda';
+  if (!numeros.length) return tr('Aún sin tanda');
   const s = [...numeros].sort((a, b) => a - b);
   const ultima = s[s.length - 1];
-  if (s.length === 1) return `Tanda ${s[0]}`;
-  if (ultima - s[0] === s.length - 1) return `Tandas ${s[0]}–${ultima}`;
-  if (s.length <= 3) return `Tandas ${s.slice(0, -1).join(', ')} y ${ultima}`;
-  return `${s.length} tandas, desde la ${s[0]}`;
+  if (s.length === 1) return trp`Tanda ${s[0]}`;
+  if (ultima - s[0] === s.length - 1) return trp`Tandas ${s[0]}–${ultima}`;
+  if (s.length <= 3) return trp`Tandas ${s.slice(0, -1).join(', ')} y ${ultima}`;
+  return trp`${s.length} tandas, desde la ${s[0]}`;
 }
 
 function Cifra({ icono: Icono, etiqueta, valor, nota, color }: {
@@ -125,7 +130,7 @@ export default function ArtistaClient({
   const fichaCita = cita && stats.titulos.find(x => x.title === cita.titulo);
 
   return (
-    <div className="min-h-screen bg-gray-950 text-gray-100 font-sans relative overflow-x-hidden pb-20">
+    <div className="min-h-screen bg-gray-950 text-gray-100 font-real relative overflow-x-hidden pb-20">
       {/* Fondo: su foto difuminada y la aurora de su grupo */}
       <div aria-hidden className="fixed inset-0 pointer-events-none">
         {artista.foto && (
@@ -138,9 +143,9 @@ export default function ArtistaClient({
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-10">
         <nav className="flex flex-wrap items-center justify-between gap-3 mb-8 text-sm font-medium">
           <Link transitionTypes={['atras']} href={`/realeza#${slug}`} className="inline-flex items-center text-gray-400 hover:text-white transition">
-            <ArrowLeft size={16} className="mr-2" /> Volver al Salón del Trono
+            <ArrowLeft size={16} className="mr-2" />{tr(' Volver al Salón del Trono')}
           </Link>
-          <Link href="/" className="text-gray-500 hover:text-white transition">Inicio</Link>
+          <Link href="/" className="text-gray-500 hover:text-white transition">{tr('Inicio')}</Link>
         </nav>
 
         {/* ---------- Portada ---------- */}
@@ -167,25 +172,25 @@ export default function ArtistaClient({
                 <p className="text-gray-300 mt-3 md:text-lg">{resumenPapeles(stats)}</p>
                 {primeraTanda !== null && (
                   <p className="text-gray-400 mt-1 text-sm">
-                    En el proyecto desde la <span className="text-white font-semibold">Tanda {primeraTanda}</span>
-                    {tandas > 1 && <> · presente en <span className="text-white font-semibold">{tandas} tandas</span></>}
+                    {tr('En el proyecto desde la ')}<span className="text-white font-semibold">{tr('Tanda ')}{primeraTanda}</span>
+                    {tandas > 1 && <>{tr(' · presente en ')}<span className="text-white font-semibold">{tandas}{tr(' tandas')}</span></>}
                   </p>
                 )}
                 {totalVocabulario > 0 && (
                   <button onClick={estudiar} disabled={estado === 'cargando'}
                     className={`mt-6 inline-flex items-center gap-2 font-bold py-3 px-5 rounded-xl transition shadow-lg disabled:opacity-60 ${acento.boton}`}>
                     <Layers size={20} />
-                    {estado === 'cargando' ? 'Cargando…'
-                      : estado === 'fallo' ? 'No se pudo cargar · Reintentar'
-                      : `Estudiar su vocabulario (${miles(totalVocabulario)} palabras)`}
+                    {estado === 'cargando' ? tr('Cargando…')
+                      : estado === 'fallo' ? tr('No se pudo cargar · Reintentar')
+                      : trp`Estudiar su vocabulario (${miles(totalVocabulario)} palabras)`}
                   </button>
                 )}
               </>
             ) : (
               <p className="text-gray-400 italic mt-4">
                 {proximos[0]
-                  ? <>Todavía no aparece en el proyecto. Llega con <span className="not-italic font-semibold text-white">{nombreProximo(proximos[0])}</span> ({cuandoLlega(proximos[0])}).</>
-                  : 'Todavía no aparece en ningún título del proyecto. ¡Su momento llegará!'}
+                  ? <>{tr('Todavía no aparece en el proyecto. Llega con ')}<span className="not-italic font-semibold text-white">{nombreProximo(proximos[0])}</span> ({cuandoLlega(proximos[0])}).</>
+                  : tr('Todavía no aparece en ningún título del proyecto. ¡Su momento llegará!')}
               </p>
             )}
           </div>
@@ -195,9 +200,11 @@ export default function ArtistaClient({
         {(artista.nombre === 'Dakota Fanning' || artista.nombre === 'Elle Fanning') && (
           <Link href="/realeza/casa-fanning"
             className="mb-10 flex items-center justify-center gap-2 rounded-2xl border border-pink-300/30 bg-pink-500/10 hover:bg-pink-500/20 text-pink-200 px-4 py-3 text-sm font-semibold transition">
-            <Heart size={16} fill="currentColor" aria-hidden /> Ver la Casa Fanning: {artista.nombre === 'Dakota Fanning' ? 'Dakota y su hermana Elle' : 'Elle y su hermana Dakota'}, cara a cara
+            <Heart size={16} fill="currentColor" aria-hidden />{tr(' Ver la Casa Fanning: ')}{artista.nombre === 'Dakota Fanning' ? tr('Dakota y su hermana Elle') : tr('Elle y su hermana Dakota')}{tr(', cara a cara')}
           </Link>
         )}
+
+        <DatosPersonales artista={artista} hoy={hoyNavegador} color={acento.texto} />
 
         {cita && (
           <div className="mb-14 animate-fade-in">
@@ -205,7 +212,7 @@ export default function ArtistaClient({
             {citas.length > 1 && (
               <button onClick={() => setNCita(n => n + 1)}
                 className="mx-auto mt-4 flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.03] hover:bg-white/10 px-3 py-1.5 text-xs text-gray-300 transition">
-                <Quote size={12} aria-hidden /> Otra cita <span className="text-gray-500">({nCita % citas.length + 1}/{citas.length})</span>
+                <Quote size={12} aria-hidden />{tr(' Otra cita ')}<span className="text-gray-500">({nCita % citas.length + 1}/{citas.length})</span>
               </button>
             )}
           </div>
@@ -215,18 +222,18 @@ export default function ArtistaClient({
           <>
             {/* ---------- Cifras ---------- */}
             <dl className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4 mb-14">
-              <Cifra icono={Film} etiqueta={stats.titulos.length === 1 ? 'Título' : 'Títulos'} valor={miles(stats.titulos.length)} color="text-sky-300" />
-              <Cifra icono={BookOpen} etiqueta="Palabras" valor={miles(stats.palabras)} color="text-pink-400" />
-              <Cifra icono={MessageSquare} etiqueta="Líneas" valor={miles(stats.lineas)} color="text-emerald-400" />
-              <Cifra icono={Sparkles} etiqueta="Comprensión" valor={porcentaje(stats.comprension, 1)} color="text-cyan-400" />
-              <Cifra icono={GraduationCap} etiqueta="Nivel MCER" valor={stats.nivel ?? '—'} color="text-purple-400" />
-              <Cifra icono={Clock} etiqueta="En pantalla" valor={duracion(stats.minutos)} color="text-amber-300" />
+              <Cifra icono={Film} etiqueta={stats.titulos.length === 1 ? tr('Título') : tr('Títulos')} valor={miles(stats.titulos.length)} color="text-sky-300" />
+              <Cifra icono={BookOpen} etiqueta={tr("Palabras")} valor={miles(stats.palabras)} color="text-pink-400" />
+              <Cifra icono={MessageSquare} etiqueta={tr("Líneas")} valor={miles(stats.lineas)} color="text-emerald-400" />
+              <Cifra icono={Sparkles} etiqueta={tr("Comprensión")} valor={porcentaje(stats.comprension, 1)} color="text-cyan-400" />
+              <Cifra icono={GraduationCap} etiqueta={tr("Nivel MCER")} valor={stats.nivel ?? '—'} color="text-purple-400" />
+              <Cifra icono={Clock} etiqueta={tr("En pantalla")} valor={duracion(stats.minutos)} color="text-amber-300" />
             </dl>
 
             {/* ---------- Filmografía ---------- */}
             <section aria-labelledby="filmografia" className="mb-14">
               <h2 id="filmografia" className="text-2xl md:text-3xl font-extrabold mb-6 flex items-center gap-2">
-                <Film className={acento.texto} /> Su paso por el proyecto
+                <Film className={acento.texto} />{tr(' Su paso por el proyecto')}
               </h2>
               <ol className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 sm:gap-5">
                 {stats.titulos.map(t => (
@@ -237,12 +244,12 @@ export default function ArtistaClient({
                           ? <ViewTransition name={transicionPoster(t.type, t.title)} share="morph" default="none"><img src={tmdb(t.posterUrl, 'w342')} alt="" loading="lazy" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" /></ViewTransition>
                           : <span className="absolute inset-0 flex items-center justify-center text-gray-600"><Film size={32} /></span>}
                         <div className="absolute inset-0 bg-linear-to-t from-black/90 via-black/10 to-transparent" />
-                        <span className="absolute top-2 left-2 rounded-md bg-black/60 backdrop-blur-sm border border-white/10 px-1.5 py-0.5 text-[10px] font-bold text-gray-200">
+                        <span className="absolute top-2 left-2 rounded-md bg-black/75 border border-white/10 px-1.5 py-0.5 text-[10px] font-bold text-gray-200">
                           {textoTandas(t.tandas)}
                         </span>
                         <div className="absolute bottom-0 inset-x-0 p-2.5">
                           <p className={`text-[10px] font-semibold ${acento.texto}`}>{t.papeles.map(p => PAPELES[p]).join(' · ')}</p>
-                          <p className="text-[11px] text-gray-300">{miles(t.count)} palabras</p>
+                          <p className="text-[11px] text-gray-300">{miles(t.count)}{tr(' palabras')}</p>
                         </div>
                       </div>
                       <p className="mt-2 text-sm font-semibold text-gray-200 leading-tight group-hover:text-white">{t.title}</p>
@@ -258,10 +265,10 @@ export default function ArtistaClient({
         {proximos.length > 0 && (
           <section aria-labelledby="proximamente" className="mb-14">
             <h2 id="proximamente" className="text-2xl md:text-3xl font-extrabold mb-2 flex items-center gap-2">
-              <CalendarClock className={acento.texto} /> Próximamente
+              <CalendarClock className={acento.texto} />{tr(' Próximamente')}
             </h2>
             <p className="text-gray-400 text-sm mb-6">
-              Lo que viene según la planificación: con número de tanda si ya tiene una; si no, el año tentativo.
+              {tr('Lo que viene según la planificación: con número de tanda si ya tiene una; si no, el año tentativo.')}
             </p>
             <ol className="grid grid-cols-3 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-8 gap-3 sm:gap-4">
               {proximos.map(p => (
@@ -286,11 +293,11 @@ export default function ArtistaClient({
         {conexiones.length > 0 && (
           <section aria-labelledby="conexiones" className="mb-14">
             <h2 id="conexiones" className="text-2xl md:text-3xl font-extrabold mb-2 flex items-center gap-2">
-              <Users className={acento.texto} /> Comparte pantalla con
+              <Users className={acento.texto} />{tr(' Comparte pantalla con')}
             </h2>
             <p className="text-gray-400 text-sm mb-6">
-              Otros miembros de la Realeza que aparecen en sus mismos títulos.{' '}
-              <Link href="/realeza/constelacion" className="text-indigo-300 hover:underline">Ver toda la Constelación Real</Link>
+              {tr('Otros miembros de la Realeza que aparecen en sus mismos títulos.')}{' '}
+              <Link href="/realeza/constelacion" className="text-indigo-300 hover:underline">{tr('Ver toda la Constelación Real')}</Link>
             </p>
             <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
               {conexiones.map(c => (
@@ -301,7 +308,7 @@ export default function ArtistaClient({
                     <span className="min-w-0">
                       <span className="block font-bold text-white truncate">{c.nombre}</span>
                       <span className="block text-xs text-gray-400 line-clamp-2" title={c.titulos.join(', ')}>
-                        {c.titulos.length === 1 ? c.titulos[0] : `${c.titulos.length} títulos: ${c.titulos.join(', ')}`}
+                        {c.titulos.length === 1 ? c.titulos[0] : trp`${c.titulos.length} títulos: ${c.titulos.join(', ')}`}
                       </span>
                     </span>
                   </Link>
@@ -313,14 +320,14 @@ export default function ArtistaClient({
 
         {/* ---------- Anterior y siguiente, en el orden del Salón ---------- */}
         {anterior && siguiente && (
-          <nav aria-label="Otros miembros de la Realeza" className="flex flex-col sm:flex-row justify-between gap-3 pt-8 border-t border-white/10">
+          <nav aria-label={tr("Otros miembros de la Realeza")} className="flex flex-col sm:flex-row justify-between gap-3 pt-8 border-t border-white/10">
             {[anterior, siguiente].map((v, i) => (
               <Link key={i} href={hrefArtista(v.nombre)}
                 className={`flex items-center gap-3 rounded-2xl px-4 py-3 hover:bg-white/5 transition ${i === 1 ? 'sm:flex-row-reverse sm:text-right' : ''}`}>
                 {i === 0 ? <ArrowLeft size={18} className="text-gray-500 shrink-0" /> : <ArrowRight size={18} className="text-gray-500 shrink-0" />}
                 <Retrato a={v} tamano="w-11 h-11" />
                 <span>
-                  <span className="block text-[11px] uppercase tracking-wider text-gray-500">{i === 0 ? 'Anterior' : 'Siguiente'}</span>
+                  <span className="block text-[11px] uppercase tracking-wider text-gray-500">{i === 0 ? tr('Anterior') : tr('Siguiente')}</span>
                   <span className="block font-bold text-white">{v.nombre}</span>
                 </span>
               </Link>

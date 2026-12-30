@@ -25,6 +25,7 @@ Recetas para el día a día: COMANDOS.md.
   python fanning.py realeza [--rehacer]            fotos de la Realeza y en qué títulos participa cada artista (TMDB)
   python fanning.py citas                          verifica las citas de la Realeza contra los subtítulos
   python fanning.py contextos                      la frase original de cada palabra del diccionario (relee los diálogos)
+  python fanning.py fotos                          versiones livianas de las imágenes propias
   python fanning.py colores [--rehacer]            el color de cada título, sacado de su póster
   python fanning.py origen [--rehacer]             géneros y fecha de estreno de cada título (TMDB)
   python fanning.py revisar ortografia             faltas de ortografía y puntuación de los vocabularios
@@ -144,18 +145,26 @@ def cmd_ids(args):
 
 def cmd_realeza(args):
     accion = args.accion
-    if accion != 'actualizar' and accion != 'lista' and not args.nombre:
+    if accion not in ('actualizar', 'lista', 'origen') and not args.nombre:
         sys.exit(f'Indica el nombre: python fanning.py realeza {accion} "Nombre"')
     tipo = 'reina' if args.reina else 'rey' if args.rey else None
     if accion == 'lista':
         E.listar_realeza()
+        return
+    if accion == 'origen':
+        import origen_realeza
+        correr(origen_realeza)
         return
     if accion == 'agregar':
         if not tipo:
             sys.exit('Indica si es --reina o --rey.')
         E.agregar_artista(args.nombre, tipo, args.rango, args.tmdb, buscar=tienes_tmdb())
     elif accion == 'cambiar':
-        E.cambiar_artista(args.nombre, tipo, args.rango, args.tmdb, args.nacimiento, args.foto)
+        E.cambiar_artista(args.nombre, tipo, args.rango, args.tmdb, args.nacimiento, args.foto, lugar=args.lugar,
+                          pais=args.pais, nacionalidades=args.nacionalidades, nombre_completo=args.nombre_completo)
+        import origen_realeza
+        if any((args.lugar, args.pais, args.nacionalidades, args.nombre_completo)):
+            correr(origen_realeza)
         if not args.tmdb:
             return
     elif accion == 'quitar':
@@ -165,7 +174,10 @@ def cmd_realeza(args):
     elif accion == 'papel':
         if not args.extra:
             sys.exit('Uso: python fanning.py realeza papel "Nombre" "Título" musica [actua …]  (o --quitar)')
-        E.papel_manual(args.nombre, args.extra[0], args.extra[1:], args.quitar)
+        E.papel_manual(args.nombre, args.extra[0], args.extra[1:], args.quitar, args.personaje)
+        if (args.personaje or args.quitar) and tienes_tmdb():
+            import personajes
+            correr(personajes)
         print('\nPara verlo en la página: python fanning.py actualizar')
         return
     # 'actualizar', o después de agregar o de cambiar el id: foto, nacimiento, títulos y personajes desde TMDB
@@ -176,6 +188,8 @@ def cmd_realeza(args):
     import realeza_tmdb
     correr(realeza_tmdb, *(['--rehacer'] if args.rehacer else []))
     import personajes
+    import origen_realeza
+    correr(origen_realeza)
     correr(personajes)  # la Galería de Personajes usa los mismos créditos
 
 
@@ -360,6 +374,11 @@ def cmd_origen(args):
     correr(origen_tmdb, *(['--rehacer'] if args.rehacer else []))
 
 
+def cmd_fotos(args):
+    import fotos
+    correr(fotos)
+
+
 def cmd_colores(args):
     import colores
     correr(colores, *(['--rehacer'] if args.rehacer else []))
@@ -457,7 +476,7 @@ def main():
 
     p = sub.add_parser('realeza', help='la Realeza: agregar, cambiar, quitar, papel, lista; sin acción: datos de TMDB')
     p.add_argument('accion', nargs='?', default='actualizar',
-                   choices=['actualizar', 'agregar', 'cambiar', 'quitar', 'papel', 'lista'])
+                   choices=['actualizar', 'agregar', 'cambiar', 'quitar', 'papel', 'lista', 'origen'])
     p.add_argument('nombre', nargs='?')
     p.add_argument('extra', nargs='*', help='para "papel": el título y los papeles')
     p.add_argument('--reina', action='store_true')
@@ -466,6 +485,11 @@ def main():
     p.add_argument('--tmdb', type=int, help='id de la persona en TMDB')
     p.add_argument('--nacimiento', help='para "cambiar": su cumpleaños, DD/MM/AAAA (si TMDB no lo tiene)')
     p.add_argument('--foto', help='para "cambiar": enlace https://… o imagen en fanning-dashboard/public (/realeza/…)')
+    p.add_argument('--lugar', help='para "cambiar": dónde nació, "Londres, Inglaterra | London, England"')
+    p.add_argument('--pais', help='para "cambiar": país donde nació, en dos letras (CL, US, GB)')
+    p.add_argument('--nacionalidades', help='para "cambiar": "US, GB"')
+    p.add_argument('--nombre-completo', help='para "cambiar": su nombre completo')
+    p.add_argument('--personaje', help='para "papel": a quién interpreta, si TMDB no lo tiene')
     p.add_argument('--quitar', action='store_true', help='para "papel": lo quita de "realeza_manual"')
     p.add_argument('--rehacer', action='store_true', help='vuelve a pedir las fotos y las fechas de nacimiento')
     p.set_defaults(fn=cmd_realeza)
@@ -556,6 +580,9 @@ def main():
     p = sub.add_parser('origen', help='géneros y fecha de estreno de cada título (TMDB)')
     p.add_argument('--rehacer', action='store_true', help='vuelve a pedirlos aunque ya estén en la ficha')
     p.set_defaults(fn=cmd_origen)
+
+    p = sub.add_parser('fotos', help='versiones livianas de las imágenes propias (posters y realeza)')
+    p.set_defaults(fn=cmd_fotos)
 
     p = sub.add_parser('colores', help='el color de cada título, sacado de su póster (para teñir su ficha)')
     p.add_argument('--rehacer', action='store_true', help='vuelve a calcular todos los colores')

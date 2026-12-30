@@ -1,14 +1,16 @@
 "use client";
 
+import { tr, trp } from '@/lib/idioma';
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, BookOpen, Film } from 'lucide-react';
 import { minuto } from '@/lib/formato';
 import { numeroDeDia } from '@/lib/realeza';
 import { tmdb } from '@/lib/tmdb';
+import { CANDIDATAS_DEL_DIA } from '@/lib/diccionario';
 import { useHoy } from '@/components/realeza/Cumpleanos';
 
-// Una candidata a palabra o frase del día (las arma /diccionario/del-dia en el build).
+// Una candidata a palabra o frase del día (las arma /diccionario/del-dia/[n] en el build).
 export interface PalabraDelDia {
   palabra: string;
   traduccion: string;
@@ -26,31 +28,31 @@ export interface PalabraDelDia {
   fecha: string | null;       // de la tanda: "2024-07-15"
 }
 
-// Las candidatas no vienen con la portada: se piden al abrirla (pesan unos 30 KB con gzip).
+// La de hoy no viene con la portada (el build no sabe qué día se va a abrir): se pide sola, menos de 1 KB.
 export default function PalabraDelDia({ hoy }: { hoy: string }) {
   const hoyNavegador = useHoy(hoy);
-  const [candidatas, setCandidatas] = useState<PalabraDelDia[] | null>(null);
+  const n = numeroDeDia(hoyNavegador) % CANDIDATAS_DEL_DIA;
+  const [p, setP] = useState<PalabraDelDia | null>(null);
   const [fallo, setFallo] = useState(false);
 
   useEffect(() => {
     let vigente = true;
-    fetch('/diccionario/del-dia')
-      .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<PalabraDelDia[]>; })
-      .then(lista => { if (vigente) setCandidatas(lista); })
+    fetch(`/diccionario/del-dia/${n}`)
+      .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.json() as Promise<PalabraDelDia | null>; })
+      .then(una => { if (!vigente) return; if (una) setP(una); else setFallo(true); })
       .catch(() => { if (vigente) setFallo(true); });
     return () => { vigente = false; };
-  }, []);
+  }, [n]);
 
-  if (fallo || candidatas?.length === 0) return null;
+  if (fallo && !p) return null;
   // Mientras llega, un hueco del mismo alto para que la portada no salte.
-  if (!candidatas) return <div aria-hidden className="mb-10 h-44 sm:h-40 rounded-3xl border border-white/5 bg-gray-900/40 animate-pulse" />;
+  if (!p) return <div aria-hidden className="mb-10 h-44 sm:h-40 rounded-3xl border border-white/5 bg-gray-900/40 animate-pulse" />;
 
-  const p = candidatas[numeroDeDia(hoyNavegador) % candidatas.length];
   const esFrase = p.palabra.trim().includes(' ');
   const lugar = [p.episodio, p.segundo !== null ? minuto(p.segundo) : null].filter(Boolean).join(' · ');
 
   return (
-    <section aria-label={`${esFrase ? 'Frase' : 'Palabra'} del día: ${p.palabra}`}
+    <section aria-label={trp`${esFrase ? tr('Frase') : tr('Palabra')} del día: ${p.palabra}`}
       className="relative mb-10 overflow-hidden rounded-3xl border border-emerald-400/20 bg-gray-900/70 shadow-xl animate-fade-in">
       <div aria-hidden className="absolute inset-0 respirar" style={{ background: 'radial-gradient(ellipse at right, rgba(52,211,153,0.14), transparent 60%)' }} />
       <div className="relative flex gap-5 sm:gap-7 p-4 sm:p-6">
@@ -62,7 +64,7 @@ export default function PalabraDelDia({ hoy }: { hoy: string }) {
 
         <div className="min-w-0 flex-1">
           <p className="flex items-center gap-2 text-[11px] sm:text-xs uppercase tracking-[0.25em] font-semibold text-emerald-300">
-            <BookOpen size={14} aria-hidden /> {esFrase ? 'Frase del día' : 'Palabra del día'}
+            <BookOpen size={14} aria-hidden /> {esFrase ? tr('Frase del día') : tr('Palabra del día')}
           </p>
           <div className="mt-1 flex flex-wrap items-baseline gap-x-3 gap-y-1">
             <h2 lang="en" className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-white break-words">{p.palabra}</h2>
@@ -77,13 +79,13 @@ export default function PalabraDelDia({ hoy }: { hoy: string }) {
           <p className="mt-1.5 text-xs text-gray-400">
             <Link href={p.href} className="font-semibold text-gray-200 hover:underline">{p.titulo}</Link>
             {lugar && ` · ${lugar}`}
-            {p.veces > 1 && ` · se dice ${p.veces} veces`}
-            {` · aprendida en la ${p.tanda}° Tanda`}
+            {p.veces > 1 && trp` · se dice ${p.veces} veces`}
+            {trp` · aprendida en la ${p.tanda}° Tanda`}
           </p>
 
           <Link href={`/diccionario/${p.slug}`}
             className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-emerald-300 hover:gap-2 transition-all">
-            Ver en el diccionario <ArrowRight size={16} />
+            {tr('Ver en el diccionario ')}<ArrowRight size={16} />
           </Link>
         </div>
       </div>

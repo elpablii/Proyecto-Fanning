@@ -7,6 +7,9 @@ import type { PalabraDiccionario } from '@/lib/data';
 
 const RESERVADAS = new Set(['datos', 'del-dia']);
 
+// Cuántas candidatas a palabra del día hay: cada una es un JSON, /diccionario/del-dia/0 a 365.
+export const CANDIDATAS_DEL_DIA = 366;
+
 export function slugBase(palabra: string): string {
   const s = palabra.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
     .replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').slice(0, 80).replace(/^-+|-+$/g, '');

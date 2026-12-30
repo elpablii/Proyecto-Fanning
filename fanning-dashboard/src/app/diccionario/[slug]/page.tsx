@@ -1,3 +1,4 @@
+import T from '@/components/ui/T';
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
@@ -53,7 +54,7 @@ function Seccion({ titulo, icono: Icono, children }: { titulo: string; icono: ty
   return (
     <section className="space-y-3">
       <h2 className="flex items-center gap-2 text-sm uppercase tracking-[0.2em] font-semibold text-emerald-300">
-        <Icono size={16} aria-hidden /> {titulo}
+        <Icono size={16} aria-hidden /> <T>{titulo}</T>
       </h2>
       {children}
     </section>
@@ -105,12 +106,12 @@ export default async function PalabraPage({ params }: { params: Promise<{ slug: 
       <FondoAnimado paleta="diccionario" />
       <div className="relative max-w-4xl mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-10 space-y-10">
         <Link transitionTypes={['atras']} href="/diccionario" className="inline-flex items-center text-gray-400 hover:text-white transition text-sm font-medium">
-          <ArrowLeft size={16} className="mr-2" /> Volver al diccionario
+          <ArrowLeft size={16} className="mr-2" /><T>{' Volver al diccionario'}</T>
         </Link>
 
         <header className="animate-fade-in">
           <p className="text-xs uppercase tracking-[0.25em] font-semibold text-emerald-300 flex items-center gap-2 mb-3">
-            <BookOpen size={14} aria-hidden /> Diccionario Fanning
+            <BookOpen size={14} aria-hidden /><T>{' Diccionario Fanning'}</T>
           </p>
           <h1 className="text-4xl md:text-6xl font-black tracking-tight text-white break-words">{palabra}</h1>
           <p className="text-xl md:text-2xl text-gray-300 mt-3 break-words">{traduccion}</p>
@@ -121,7 +122,7 @@ export default async function PalabraPage({ params }: { params: Promise<{ slug: 
                 return (
                   <Link key={e} href={`/diccionario?etiqueta=${e.startsWith('idioma-') ? 'idioma' : e}`} title={et.definicion}
                     className={`rounded-full border px-3 py-1 text-xs font-semibold hover:brightness-125 transition ${COLOR_GRUPO[et.grupo]}`}>
-                    {et.nombre}
+                    <T>{et.nombre}</T>
                   </Link>
                 );
               })}
@@ -130,15 +131,15 @@ export default async function PalabraPage({ params }: { params: Promise<{ slug: 
           )}
           <dl className="mt-6 flex flex-wrap gap-3">
             {[
-              [Repeat, 'Veces anotada', miles(veces)],
+              [Repeat, 'Veces anotada', <T key="v">{miles(veces)}</T>],
               [Film, enTitulos.length === 1 ? 'Título' : 'Títulos', miles(enTitulos.length)],
-              [CalendarDays, 'Aprendida en', cuando ? `${tanda}° Tanda · ${cuando[0].split('-').reverse().join('/')}` : 'Todavía sin tanda'],
+              [CalendarDays, 'Aprendida en', cuando ? <><T>{`${tanda}° Tanda`}</T> · {cuando[0].split('-').reverse().join('/')}</> : <T>Todavía sin tanda</T>],
             ].map(([Icono, etiquetaDato, valor]) => {
               const I = Icono as typeof Repeat;
               return (
                 <div key={etiquetaDato as string} className="rounded-xl border border-white/10 bg-white/[0.03] px-4 py-2.5">
-                  <dt className="text-xs text-gray-400 flex items-center gap-1.5"><I size={13} className="text-emerald-400" aria-hidden /> {etiquetaDato as string}</dt>
-                  <dd className="text-lg font-extrabold text-white">{valor as string}</dd>
+                  <dt className="text-xs text-gray-400 flex items-center gap-1.5"><I size={13} className="text-emerald-400" aria-hidden /> <T>{etiquetaDato as string}</T></dt>
+                  <dd className="text-lg font-extrabold text-white">{valor as ReactNode}</dd>
                 </div>
               );
             })}
@@ -161,9 +162,9 @@ export default async function PalabraPage({ params }: { params: Promise<{ slug: 
                     <blockquote lang="en" className="text-lg text-gray-100 leading-snug">“{resaltar(texto, inicio, fin)}”</blockquote>
                     <p className="text-xs text-gray-400 mt-2">
                       <Link href={hrefTitulo(t)} className="text-gray-200 font-semibold hover:underline">{t.title}</Link>
-                      {[episodio, segundo !== null ? minuto(segundo) : null, vecesEnTitulo > 1 ? `se dice ${vecesEnTitulo} veces` : null,
-                        parecida ? 'se anotó con otras palabras' : null]
-                        .filter(Boolean).map(x => ` · ${x}`).join('')}
+                      {[episodio, segundo !== null ? minuto(segundo) : null].filter(Boolean).map(x => ` · ${x}`).join('')}
+                      {vecesEnTitulo > 1 && <> · <T>se dice</T> {vecesEnTitulo} <T>veces</T></>}
+                      {parecida && <> · <T>se anotó con otras palabras</T></>}
                     </p>
                   </div>
                 </li>
@@ -172,7 +173,7 @@ export default async function PalabraPage({ params }: { params: Promise<{ slug: 
           </ol>
           {sinFrase.length > 0 && (
             <div className="text-sm text-gray-400">
-              <p>{frases.length ? 'También en' : 'Apareció en'} (sin la línea exacta en los subtítulos):</p>
+              <p><T>{frases.length ? 'También en' : 'Apareció en'}</T><T>{' (sin la línea exacta en los subtítulos):'}</T></p>
               <ul className="flex flex-wrap gap-1.5 mt-2">
                 {sinFrase.map(n => (
                   <li key={n}>
@@ -211,7 +212,7 @@ export default async function PalabraPage({ params }: { params: Promise<{ slug: 
 
         {realeza.length > 0 && (
           <Seccion titulo="La Realeza en esos títulos" icono={Crown}>
-            <p className="text-sm text-gray-400 -mt-1">No se sabe quién la dijo: solo que estaban ahí.</p>
+            <p className="text-sm text-gray-400 -mt-1"><T>No se sabe quién la dijo: solo que estaban ahí.</T></p>
             <ul className="flex flex-wrap gap-3">
               {realeza.map(a => (
                 <li key={a.nombre}>

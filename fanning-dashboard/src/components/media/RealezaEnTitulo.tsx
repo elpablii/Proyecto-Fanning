@@ -1,3 +1,4 @@
+import { tr } from '@/lib/idioma';
 import { ViewTransition } from 'react';
 import Link from 'next/link';
 import { transicionArtista } from '@/lib/transiciones';
@@ -30,7 +31,7 @@ export default function RealezaEnTitulo({ realeza, tipo }: { realeza: ArtistaEnT
     <section aria-labelledby="realeza-titulo" className={`mb-10 rounded-3xl border backdrop-blur-xl p-5 sm:p-6 ${marco}`}>
       <h2 id="realeza-titulo" className={`font-real text-lg font-bold mb-4 flex items-center gap-2 ${platonico ? 'text-pink-300' : 'text-amber-300'}`}>
         <Icono size={20} className="latido-real" fill={platonico ? 'currentColor' : 'none'} aria-hidden />
-        La Realeza en esta {tipo}
+        {tr('La Realeza en esta ')}{tr(tipo)}
       </h2>
       <ul className="flex flex-wrap gap-3 sm:gap-4">
         {realeza.map(a => {

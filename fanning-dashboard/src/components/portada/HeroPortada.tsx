@@ -1,3 +1,4 @@
+import { tr } from '@/lib/idioma';
 import Link from 'next/link';
 import { Album, BookA, BookOpen, Calendar, CalendarHeart, Clapperboard, Crown, Gauge, Heart, Search } from 'lucide-react';
 import { tmdb } from '@/lib/tmdb';
@@ -30,7 +31,7 @@ const BOTON = 'flex-1 sm:flex-none justify-center px-4 py-2 rounded-lg transitio
 export default function HeroPortada({ posters, onBuscar }: { posters: string[]; onBuscar: () => void }) {
   return (
     <header className="relative overflow-hidden rounded-3xl border border-white/10 bg-gray-900 mb-8 md:mb-10 shadow-2xl">
-      <Mosaico posters={posters} />
+      <div className="adorno-en-pantalla absolute inset-0"><Mosaico posters={posters} /></div>
       <div aria-hidden className="absolute inset-0 bg-linear-to-r from-gray-950 via-gray-950/85 to-gray-950/40" />
       <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_left,rgba(168,85,247,0.25),transparent_55%),radial-gradient(ellipse_at_bottom_right,rgba(236,72,153,0.18),transparent_50%)]" />
 
@@ -40,53 +41,51 @@ export default function HeroPortada({ posters, onBuscar }: { posters: string[]; 
           <ClimaActual />
         </div>
         <p className="text-[11px] sm:text-xs uppercase tracking-[0.3em] font-semibold text-purple-300/90">
-          Aprendiendo inglés con series y películas interesantes · desde 2023
+          {tr('Aprendiendo inglés con series y películas interesantes · desde 2023')}
         </p>
         <h1 className="mt-3 text-5xl sm:text-6xl md:text-7xl font-black tracking-tight leading-[0.95] bg-linear-to-r from-purple-300 via-pink-400 to-rose-400 bg-clip-text text-transparent pb-1 brillo-titulo">
-          Proyecto Fanning
+          {tr('Proyecto Fanning')}
         </h1>
         <p className="mt-4 text-gray-300 text-base md:text-lg leading-relaxed max-w-2xl">
-          Cada película y serie se ve en inglés, y cada palabra que no se entiende queda anotada. Aquí está todo
-          lo aprendido: cuánto vocabulario, cuánto se entiende y cómo se va mejorando tanda a tanda.
+          {tr('Cada película y serie se ve en inglés, y cada palabra que no se entiende queda anotada. Aquí está todo lo aprendido: cuánto vocabulario, cuánto se entiende y cómo se va mejorando tanda a tanda.')}
         </p>
         <p className="mt-3 text-sm text-gray-400 flex items-start gap-2 max-w-2xl">
           <Heart size={14} className="text-pink-400 mt-0.5 shrink-0" fill="currentColor" aria-hidden />
           <span>
-            Se llama así por las hermanas{' '}
-            <Link href={hrefArtista('Dakota Fanning')} className="text-pink-300 hover:text-pink-200 underline underline-offset-2 decoration-pink-400/40">Dakota</Link> y{' '}
-            <Link href={hrefArtista('Elle Fanning')} className="text-pink-300 hover:text-pink-200 underline underline-offset-2 decoration-pink-400/40">Elle Fanning</Link>,
-            dos de las actrices favoritas del proyecto.{' '}
-            <Link href="/realeza/casa-fanning" className="text-pink-300 hover:text-pink-200 underline underline-offset-2 decoration-pink-400/40 whitespace-nowrap">Conoce la Casa Fanning</Link>
+            {tr('Se llama así por las hermanas')}{' '}
+            <Link href={hrefArtista('Dakota Fanning')} className="text-pink-300 hover:text-pink-200 underline underline-offset-2 decoration-pink-400/40">Dakota</Link>{tr(' y ')}
+            <Link href={hrefArtista('Elle Fanning')} className="text-pink-300 hover:text-pink-200 underline underline-offset-2 decoration-pink-400/40">Elle Fanning</Link>{tr(', dos de las actrices favoritas del proyecto.')}{' '}
+            <Link href="/realeza/casa-fanning" className="text-pink-300 hover:text-pink-200 underline underline-offset-2 decoration-pink-400/40 whitespace-nowrap">{tr('Conoce la Casa Fanning')}</Link>
           </span>
         </p>
 
         <nav className="flex flex-wrap gap-3 mt-8">
           <Link href="/timeline" className={`${BOTON} bg-blue-600/20 hover:bg-blue-600/40 text-blue-300 border-blue-500/30`}>
-            <Calendar size={16} /> Línea de Tiempo
+            <Calendar size={16} />{tr(' Línea de Tiempo')}
           </Link>
           <Link href="/realeza" className={`${BOTON} bg-amber-500/15 hover:bg-amber-500/30 text-amber-300 border-amber-400/30`}>
-            <Crown size={16} /> La Realeza
+            <Crown size={16} />{tr(' La Realeza')}
           </Link>
           <Link href="/reglas" className={`${BOTON} bg-purple-600/20 hover:bg-purple-600/40 text-purple-300 border-purple-500/30`}>
-            <BookOpen size={16} /> Constitución del Proyecto Fanning
+            <BookOpen size={16} />{tr(' Constitución del Proyecto Fanning')}
           </Link>
           <Link href="/diccionario" className={`${BOTON} bg-emerald-600/20 hover:bg-emerald-600/40 text-emerald-300 border-emerald-500/30`}>
-            <BookA size={16} /> Diccionario
+            <BookA size={16} />{tr(' Diccionario')}
           </Link>
           <Link href="/ritmo" className={`${BOTON} bg-cyan-600/20 hover:bg-cyan-600/40 text-cyan-300 border-cyan-500/30`}>
-            <Gauge size={16} /> Ritmo del Inglés
+            <Gauge size={16} />{tr(' Ritmo del Inglés')}
           </Link>
           <Link href="/generos" className={`${BOTON} bg-violet-600/20 hover:bg-violet-600/40 text-violet-300 border-violet-500/30`}>
-            <Clapperboard size={16} /> Géneros y Épocas
+            <Clapperboard size={16} />{tr(' Géneros y Épocas')}
           </Link>
           <Link href="/album" className={`${BOTON} bg-emerald-500/15 hover:bg-emerald-500/30 text-emerald-200 border-emerald-300/30`}>
-            <Album size={16} /> Álbum Fanning
+            <Album size={16} />{tr(' Álbum Fanning')}
           </Link>
           <Link href="/calendario" className={`${BOTON} bg-pink-600/20 hover:bg-pink-600/40 text-pink-300 border-pink-500/30`}>
-            <CalendarHeart size={16} /> Calendario Real
+            <CalendarHeart size={16} />{tr(' Calendario Real')}
           </Link>
-          <button onClick={onBuscar} title="Buscar (Ctrl + K)" className={`${BOTON} bg-white/5 hover:bg-white/10 text-gray-200 border-white/10`}>
-            <Search size={16} /> Buscar
+          <button onClick={onBuscar} title={tr("Buscar (Ctrl + K)")} className={`${BOTON} bg-white/5 hover:bg-white/10 text-gray-200 border-white/10`}>
+            <Search size={16} />{tr(' Buscar')}
             <kbd className="hidden md:inline text-[10px] text-gray-400 border border-white/15 rounded px-1.5 py-0.5 font-mono">Ctrl K</kbd>
           </button>
         </nav>

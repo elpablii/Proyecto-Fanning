@@ -1,3 +1,4 @@
+import { hoyEn } from '@/lib/zona';
 import { notFound } from 'next/navigation';
 import CasaFanningClient, { type Hermana, type ProximoJuntas } from '@/components/realeza/CasaFanningClient';
 import { getArtista, getProximamente, getTandasPorTitulo, getTodos } from '@/lib/data';
@@ -38,5 +39,5 @@ export default function CasaFanningPage() {
   // Títulos que ya están en el proyecto con las dos.
   const yaJuntas = todos.filter(m => HERMANAS.every(h => m.realeza?.[h])).map(({ title, type, posterUrl }) => ({ title, type, posterUrl }));
 
-  return <CasaFanningClient hermanas={[datos[0], datos[1]]} juntas={juntas} yaJuntas={yaJuntas} hoy={new Date().toLocaleDateString('sv')} />;
+  return <CasaFanningClient hermanas={[datos[0], datos[1]]} juntas={juntas} yaJuntas={yaJuntas} hoy={hoyEn()} />;
 }

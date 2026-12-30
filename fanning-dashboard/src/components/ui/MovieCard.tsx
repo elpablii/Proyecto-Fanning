@@ -1,3 +1,4 @@
+import { tr } from '@/lib/idioma';
 import React, { ViewTransition } from 'react';
 import { miles, porcentaje } from '@/lib/formato';
 import { comprension } from '@/lib/stats';
@@ -39,7 +40,7 @@ function InsigniaRealeza({ realeza }: { realeza: ArtistaEnCarta[] }) {
                 className={`flex items-center gap-1 px-1.5 py-1 rounded-md border shadow-sm hover:brightness-125 transition ${color}`}>
                 <Icono size={14} className="latido-real" fill={platonico ? 'currentColor' : 'none'} aria-hidden />
                 {realeza.length > 1 && <span className="text-[10px] font-bold">{realeza.length}</span>}
-                <span className="sr-only">Con {nombres}. Ver la página de {realeza[0].nombre}</span>
+                <span className="sr-only">{tr('Con ')}{nombres}{tr('. Ver la página de ')}{realeza[0].nombre}</span>
             </Link>
             <span className="flex -space-x-2 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 group-focus-within:opacity-100 group-focus-within:translate-x-0 transition-all duration-300">
                 {realeza.slice(0, 4).map(a => (
@@ -104,7 +105,7 @@ export default function MovieCard({ title, count, dialogues, href, posterUrl, le
             ) : (
                 <div className="h-full bg-gray-800 flex flex-col items-center justify-center p-4 text-center">
                     <Film size={32} className="text-gray-600 mb-2" />
-                    <span className="absolute text-gray-500 text-xs opacity-50 uppercase font-bold tracking-widest rotate-[-45deg]">POSTER</span>
+                    <span className="absolute text-gray-500 text-xs opacity-50 uppercase font-bold tracking-widest rotate-[-45deg]">{tr('POSTER')}</span>
                 </div>
             )}
 
@@ -133,17 +134,17 @@ export default function MovieCard({ title, count, dialogues, href, posterUrl, le
                 <h4 className="text-sm font-bold text-white leading-tight drop-shadow-md mb-2">{title}</h4>
                 <div className="flex flex-col gap-1 text-[11px] text-gray-300">
                     <div className="flex justify-between items-center">
-                        <span className="text-pink-400">Palabras:</span>
+                        <span className="text-pink-400">{tr('Palabras:')}</span>
                         <span className="font-medium">{miles(count)}</span>
                     </div>
                     {validDialogues > 0 && (
                         <>
                             <div className="flex justify-between items-center">
-                                <span className="text-emerald-400">Diálogos:</span>
+                                <span className="text-emerald-400">{tr('Diálogos:')}</span>
                                 <span className="font-medium">{miles(validDialogues)}</span>
                             </div>
                             <div className="flex justify-between items-center border-t border-gray-700/50 mt-1 pt-1">
-                                <span className="text-cyan-400">Comprensión:</span>
+                                <span className="text-cyan-400">{tr('Comprensión:')}</span>
                                 <span className="font-bold text-white">{porcentaje(pct)}</span>
                             </div>
                         </>

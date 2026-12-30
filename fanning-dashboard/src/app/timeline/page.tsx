@@ -1,3 +1,4 @@
+import { hoyEn } from '@/lib/zona';
 import TimelineClient, { type RealezaPorTitulo } from '@/components/TimelineClient';
 import { getLineaDeTiempo, getRealezaDeTitulo, getTodos } from '@/lib/data';
 
@@ -9,7 +10,7 @@ export const metadata = {
 export default function TimelinePage() {
   const { ciclos, tandas } = getLineaDeTiempo();
   // Fecha del build: las tandas posteriores se muestran como "Programada".
-  const hoy = new Date().toISOString().slice(0, 10);
+  const hoy = hoyEn();
   // Quién de la Realeza está en cada título ("movie:Barbie"), para marcar las Tandas Reales.
   const realeza: RealezaPorTitulo = {};
   for (const m of getTodos()) {

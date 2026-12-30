@@ -407,7 +407,38 @@ def leer_foto(texto):
     return t
 
 
-def cambiar_artista(nombre, tipo=None, rango=None, tmdb_id=None, nacimiento=None, foto=None):
+def leer_paises(texto):
+    """'us, GB' -> ['US', 'GB'] (códigos de dos letras, como en las direcciones de internet: CL, US, GB)."""
+    codigos = [c.upper() for c in re.split(r'[\s,]+', texto.strip()) if c]
+    malos = [c for c in codigos if not re.fullmatch(r'[A-Z]{2}', c)]
+    if malos or not codigos:
+        raise ErrorFanning(f'País no válido: {", ".join(malos) or "(ninguno)"}. Usa códigos de dos letras: CL, US, GB, MX…')
+    return list(dict.fromkeys(codigos))
+
+
+def cambiar_origen(a, lugar=None, pais=None, nacionalidades=None, nombre_completo=None):
+    """De dónde es: "origen" de un artista (ver origen_realeza.py). El lugar puede ser "Londres | London"."""
+    origen = dict(a.get('origen') or {})
+    if lugar:
+        es, _, en = (p.strip() for p in lugar.partition('|'))
+        origen['lugar'] = es
+        origen.pop('lugar_en', None)
+        if en and en != es:
+            origen['lugar_en'] = en
+    if pais:
+        codigos = leer_paises(pais)
+        if len(codigos) != 1:
+            raise ErrorFanning('--pais lleva un solo código; las demás van en --nacionalidades.')
+        origen['pais'] = codigos[0]
+    if nacionalidades:
+        origen['nacionalidades'] = leer_paises(nacionalidades)
+    if nombre_completo:
+        origen['nombre_completo'] = nombre_completo.strip()
+    orden = ['lugar', 'lugar_en', 'pais', 'nacionalidades', 'nombre_completo']
+    a['origen'] = {k: origen[k] for k in orden if k in origen}
+
+
+def cambiar_artista(nombre, tipo=None, rango=None, tmdb_id=None, nacimiento=None, foto=None, **origen):
     realeza = F.cargar_realeza()
     a = artista(realeza, nombre)
     nacimiento = leer_nacimiento(nacimiento) if nacimiento else None
@@ -420,7 +451,7 @@ def cambiar_artista(nombre, tipo=None, rango=None, tmdb_id=None, nacimiento=None
         a['rango'] = rango
     if tmdb_id:
         if a.get('tmdb') != int(tmdb_id):
-            for campo in ('foto', 'nacimiento', 'fallecimiento'):
+            for campo in ('foto', 'nacimiento', 'fallecimiento', 'origen'):
                 a.pop(campo, None)  # eran de la persona equivocada
         a['tmdb'] = int(tmdb_id)
     # Lo escrito a mano queda: TMDB solo completa la foto y el cumpleaños que faltan.
@@ -428,15 +459,18 @@ def cambiar_artista(nombre, tipo=None, rango=None, tmdb_id=None, nacimiento=None
         a['nacimiento'] = nacimiento
     if foto:
         a['foto'] = foto
+    if any(origen.values()):
+        cambiar_origen(a, **origen)
     # mismo orden de campos que el resto
-    orden = ['nombre', 'tipo', 'rango', 'tmdb', 'foto', 'nacimiento', 'fallecimiento', 'citas']
+    orden = ['nombre', 'tipo', 'rango', 'tmdb', 'foto', 'nacimiento', 'fallecimiento', 'origen', 'citas']
     i = realeza.index(a)
     realeza[i] = {k: a[k] for k in orden if k in a} | {k: v for k, v in a.items() if k not in orden}
     guardar_realeza(realeza)
     r = realeza[i]
     print(f'{r["nombre"]}: {r["tipo"]}' + (f', {r["rango"]}' if r.get('rango') else '') +
           (f', TMDB {r["tmdb"]}' if r.get('tmdb') else '') +
-          (f', nació el {r["nacimiento"]}' if nacimiento else '') + (f', foto {r["foto"]}' if foto else ''))
+          (f', nació el {r["nacimiento"]}' if nacimiento else '') + (f', foto {r["foto"]}' if foto else '') +
+          (f', origen {r["origen"]}' if any(origen.values()) else ''))
 
 
 def quitar_artista(nombre):
@@ -459,7 +493,7 @@ def quitar_artista(nombre):
     print(f'{a["nombre"]} ya no está en la Realeza.')
 
 
-def papel_manual(nombre, titulo, papeles, quitar=False):
+def papel_manual(nombre, titulo, papeles, quitar=False, personaje=None):
     """Lo que TMDB no sabe: "realeza_manual" de una ficha (por ejemplo, una canción suya en la película)."""
     a = artista(F.cargar_realeza(), nombre)
     lista, _, _ = F.cargar(estricto=False)
@@ -467,13 +501,18 @@ def papel_manual(nombre, titulo, papeles, quitar=False):
     manual = ficha.setdefault('realeza_manual', {})
     if quitar:
         manual.pop(a['nombre'], None)
+        (ficha.get('personajes_manual') or {}).pop(a['nombre'], None)
     else:
         malos = [p for p in papeles if p not in F.PAPELES]
         if malos or not papeles:
             raise ErrorFanning(f'Papel no válido: {", ".join(malos) or "(ninguno)"}. Usa: {", ".join(F.PAPELES)}.')
         manual[a['nombre']] = sorted(set(manual.get(a['nombre'], [])) | set(papeles), key=F.PAPELES.index)
+        if personaje:
+            ficha.setdefault('personajes_manual', {})[a['nombre']] = [p.strip() for p in personaje.split(' / ')]
     if not manual:
         del ficha['realeza_manual']
+    if not ficha.get('personajes_manual'):
+        ficha.pop('personajes_manual', None)
     F.guardar(ficha)
     actual = F.papeles_realeza(ficha).get(a['nombre'])
     print(f'{ficha["titulo"]}: {a["nombre"]} ' + (f'({", ".join(actual)})' if actual else 'ya no figura'))

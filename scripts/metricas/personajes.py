@@ -35,6 +35,15 @@ def limpiar(personaje):
     return nombres
 
 
+def agregar_manuales(nombre, lista, papeles):
+    """Lo que TMDB no tiene: "personajes_manual" de cada ficha manda sobre el nombre que trae TMDB."""
+    for f in lista:
+        manuales = (f.get('personajes_manual') or {}).get(nombre)
+        if manuales:
+            papel_ficha = F.papeles_realeza(f)[nombre][0]
+            papeles[f['titulo']] = {'titulo': f['titulo'], 'personajes': list(manuales), 'papel': papel_ficha}
+
+
 def main():
     lista, _, _ = F.cargar()
     por_id = titulos_por_id(lista)
@@ -57,6 +66,7 @@ def main():
             # Si en un crédito actúa y en otro solo aparece (un episodio de archivo), manda actuar.
             if F.PAPELES.index(p) < F.PAPELES.index(item['papel']):
                 item['papel'] = p
+        agregar_manuales(a['nombre'], lista, papeles)
         if papeles:
             salida[a['nombre']] = sorted(papeles.values(), key=lambda x: x['titulo'])
             print(f'{a["nombre"]}: ' + '; '.join(

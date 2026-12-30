@@ -1,3 +1,4 @@
+import { idiomaActual, tr } from '@/lib/idioma';
 // El clima de donde está quien mira la página (ver ClimaActual.tsx). Dos servicios gratuitos y sin clave:
 // Open-Meteo (el clima) y BigDataCloud (el nombre de la ciudad y el país).
 
@@ -78,7 +79,7 @@ const horaDe = (iso: string) => iso.slice(11, 16);
 export async function pedirClima(): Promise<Clima> {
   const p = await posicion();
   // Sin coordenadas, BigDataCloud ubica por la conexión a internet (aproximado).
-  const lugarPedido = pedir<RespuestaLugar>('https://api.bigdatacloud.net/data/reverse-geocode-client?localityLanguage=es'
+  const lugarPedido = pedir<RespuestaLugar>('https://api.bigdatacloud.net/data/reverse-geocode-client?localityLanguage=' + idiomaActual()
     + (p ? `&latitude=${p.lat}&longitude=${p.lon}` : ''));
   // Con coordenadas, si falla el nombre del lugar igual se muestra el clima.
   const lugarSeguro: Promise<RespuestaLugar | null> = p ? lugarPedido.catch(() => null) : lugarPedido;
@@ -94,7 +95,7 @@ export async function pedirClima(): Promise<Clima> {
       + `&current=${ACTUAL}&daily=${DIARIO}&timezone=auto&forecast_days=1`),
   ]);
   return {
-    ciudad: lugar?.city || lugar?.locality || 'Tu ubicación',
+    ciudad: lugar?.city || lugar?.locality || tr('Tu ubicación'),
     region: lugar?.principalSubdivision ?? '',
     pais: lugar?.countryName ?? '',
     aproximada: !p,
@@ -122,23 +123,23 @@ export async function pedirClima(): Promise<Clima> {
 
 // Códigos WMO que usa Open-Meteo.
 export function descripcionClima(codigo: number): string {
-  if (codigo === 0) return 'Despejado';
-  if (codigo === 1) return 'Mayormente despejado';
-  if (codigo === 2) return 'Parcialmente nublado';
-  if (codigo === 3) return 'Nublado';
-  if (codigo <= 48) return 'Niebla';
-  if (codigo <= 57) return 'Llovizna';
-  if (codigo <= 67) return 'Lluvia';
-  if (codigo <= 77) return 'Nieve';
-  if (codigo <= 82) return 'Chubascos';
-  if (codigo <= 86) return 'Chubascos de nieve';
-  return 'Tormenta eléctrica';
+  if (codigo === 0) return tr('Despejado');
+  if (codigo === 1) return tr('Mayormente despejado');
+  if (codigo === 2) return tr('Parcialmente nublado');
+  if (codigo === 3) return tr('Nublado');
+  if (codigo <= 48) return tr('Niebla');
+  if (codigo <= 57) return tr('Llovizna');
+  if (codigo <= 67) return tr('Lluvia');
+  if (codigo <= 77) return tr('Nieve');
+  if (codigo <= 82) return tr('Chubascos');
+  if (codigo <= 86) return tr('Chubascos de nieve');
+  return tr('Tormenta eléctrica');
 }
 
 const RUMBOS = ['N', 'NE', 'E', 'SE', 'S', 'SO', 'O', 'NO'];
-export const rumbo = (grados: number) => RUMBOS[Math.round(grados / 45) % 8];
+export const rumbo = (grados: number) => tr(RUMBOS[Math.round(grados / 45) % 8]);
 
 export function nivelUv(uv: number): string {
   const n = Math.round(uv);
-  return n <= 2 ? 'bajo' : n <= 5 ? 'moderado' : n <= 7 ? 'alto' : n <= 10 ? 'muy alto' : 'extremo';
+  return n <= 2 ? tr('bajo') : n <= 5 ? tr('moderado') : n <= 7 ? tr('alto') : n <= 10 ? tr('muy alto') : tr('extremo');
 }

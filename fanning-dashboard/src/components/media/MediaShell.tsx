@@ -1,5 +1,6 @@
 'use client';
 
+import { tr } from '@/lib/idioma';
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
@@ -42,18 +43,18 @@ export default function MediaShell({ backdropUrl, rating, tipo, color, children 
             <div className="w-20 h-20 bg-red-500/10 text-red-500 flex items-center justify-center rounded-full mx-auto mb-6 border border-red-500/20">
               <span className="text-3xl font-black">+18</span>
             </div>
-            <h3 className="text-2xl font-bold text-white mb-4">Contenido Explícito</h3>
+            <h3 className="text-2xl font-bold text-white mb-4">{tr('Contenido Explícito')}</h3>
             <p className="text-gray-400 text-base mb-8">
-              Esta {tipo} ha sido clasificada para mayores de 18 años. El vocabulario y los diálogos pueden contener lenguaje soez, referencias sexuales o violencia extrema.
+              {tr('Esta ')}{tr(tipo)}{tr(' ha sido clasificada para mayores de 18 años. El vocabulario y los diálogos pueden contener lenguaje soez, referencias sexuales o violencia extrema.')}
             </p>
             <button
               onClick={() => setAceptado(true)}
               className="bg-red-600 hover:bg-red-500 text-white font-bold py-4 px-6 rounded-2xl w-full transition-all shadow-lg hover:shadow-red-500/50 mb-4"
             >
-              Soy mayor de edad, continuar
+              {tr('Soy mayor de edad, continuar')}
             </button>
             <button onClick={() => router.back()} className="text-gray-500 hover:text-gray-300 font-medium transition-colors">
-              Volver atrás
+              {tr('Volver atrás')}
             </button>
           </div>
         </div>
@@ -64,7 +65,7 @@ export default function MediaShell({ backdropUrl, rating, tipo, color, children 
           onClick={volver}
           className="flex items-center gap-2 text-gray-300 hover:text-white bg-white/10 hover:bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm border border-white/10 transition-all mb-6 md:mb-8 text-sm sm:text-base w-fit"
         >
-          <ArrowLeft size={18} /> Volver al Dashboard
+          <ArrowLeft size={18} />{tr(' Volver al Dashboard')}
         </button>
         {children}
       </div>

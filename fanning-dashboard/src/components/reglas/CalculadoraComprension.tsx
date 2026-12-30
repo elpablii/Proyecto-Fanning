@@ -1,5 +1,6 @@
 "use client";
 
+import { tr } from '@/lib/idioma';
 import { useState } from 'react';
 import { porcentaje } from '@/lib/formato';
 
@@ -21,28 +22,28 @@ export default function CalculadoraComprension({ lineasIniciales, palabrasInicia
 
   return (
     <div className="bg-black/40 border border-emerald-500/20 rounded-2xl p-5 space-y-4">
-      <p className="text-sm font-semibold text-emerald-300">Pruébalo</p>
+      <p className="text-sm font-semibold text-emerald-300">{tr('Pruébalo')}</p>
       <div className="grid grid-cols-2 gap-3">
         <label className="text-xs text-gray-400 space-y-1">
-          <span>Líneas totales</span>
+          <span>{tr('Líneas totales')}</span>
           <input type="number" min={1} inputMode="numeric" value={lineas} onChange={e => setLineas(e.target.value)} className={campo} />
         </label>
         <label className="text-xs text-gray-400 space-y-1">
-          <span>Palabras y frases no entendidas</span>
+          <span>{tr('Palabras y frases no entendidas')}</span>
           <input type="number" min={0} inputMode="numeric" value={palabras} onChange={e => setPalabras(e.target.value)} className={campo} />
         </label>
       </div>
       {exacto === null ? (
-        <p className="text-sm text-orange-300">Las líneas deben ser más que cero y no menos que las palabras.</p>
+        <p className="text-sm text-orange-300">{tr('Las líneas deben ser más que cero y no menos que las palabras.')}</p>
       ) : (
         <div className="flex flex-wrap items-end gap-x-6 gap-y-2">
           <div>
-            <p className="text-[11px] uppercase tracking-wider text-gray-500">Comprensión</p>
+            <p className="text-[11px] uppercase tracking-wider text-gray-500">{tr('Comprensión')}</p>
             <p className="text-3xl font-bold text-emerald-300">{porcentaje(redondea ? 100 : exacto)}</p>
           </div>
           {redondea && (
             <p className="text-xs text-amber-300 pb-1">
-              El valor exacto es {porcentaje(exacto, 3)}: por el Redondeo Estratégico se registra 100%.
+              {tr('El valor exacto es ')}{porcentaje(exacto, 3)}{tr(': por el Redondeo Estratégico se registra 100%.')}
             </p>
           )}
         </div>

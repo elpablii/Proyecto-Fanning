@@ -1,5 +1,6 @@
 "use client";
 
+import { tr, trp } from '@/lib/idioma';
 import { useSyncExternalStore } from 'react';
 import { Monitor, Moon, Sun } from 'lucide-react';
 import { CLAVE_TEMA as CLAVE, type Tema } from '@/lib/tema';
@@ -9,7 +10,7 @@ import { CLAVE_TEMA as CLAVE, type Tema } from '@/lib/tema';
 // de pintar la página para que no parpadee.
 
 const ORDEN: Tema[] = ['oscuro', 'claro', 'sistema'];
-const TEXTO: Record<Tema, string> = { oscuro: 'Modo oscuro', claro: 'Modo claro', sistema: 'Como el sistema' };
+const TEXTO: Record<Tema, string> = { get oscuro() { return tr('Modo oscuro'); }, get claro() { return tr('Modo claro'); }, get sistema() { return tr('Como el sistema'); } };
 const ICONO = { oscuro: Moon, claro: Sun, sistema: Monitor };
 
 function leer(): Tema {
@@ -48,9 +49,9 @@ export default function TemaSelector() {
   };
 
   return (
-    <button onClick={cambiar} title={`${TEXTO[tema]} · cambiar a: ${TEXTO[siguiente].toLowerCase()}`}
-      aria-label={`${TEXTO[tema]}. Cambiar a ${TEXTO[siguiente].toLowerCase()}`}
-      className="fixed bottom-4 right-4 z-40 flex items-center gap-2 rounded-full border border-white/15 bg-gray-900/95 px-3 py-2 text-sm text-gray-200 shadow-lg hover:bg-gray-800 transition print:hidden">
+    <button onClick={cambiar} title={trp`${TEXTO[tema]} · cambiar a: ${TEXTO[siguiente].toLowerCase()}`}
+      aria-label={trp`${TEXTO[tema]}. Cambiar a ${TEXTO[siguiente].toLowerCase()}`}
+      className="flex items-center gap-2 rounded-full border border-white/15 bg-gray-900/95 px-3 py-2 text-sm text-gray-200 shadow-lg hover:bg-gray-800 transition">
       <Icono size={16} aria-hidden />
       <span className="hidden sm:inline">{TEXTO[tema]}</span>
     </button>

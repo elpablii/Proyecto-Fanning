@@ -2,7 +2,7 @@
 // `python fanning.py actualizar`; acá solo se lee.
 import fs from 'fs';
 import path from 'path';
-import { ManifestData, ManifestYear, MovieStats, PortadaData } from '@/types/manifest';
+import { ManifestData, ManifestYear, MovieStats, PortadaCompacta, TituloResumen } from '@/types/manifest';
 import { ExtraData, VocabItem } from '@/types/media';
 import { ordenGrupo, slugArtista, type Artista, type ArtistaEnTitulo, type Proximo } from '@/lib/realeza';
 
@@ -20,22 +20,32 @@ export function getManifest(): ManifestData | null {
 }
 
 // El manifest recortado a lo que muestra la portada (ver TituloResumen).
-export function getPortada(): PortadaData {
+export function getPortada(): PortadaCompacta {
   const manifest = getManifest() ?? {};
+  const all = manifest.all;
   const colores = getColores();
-  const portada: PortadaData = {};
+  const lista: TituloResumen[] = (all?.movieList ?? []).map(m => ({
+    title: m.title, count: m.count, type: m.type, dialogues: m.dialogues,
+    posterUrl: m.posterUrl, level: m.level, rating: m.rating, realeza: m.realeza, color: colores[m.title] ?? null,
+    aliases: m.aliases, years: m.years,
+  }));
+  const clave = (m: Pick<MovieStats, 'title' | 'type'>) => `${m.type ?? 'movie'}:${m.title}`;
+  const indice = new Map(lista.map((m, i) => [clave(m), i]));
+  const ciclos: PortadaCompacta['ciclos'] = {};
   for (const [anio, datos] of Object.entries(manifest)) {
-    if (anio === 'yearlyData' || !datos || Array.isArray(datos)) continue;
-    portada[anio] = {
-      ...datos,
-      movieList: datos.movieList.map(m => ({
-        title: m.title, count: m.count, type: m.type, dialogues: m.dialogues,
-        posterUrl: m.posterUrl, level: m.level, rating: m.rating, realeza: m.realeza, color: colores[m.title] ?? null,
-        ...(anio === 'all' && { aliases: m.aliases, years: m.years }),
-      })),
+    if (anio === 'all' || anio === 'yearlyData' || !datos || Array.isArray(datos)) continue;
+    const { movieList, ...cifras } = datos;
+    ciclos[anio] = {
+      ...cifras,
+      titulos: movieList.map(m => {
+        const i = indice.get(clave(m));
+        if (i === undefined) throw new Error(`${m.title} está en el ciclo ${anio} pero no en el histórico`);
+        return [i, m.count, m.dialogues ?? null];
+      }),
     };
   }
-  return portada;
+  const vacio: ManifestYear = { totalWords: 0, totalDialogues: 0, uniqueMovies: 0, topWord: { word: 'N/A', count: 0, translation: '' }, topList: [], movieList: [] };
+  return { all: { ...(all ?? vacio), movieList: lista }, ciclos };
 }
 
 // El color de cada título, sacado de su póster (python fanning.py colores). null si el póster es casi gris.

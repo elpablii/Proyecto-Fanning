@@ -1,5 +1,6 @@
 "use client";
 
+import { tr, trp } from '@/lib/idioma';
 import { Fragment, ViewTransition } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, CalendarClock, Film, Heart, Sparkles, Tv } from 'lucide-react';
@@ -89,10 +90,10 @@ function Rama({ t, lado, quien }: { t: TituloHermana; lado: 0 | 1; quien: Artist
         <span className={`md:hidden block text-[10px] uppercase tracking-wider font-bold ${TONO[lado].texto}`}>{nombreCorto(quien)}</span>
         <span className="block font-bold text-gray-100 group-hover:text-white leading-tight">{t.title}</span>
         <span className="block text-xs text-gray-400 mt-0.5">
-          {t.tandas.length ? `${t.tandas.length > 1 ? `Tandas ${t.tandas[0]}–${t.tandas[t.tandas.length - 1]}` : `${t.tandas[0]}° Tanda`} · ${fechaCorta(t.fecha!)}` : 'Aún sin tanda'}
+          {t.tandas.length ? `${t.tandas.length > 1 ? trp`Tandas ${t.tandas[0]}–${t.tandas[t.tandas.length - 1]}` : trp`${t.tandas[0]}° Tanda`} · ${fechaCorta(t.fecha!)}` : tr('Aún sin tanda')}
         </span>
         <span className={`block text-[11px] font-semibold mt-0.5 ${TONO[lado].texto}`}>
-          {t.papeles.map(p => PAPELES[p]).join(' · ')} · {miles(t.count)} palabras
+          {t.papeles.map(p => PAPELES[p]).join(' · ')} · {miles(t.count)}{tr(' palabras')}
         </span>
       </span>
     </Link>
@@ -119,29 +120,28 @@ export default function CasaFanningClient({ hermanas, juntas, yaJuntas, hoy }: {
   const primera = hermanas.map(h => h.stats.titulos.find(t => t.tandas.length)?.tandas[0] ?? null);
 
   return (
-    <div className="min-h-screen text-gray-100 font-sans overflow-x-hidden">
+    <div className="min-h-screen text-gray-100 font-real overflow-x-hidden">
       <FondoAnimado paleta="fanning" fuerza={20} />
       <Particulas />
 
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 md:px-8 py-6 md:py-10">
         <nav className="flex flex-wrap items-center justify-between gap-3 mb-8 text-sm font-medium">
           <Link transitionTypes={['atras']} href="/realeza" className="inline-flex items-center text-gray-400 hover:text-white transition">
-            <ArrowLeft size={16} className="mr-2" /> Volver al Salón del Trono
+            <ArrowLeft size={16} className="mr-2" />{tr(' Volver al Salón del Trono')}
           </Link>
-          <Link href="/" className="text-gray-500 hover:text-white transition">Inicio</Link>
+          <Link href="/" className="text-gray-500 hover:text-white transition">{tr('Inicio')}</Link>
         </nav>
 
         {/* ---------- Portada ---------- */}
         <header className="text-center mb-14 animate-fade-in">
           <p className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-black/30 px-3 py-1 text-xs uppercase tracking-[0.25em] font-semibold text-pink-300">
-            <Heart size={14} fill="currentColor" aria-hidden /> Amores Platónicos
+            <Heart size={14} fill="currentColor" aria-hidden />{tr(' Amores Platónicos')}
           </p>
           <h1 className="mt-4 font-real text-5xl md:text-7xl font-bold bg-linear-to-r from-pink-200 via-rose-300 to-violet-300 bg-clip-text text-transparent brillo-titulo pb-1">
-            La Casa Fanning
+            {tr('La Casa Fanning')}
           </h1>
           <p className="text-gray-300 mt-4 max-w-2xl mx-auto md:text-lg">
-            El proyecto lleva su apellido. Dakota y Elle, hermanas, actrices y dos de los cinco Amores Platónicos:
-            aquí está su paso por el Proyecto Fanning, rama por rama.
+            {tr('El proyecto lleva su apellido. Dakota y Elle, hermanas, actrices y dos de los cinco Amores Platónicos: aquí está su paso por el Proyecto Fanning, rama por rama.')}
           </p>
 
           <div className="mt-12 flex items-start justify-center gap-4 sm:gap-10">
@@ -156,7 +156,7 @@ export default function CasaFanningClient({ hermanas, juntas, yaJuntas, hoy }: {
             </div>
           </div>
           {diferencia !== null && diferencia > 0 && (
-            <p className="text-sm text-gray-400 mt-6">Dakota es la mayor: le lleva {diferencia} años a Elle.</p>
+            <p className="text-sm text-gray-400 mt-6">{tr('Dakota es la mayor: le lleva ')}{diferencia}{tr(' años a Elle.')}</p>
           )}
         </header>
 
@@ -174,23 +174,23 @@ export default function CasaFanningClient({ hermanas, juntas, yaJuntas, hoy }: {
 
         {/* ---------- Cara a cara ---------- */}
         <section aria-labelledby="cara-a-cara" className="mb-16 rounded-3xl border border-white/10 bg-gray-950/50 p-5 sm:p-8">
-          <h2 id="cara-a-cara" className="text-2xl md:text-3xl font-extrabold text-center mb-2">Hermana a hermana</h2>
+          <h2 id="cara-a-cara" className="text-2xl md:text-3xl font-extrabold text-center mb-2">{tr('Hermana a hermana')}</h2>
           <div className="flex justify-between text-sm font-bold mb-6">
             <span className={`flex items-center gap-2 ${TONO[0].texto}`}><span className={`w-3 h-3 rounded-full ${TONO[0].fondo}`} /> Dakota</span>
             <span className={`flex items-center gap-2 ${TONO[1].texto}`}>Elle <span className={`w-3 h-3 rounded-full ${TONO[1].fondo}`} /></span>
           </div>
           <ul className="space-y-5">
-            <Duelo etiqueta="Títulos" valores={[s[0].titulos.length, s[1].titulos.length]} texto={[miles(s[0].titulos.length), miles(s[1].titulos.length)]} />
-            <Duelo etiqueta="Palabras aprendidas" valores={[s[0].palabras, s[1].palabras]} texto={[miles(s[0].palabras), miles(s[1].palabras)]} />
-            <Duelo etiqueta="Líneas de diálogo" valores={[s[0].lineas, s[1].lineas]} texto={[miles(s[0].lineas), miles(s[1].lineas)]} />
-            <Duelo etiqueta="En pantalla" valores={[s[0].minutos, s[1].minutos]} texto={[duracion(s[0].minutos), duracion(s[1].minutos)]} />
-            <Duelo etiqueta="Próximamente" valores={[dakota.proximos, elle.proximos]} texto={[miles(dakota.proximos), miles(elle.proximos)]} />
+            <Duelo etiqueta={tr("Títulos")} valores={[s[0].titulos.length, s[1].titulos.length]} texto={[miles(s[0].titulos.length), miles(s[1].titulos.length)]} />
+            <Duelo etiqueta={tr("Palabras aprendidas")} valores={[s[0].palabras, s[1].palabras]} texto={[miles(s[0].palabras), miles(s[1].palabras)]} />
+            <Duelo etiqueta={tr("Líneas de diálogo")} valores={[s[0].lineas, s[1].lineas]} texto={[miles(s[0].lineas), miles(s[1].lineas)]} />
+            <Duelo etiqueta={tr("En pantalla")} valores={[s[0].minutos, s[1].minutos]} texto={[duracion(s[0].minutos), duracion(s[1].minutos)]} />
+            <Duelo etiqueta={tr("Próximamente")} valores={[dakota.proximos, elle.proximos]} texto={[miles(dakota.proximos), miles(elle.proximos)]} />
           </ul>
           <dl className="grid grid-cols-3 gap-3 mt-8 text-center">
             {[
-              ['Nivel MCER', s[0].nivel ?? '—', s[1].nivel ?? '—'],
-              ['Comprensión', porcentaje(s[0].comprension, 1), porcentaje(s[1].comprension, 1)],
-              ['Desde la', primera[0] ? `${primera[0]}° Tanda` : '—', primera[1] ? `${primera[1]}° Tanda` : '—'],
+              [tr('Nivel MCER'), s[0].nivel ?? '—', s[1].nivel ?? '—'],
+              [tr('Comprensión'), porcentaje(s[0].comprension, 1), porcentaje(s[1].comprension, 1)],
+              [tr('Desde la'), primera[0] ? trp`${primera[0]}° Tanda` : '—', primera[1] ? trp`${primera[1]}° Tanda` : '—'],
             ].map(([etiqueta, a, b]) => (
               <div key={etiqueta} className="rounded-2xl bg-white/[0.03] border border-white/10 p-2 sm:p-3">
                 <dt className="text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold text-gray-500">{etiqueta}</dt>
@@ -205,12 +205,12 @@ export default function CasaFanningClient({ hermanas, juntas, yaJuntas, hoy }: {
         {/* ---------- El árbol ---------- */}
         <section aria-labelledby="arbol" className="mb-16">
           <h2 id="arbol" className="text-2xl md:text-3xl font-extrabold text-center mb-2 flex items-center justify-center gap-2">
-            <Sparkles className="text-pink-300" aria-hidden /> El árbol Fanning
+            <Sparkles className="text-pink-300" aria-hidden />{tr(' El árbol Fanning')}
           </h2>
           <p className="text-gray-400 text-sm text-center mb-8 max-w-xl mx-auto">
-            El tronco es el tiempo del proyecto: cada rama es un título, en el orden en que entró.
-            <span className="hidden md:inline"> Dakota a la izquierda, Elle a la derecha.</span>
-            <span className="md:hidden"> Cada rama dice de cuál de las dos es.</span>
+            {tr('El tronco es el tiempo del proyecto: cada rama es un título, en el orden en que entró.')}
+            <span className="hidden md:inline">{tr(' Dakota a la izquierda, Elle a la derecha.')}</span>
+            <span className="md:hidden">{tr(' Cada rama dice de cuál de las dos es.')}</span>
           </p>
           <div className="hidden md:grid grid-cols-[1fr_3rem_1fr] mb-4 text-center font-real text-xl font-bold">
             <span className={TONO[0].texto}>Dakota</span><span /><span className={TONO[1].texto}>Elle</span>
@@ -218,8 +218,8 @@ export default function CasaFanningClient({ hermanas, juntas, yaJuntas, hoy }: {
           <ol className="relative space-y-3">
             <span aria-hidden className="absolute top-0 bottom-0 left-4 md:left-1/2 w-1 -translate-x-1/2 rounded-full bg-linear-to-b from-pink-400/60 via-rose-300/40 to-violet-400/60" />
             {ramas.map((r, i) => {
-              const anio = r.t.anio ?? 'Sin tanda';
-              const nuevoAnio = i === 0 || (ramas[i - 1].t.anio ?? 'Sin tanda') !== anio;
+              const anio = r.t.anio ?? tr('Sin tanda');
+              const nuevoAnio = i === 0 || (ramas[i - 1].t.anio ?? tr('Sin tanda')) !== anio;
               // En pantallas anchas, si la rama anterior era de la otra hermana, esta sube a media
               // altura: quedan escalonadas a los dos lados del tronco en vez de una por fila.
               const escalonada = !nuevoAnio && ramas[i - 1].lado !== r.lado;
@@ -249,14 +249,14 @@ export default function CasaFanningClient({ hermanas, juntas, yaJuntas, hoy }: {
         {/* ---------- Juntas ---------- */}
         <section aria-labelledby="juntas" className="mb-14 rounded-3xl border border-pink-400/20 bg-linear-to-br from-pink-500/10 via-transparent to-violet-500/10 p-5 sm:p-8 text-center">
           <h2 id="juntas" className="text-2xl md:text-3xl font-extrabold mb-2 flex items-center justify-center gap-2">
-            <CalendarClock className="text-pink-300" aria-hidden /> Juntas en pantalla
+            <CalendarClock className="text-pink-300" aria-hidden />{tr(' Juntas en pantalla')}
           </h2>
           {yaJuntas.length > 0 ? (
-            <p className="text-gray-300 mb-6">Ya comparten {yaJuntas.length === 1 ? 'un título' : `${yaJuntas.length} títulos`} en el proyecto:</p>
+            <p className="text-gray-300 mb-6">{tr('Ya comparten ')}{yaJuntas.length === 1 ? tr('un título') : trp`${yaJuntas.length} títulos`}{tr(' en el proyecto:')}</p>
           ) : (
             <p className="text-gray-300 mb-6 max-w-xl mx-auto">
-              En el proyecto todavía no comparten ningún título.
-              {juntas.length > 0 ? ' Pero eso va a cambiar: según la planificación, estas son las que vienen con las dos.' : ''}
+              {tr('En el proyecto todavía no comparten ningún título.')}
+              {juntas.length > 0 ? tr(' Pero eso va a cambiar: según la planificación, estas son las que vienen con las dos.') : ''}
             </p>
           )}
           <ul className="flex flex-wrap justify-center gap-5">
@@ -290,14 +290,14 @@ export default function CasaFanningClient({ hermanas, juntas, yaJuntas, hoy }: {
           </ul>
         </section>
 
-        <nav aria-label="Las páginas de cada hermana" className="flex flex-col sm:flex-row justify-between gap-3 pt-8 border-t border-white/10">
+        <nav aria-label={tr("Las páginas de cada hermana")} className="flex flex-col sm:flex-row justify-between gap-3 pt-8 border-t border-white/10">
           {hermanas.map((h, lado) => (
             <Link key={h.artista.nombre} href={hrefArtista(h.artista.nombre)}
               className={`flex items-center gap-3 rounded-2xl px-4 py-3 hover:bg-white/5 transition ${lado === 1 ? 'sm:flex-row-reverse sm:text-right' : ''}`}>
               {lado === 0 ? <ArrowLeft size={18} className="text-gray-500 shrink-0" /> : <ArrowRight size={18} className="text-gray-500 shrink-0" />}
               {h.artista.foto && <img src={tmdb(h.artista.foto, 'w92')} alt="" className={`w-11 h-11 rounded-full object-cover object-top border-2 ${TONO[lado].borde}`} />}
               <span>
-                <span className="block text-[11px] uppercase tracking-wider text-gray-500">Su página</span>
+                <span className="block text-[11px] uppercase tracking-wider text-gray-500">{tr('Su página')}</span>
                 <span className="block font-bold text-white">{h.artista.nombre}</span>
               </span>
             </Link>

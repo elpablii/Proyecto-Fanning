@@ -19,6 +19,7 @@ Una ficha por película o serie, con todo lo que se edita a mano:
   "realeza": {"Margot Robbie": ["actua", "produce"]},   # quién de contenido/realeza.json participa y cómo
                                                         # (ver PAPELES); lo escribe realeza_tmdb.py
   "realeza_manual": {"Eminem": ["musica"]},             # opcional: lo que TMDB no sabe (se agrega a mano)
+  "personajes_manual": {"Ashley Greene": ["Amanda Mason"]},  # opcional: el personaje, si TMDB no lo tiene
   "color": "#e0479e",                      # opcional: el color de la ficha; si no está, sale del póster (colores.py)
   "pdfs": {
     "vocabulario": ["Vocabularios/2024/…pdf"],
@@ -52,7 +53,7 @@ TANDAS = os.path.join(RAIZ, 'contenido', 'tandas.json')
 NIVELES = {'A1', 'A2', 'B1', 'B2', 'C1', 'C2'}
 CLASIFICACIONES = {'TE', 'TE+7', '+14', '+18'}
 ORDEN = ['titulo', 'tipo', 'nivel_fijo', 'clasificacion', 'duracion', 'tmdb', 'estreno', 'generos', 'analisis',
-         'sinopsis', 'poster', 'fondo', 'fotos', 'color', 'realeza', 'realeza_manual', 'pdfs', 'episodios']
+         'sinopsis', 'poster', 'fondo', 'fotos', 'color', 'realeza', 'realeza_manual', 'personajes_manual', 'pdfs', 'episodios']
 
 
 def slug(titulo):
@@ -218,6 +219,9 @@ def validar(ficha, archivo):
             for p in papeles if isinstance(papeles, list) else [papeles]:
                 if p not in PAPELES:
                     errores.append(f'{t}: el papel "{p}" de {n} no es válido (usa {", ".join(PAPELES)}).')
+    for n in ficha.get('personajes_manual') or {}:
+        if n not in papeles_realeza(ficha):
+            errores.append(f'{t}: "{n}" (en "personajes_manual") no figura en "realeza" ni en "realeza_manual".')
     if not ficha.get('clasificacion'):
         avisos.append(f'{t}: falta "clasificacion" (se mostrará TE).')
     elif ficha['clasificacion'] not in CLASIFICACIONES:

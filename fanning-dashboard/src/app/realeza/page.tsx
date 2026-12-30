@@ -1,3 +1,4 @@
+import { hoyEn } from '@/lib/zona';
 import SalonClient, { type ArtistaSalon } from '@/components/realeza/SalonClient';
 import type { FilaPodio } from '@/components/realeza/PodioReal';
 import { getProximamente, getRealeza, getTitulo, getTodos } from '@/lib/data';
@@ -33,7 +34,7 @@ export default function RealezaPage() {
     };
   });
   // Fecha local del build; en el navegador se cambia por la de ese día (ver SalonClient).
-  const hoy = new Date().toLocaleDateString('sv');
+  const hoy = hoyEn();
   return (
     <SalonClient artistas={artistas} podio={podio} hoy={hoy} titulosConRealeza={conRealeza.length}
       palabrasConRealeza={conRealeza.reduce((s, m) => s + m.count, 0)} />

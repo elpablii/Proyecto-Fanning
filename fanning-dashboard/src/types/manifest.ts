@@ -63,6 +63,13 @@ export interface PortadaAnio extends Omit<ManifestYear, 'movieList'> {
 // "all" y cada ciclo ("2025"…), ver getPortada() en lib/data.ts.
 export type PortadaData = Record<string, PortadaAnio>;
 
+// Lo que viaja al navegador: la lista completa va una sola vez, en el histórico. Cada ciclo dice qué
+// títulos de esa lista tiene y cuántas palabras y líneas suyas (lo único que cambia entre ciclos).
+export type PortadaCompacta = {
+  all: PortadaAnio;
+  ciclos: Record<string, Omit<ManifestYear, 'movieList'> & { titulos: [indice: number, palabras: number, lineas: number | null][] }>;
+};
+
 export interface ManifestData {
   yearlyData?: YearlyData[];
   all?: ManifestYear;
