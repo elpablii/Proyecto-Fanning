@@ -1,13 +1,11 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Globe } from 'lucide-react';
-import { cambiarIdioma, idiomaActual, tr, trp, type Idioma } from '@/lib/idioma';
-import { cambiarZona, suscribirZona, zonaActual, ZONA_BASE } from '@/lib/zona';
+import { cambiarIdioma, idiomaActual, tr, type Idioma } from '@/lib/idioma';
+import SelectorZona from '@/components/ui/SelectorZona';
 
 const IDIOMAS: [Idioma, string][] = [['es', 'Español'], ['en', 'English']];
-const USADAS = ['America/Buenos_Aires', 'America/Bogota', 'America/Mexico_City', 'America/New_York', 'America/Los_Angeles', 'Europe/Madrid', 'Europe/London', 'UTC'];
-const legible = (zona: string) => zona.replace(/_/g, ' ');
 
 // Botón de idioma y zona horaria, junto al del tema. Las dos elecciones quedan en el navegador.
 export default function Preferencias() {
@@ -15,7 +13,6 @@ export default function Preferencias() {
   const [fallo, setFallo] = useState(false);
   const caja = useRef<HTMLDivElement>(null);
   const boton = useRef<HTMLButtonElement>(null);
-  const zona = useSyncExternalStore(suscribirZona, zonaActual, () => ZONA_BASE);
   const idioma = idiomaActual();   // al cambiarlo, ProveedorIdioma vuelve a dibujar esto
 
   useEffect(() => {
@@ -26,13 +23,6 @@ export default function Preferencias() {
     document.addEventListener('keydown', tecla);
     return () => { document.removeEventListener('pointerdown', fuera); document.removeEventListener('keydown', tecla); };
   }, [abierto]);
-
-  // Solo al abrir: son más de 400 zonas.
-  const { propia, todas } = useMemo(() => abierto
-    ? { propia: Intl.DateTimeFormat().resolvedOptions().timeZone, todas: Intl.supportedValuesOf('timeZone') }
-    : { propia: ZONA_BASE, todas: [] as string[] }, [abierto]);
-  const primeras = [ZONA_BASE, propia, ...USADAS];
-  const resto = [...new Set([...todas, zona])].filter(z => !primeras.includes(z)).sort();
 
   const elegir = (i: Idioma) => {
     setFallo(false);
@@ -57,21 +47,7 @@ export default function Preferencias() {
             {fallo && <p role="alert" className="mt-1.5 text-xs text-rose-300">{tr('No se pudo cargar · Reintentar')}</p>}
             {idioma === 'en' && <p className="mt-1.5 text-xs text-gray-400">{tr('Las sinopsis, los análisis y las traducciones del vocabulario siguen en español.')}</p>}
           </fieldset>
-          <label className="block">
-            <span className="block text-xs font-semibold text-gray-400 mb-1.5">{tr('Zona horaria')}</span>
-            <select value={zona} onChange={e => cambiarZona(e.target.value)}
-              className="w-full rounded-lg border border-white/10 bg-gray-800 px-3 py-2 text-gray-100">
-              <optgroup label={tr('Más usadas')}>
-                <option value={ZONA_BASE}>{tr('Santiago de Chile')}</option>
-                {propia !== ZONA_BASE && <option value={propia}>{trp`La de este dispositivo (${legible(propia)})`}</option>}
-                {USADAS.filter(z => z !== propia).map(z => <option key={z} value={z}>{legible(z)}</option>)}
-              </optgroup>
-              <optgroup label={tr('Todas las zonas')}>
-                {resto.map(z => <option key={z} value={z}>{legible(z)}</option>)}
-              </optgroup>
-            </select>
-            <span className="block mt-1.5 text-xs text-gray-400">{tr('La fecha y la hora de la página usan esta zona.')}</span>
-          </label>
+          <SelectorZona />
         </div>
       )}
       <button ref={boton} type="button" onClick={() => setAbierto(a => !a)} aria-expanded={abierto} aria-haspopup="dialog"

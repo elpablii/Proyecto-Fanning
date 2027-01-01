@@ -11,6 +11,7 @@ import { comprension } from '@/lib/stats';
 import MovieCard, { type ArtistaEnCarta } from '@/components/ui/MovieCard';
 import EvolucionComprension, { type TandaResumen } from '@/components/charts/EvolucionComprension';
 import ReinaDelDia, { type CandidatoDelDia } from '@/components/realeza/ReinaDelDia';
+import FeriadoDeHoy from '@/components/portada/FeriadoDeHoy';
 import HeroPortada from '@/components/portada/HeroPortada';
 import PalabraDelDia from '@/components/portada/PalabraDelDia';
 import TarjetaMetrica, { TONOS, type PuntoSerie } from '@/components/portada/TarjetaMetrica';
@@ -185,6 +186,7 @@ export default function DashboardClient({ portada: compacta, tandas, artistas, d
         <SearchModal items={portada.all?.movieList ?? []} artistas={Object.values(artistas)} onClose={() => setShowSearch(false)} />
       )}
 
+      <FeriadoDeHoy />
       <ReinaDelDia candidatos={delDia} hoy={hoy} />
       <PalabraDelDia hoy={hoy} />
 

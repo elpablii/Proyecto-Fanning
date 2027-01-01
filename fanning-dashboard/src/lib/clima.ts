@@ -1,6 +1,6 @@
 import { idiomaActual, tr } from '@/lib/idioma';
-// El clima de donde está quien mira la página (ver ClimaActual.tsx). Dos servicios gratuitos y sin clave:
-// Open-Meteo (el clima) y BigDataCloud (el nombre de la ciudad y el país).
+// El clima de donde está quien mira la página o de la ciudad que busque (ver ClimaActual.tsx). Dos servicios gratuitos y sin clave:
+// Open-Meteo (el clima y el buscador de ciudades) y BigDataCloud (el nombre de la ciudad y el país).
 
 export interface Clima {
   ciudad: string;
@@ -26,6 +26,20 @@ export interface Clima {
   uv: number | null;
   amanecer: string;
   atardecer: string;
+}
+
+// Una ciudad encontrada con el buscador.
+export interface Ciudad {
+  id: number;
+  nombre: string;
+  region: string;
+  pais: string;
+  lat: string;
+  lon: string;
+}
+
+interface RespuestaCiudades {
+  results?: { id: number; name: string; latitude: number; longitude: number; admin1?: string; country?: string }[];
 }
 
 interface RespuestaLugar {
@@ -76,29 +90,45 @@ function posicion(): Promise<{ lat: string; lon: string } | null> {
 
 const horaDe = (iso: string) => iso.slice(11, 16);
 
-export async function pedirClima(): Promise<Clima> {
+export async function buscarCiudades(nombre: string): Promise<Ciudad[]> {
+  const { results = [] } = await pedir<RespuestaCiudades>('https://geocoding-api.open-meteo.com/v1/search?count=8&format=json'
+    + `&language=${idiomaActual()}&name=${encodeURIComponent(nombre)}`);
+  return results.map(r => ({
+    id: r.id, nombre: r.name, region: r.admin1 ?? '', pais: r.country ?? '', lat: r.latitude.toFixed(2), lon: r.longitude.toFixed(2),
+  }));
+}
+
+const pronostico = (lat: string, lon: string) => pedir<RespuestaClima>(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}`
+  + `&current=${ACTUAL}&daily=${DIARIO}&timezone=auto&forecast_days=1`);
+
+// El clima de una ciudad buscada o, sin ella, el de donde está el dispositivo.
+export async function pedirClima(ciudad?: Ciudad | null): Promise<Clima> {
+  if (ciudad) {
+    return armar(await pronostico(ciudad.lat, ciudad.lon), { ciudad: ciudad.nombre, region: ciudad.region, pais: ciudad.pais, aproximada: false });
+  }
   const p = await posicion();
   // Sin coordenadas, BigDataCloud ubica por la conexión a internet (aproximado).
   const lugarPedido = pedir<RespuestaLugar>('https://api.bigdatacloud.net/data/reverse-geocode-client?localityLanguage=' + idiomaActual()
     + (p ? `&latitude=${p.lat}&longitude=${p.lon}` : ''));
   // Con coordenadas, si falla el nombre del lugar igual se muestra el clima.
   const lugarSeguro: Promise<RespuestaLugar | null> = p ? lugarPedido.catch(() => null) : lugarPedido;
-  let lat = p?.lat, lon = p?.lon;
-  if (!p) {
+  let donde = p;
+  if (!donde) {
     const l = await lugarPedido;
-    lat = l.latitude.toFixed(2);
-    lon = l.longitude.toFixed(2);
+    donde = { lat: l.latitude.toFixed(2), lon: l.longitude.toFixed(2) };
   }
-  const [lugar, { current: c, daily: d }] = await Promise.all([
-    lugarSeguro,
-    pedir<RespuestaClima>(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}`
-      + `&current=${ACTUAL}&daily=${DIARIO}&timezone=auto&forecast_days=1`),
-  ]);
-  return {
+  const [lugar, clima] = await Promise.all([lugarSeguro, pronostico(donde.lat, donde.lon)]);
+  return armar(clima, {
     ciudad: lugar?.city || lugar?.locality || tr('Tu ubicación'),
     region: lugar?.principalSubdivision ?? '',
     pais: lugar?.countryName ?? '',
     aproximada: !p,
+  });
+}
+
+function armar({ current: c, daily: d }: RespuestaClima, lugar: Pick<Clima, 'ciudad' | 'region' | 'pais' | 'aproximada'>): Clima {
+  return {
+    ...lugar,
     hora: horaDe(c.time),
     esDeDia: c.is_day === 1,
     codigo: c.weather_code,

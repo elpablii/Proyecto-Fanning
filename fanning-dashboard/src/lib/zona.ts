@@ -30,5 +30,7 @@ export function cambiarZona(zona: string) {
   avisos.forEach(a => a());
 }
 
+export const zonaLegible = (zona: string) => zona.replace(/_/g, ' ');
+
 // La fecha de hoy en una zona, como "2026-10-16" ("sv" la escribe así).
 export const hoyEn = (zona: string = ZONA_BASE) => new Date().toLocaleDateString('sv', { timeZone: zona });

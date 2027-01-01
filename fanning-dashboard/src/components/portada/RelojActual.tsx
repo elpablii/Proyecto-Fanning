@@ -1,12 +1,13 @@
 "use client";
 
-import { useMemo, useSyncExternalStore } from 'react';
-import { Clock } from 'lucide-react';
+import { useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { ChevronDown, Clock, X } from 'lucide-react';
 import { idiomaActual, tr } from '@/lib/idioma';
-import { suscribirZona, zonaActual, ZONA_BASE } from '@/lib/zona';
+import { cambiarZona, suscribirZona, zonaActual, zonaLegible, ZONA_BASE } from '@/lib/zona';
+import SelectorZona from '@/components/ui/SelectorZona';
 
 // Fecha y hora de la zona elegida (por defecto, Santiago de Chile), al segundo. En el build no hay hora (la página es estática),
-// así que ahí se deja el espacio vacío y el navegador la pone al cargar.
+// así que ahí se deja el espacio vacío y el navegador la pone al cargar. Tocar la zona abre la lista para cambiarla.
 
 const fechaDe = (idioma: string, timeZone: string) => new Intl.DateTimeFormat(idioma, { timeZone, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
 const horaDe = (timeZone: string) => new Intl.DateTimeFormat('es', { timeZone, hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' });
@@ -22,6 +23,8 @@ const enBuild = () => null;
 export default function RelojActual({ className = '' }: { className?: string }) {
   const segundos = useSyncExternalStore(suscribir, ahora, enBuild);
   const zona = useSyncExternalStore(suscribirZona, zonaActual, () => ZONA_BASE);
+  const dialogo = useRef<HTMLDialogElement>(null);
+  const [abierto, setAbierto] = useState(false);
   const idioma = idiomaActual();
   const [fechas, horas] = useMemo(() => [fechaDe(idioma, zona), horaDe(zona)], [idioma, zona]);
   const momento = segundos === null ? null : new Date(segundos * 1000);
@@ -36,8 +39,34 @@ export default function RelojActual({ className = '' }: { className?: string }) 
           {momento ? horas.format(momento) : '--:--:--'}
         </time>
         <span className="text-xs text-gray-400 first-letter:uppercase">{fecha || ' '}</span>
-        <span className="text-[11px] text-gray-500">{zona === ZONA_BASE ? tr('Santiago de Chile') : zona.replace(/_/g, ' ')}</span>
+        <button type="button" onClick={() => { setAbierto(true); dialogo.current?.showModal(); }} aria-haspopup="dialog" title={tr('Cambiar la zona horaria')}
+          className="mt-0.5 flex w-fit items-center gap-1 text-left text-[11px] text-purple-300 hover:text-purple-200 hover:underline underline-offset-2">
+          {zona === ZONA_BASE ? tr('Santiago de Chile') : zonaLegible(zona)}
+          <ChevronDown size={12} className="shrink-0" aria-hidden />
+          <span className="sr-only">{tr('Cambiar la zona horaria')}</span>
+        </button>
       </div>
+
+      {/* Tocar fuera del cuadro lo cierra: el clic en el fondo llega al propio <dialog> */}
+      <dialog ref={dialogo} aria-label={tr('Zona horaria')} onClose={() => setAbierto(false)}
+        onClick={e => { if (e.target === e.currentTarget) e.currentTarget.close(); }}
+        className="m-auto w-[min(22rem,calc(100vw-2rem))] rounded-3xl border border-white/10 bg-gray-900 text-sm text-gray-100 shadow-2xl backdrop:bg-black/70">
+        <div className="p-5">
+          <div className="mb-4 flex items-center justify-between gap-3">
+            <h2 className="text-lg font-bold text-white">{tr('Cambiar la zona horaria')}</h2>
+            <button type="button" onClick={() => dialogo.current?.close()} aria-label={tr('Cerrar')} title={tr('Cerrar')}
+              className="p-2 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition">
+              <X size={16} />
+            </button>
+          </div>
+          {abierto && <SelectorZona />}
+          {zona !== ZONA_BASE && (
+            <button type="button" onClick={() => cambiarZona(ZONA_BASE)} className="mt-3 text-sm font-medium text-purple-300 hover:text-purple-200 underline underline-offset-2">
+              {tr('Volver a la hora de Santiago')}
+            </button>
+          )}
+        </div>
+      </dialog>
     </div>
   );
 }

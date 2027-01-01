@@ -9,6 +9,7 @@ import { miles } from '@/lib/formato';
 import { tmdb } from '@/lib/tmdb';
 import { cumpleHoy, delDia, grupoDe, hrefArtista, NOMBRE_RANGO, type Artista, type IdGrupo } from '@/lib/realeza';
 import Cumpleanos, { useHoy } from '@/components/realeza/Cumpleanos';
+import Confeti from '@/components/ui/Confeti';
 import { MARCO } from '@/components/realeza/CartaReal';
 import { lugarCita } from '@/components/realeza/CitaReal';
 import type { MovieStats } from '@/types/manifest';
@@ -26,24 +27,6 @@ const ESTILO: Record<IdGrupo, { texto: string; nombre: string; resplandor: strin
   reinas: { texto: 'text-pink-300', nombre: 'from-pink-200 to-purple-400', resplandor: 'rgba(192,132,252,0.18)', borde: 'border-purple-400/25' },
   reyes: { texto: 'text-amber-300', nombre: 'from-amber-200 to-sky-400', resplandor: 'rgba(56,189,248,0.16)', borde: 'border-sky-400/25' },
 };
-
-// Confeti para los cumpleaños: posiciones y colores fijos (no al azar), así el build y el navegador coinciden.
-const COLORES_CONFETI = ['#f9a8d4', '#fcd34d', '#c4b5fd', '#67e8f9', '#fda4af'];
-function Confeti() {
-  return (
-    <div aria-hidden className="caja-confeti adorno-en-pantalla pointer-events-none absolute inset-0 overflow-hidden">
-      {Array.from({ length: 28 }, (_, i) => (
-        <span key={i} className="confeti" style={{
-          left: `${(i * 37) % 100}%`,
-          background: COLORES_CONFETI[i % COLORES_CONFETI.length],
-          animationDelay: `${((i * 0.53) % 4).toFixed(2)}s`,
-          animationDuration: `${3.5 + ((i * 0.7) % 2.5)}s`,
-          transform: `rotate(${(i * 47) % 360}deg)`,
-        }} />
-      ))}
-    </div>
-  );
-}
 
 export default function ReinaDelDia({ candidatos, hoy }: { candidatos: CandidatoDelDia[]; hoy: string }) {
   const hoyNavegador = useHoy(hoy);

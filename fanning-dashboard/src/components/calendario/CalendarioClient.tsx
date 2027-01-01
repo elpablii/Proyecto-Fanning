@@ -3,8 +3,9 @@
 import { tr, trp } from '@/lib/idioma';
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, Cake, CalendarHeart, Check, Clock, Film, Ghost, Gift, PartyPopper, Sparkles, type LucideIcon } from 'lucide-react';
+import { ArrowLeft, Cake, CalendarHeart, Check, Clock, Film, Flag, Ghost, Gift, PartyPopper, Sparkles, type LucideIcon } from 'lucide-react';
 import { duracion, miles } from '@/lib/formato';
+import { feriadosDe, type Feriado } from '@/lib/feriados';
 import { tmdb } from '@/lib/tmdb';
 import { hrefArtista, numeroDeDia, type Artista } from '@/lib/realeza';
 import { edad, fechaLarga, useHoy } from '@/components/realeza/Cumpleanos';
@@ -132,11 +133,12 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
 
   // Todo lo que pasa cada día del año.
   const porDia = useMemo(() => {
-    const mapa = new Map<string, { tandas: TandaCalendario[]; cumples: CumpleCalendario[]; festivo?: Festivo }>();
+    const mapa = new Map<string, { tandas: TandaCalendario[]; cumples: CumpleCalendario[]; festivo?: Festivo; feriado?: Feriado }>();
     const de = (f: string) => mapa.get(f) ?? (mapa.set(f, { tandas: [], cumples: [] }), mapa.get(f)!);
     for (const t of delAnio) de(t.fecha).tandas.push(t);
     for (const c of cumples) de(cumpleEn(c.nacimiento, anio)).cumples.push(c);
     for (const [f, festivo] of Object.entries(fijos)) de(f).festivo = festivo;
+    for (const [f, feriado] of Object.entries(feriadosDe(anio))) de(f).feriado = feriado;
     return mapa;
   }, [delAnio, cumples, fijos, anio]);
 
@@ -149,7 +151,7 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
     })
     .sort((a, b) => a.fecha.localeCompare(b.fecha)), [cumples, delAnio, anio]);
 
-  // Lo que viene desde hoy (tandas, cumpleaños y fechas especiales), mirando hasta un año adelante.
+  // Lo que viene desde hoy (tandas, cumpleaños, feriados y fechas especiales), mirando hasta un año adelante.
   const proximos = useMemo(() => {
     const lista: { fecha: string; texto: string; icono: LucideIcon; clase: string }[] = [];
     const desde = numeroDeDia(hoy);
@@ -160,9 +162,12 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
         const f = cumpleEn(c.nacimiento, a);
         if (enRango(f)) lista.push({ fecha: f, texto: c.fallecimiento ? trp`Natalicio de ${c.nombre}` : trp`${c.nombre} cumple ${edad(c.nacimiento, f)}`, icono: Cake, clase: 'text-pink-300' });
       }
-      for (const [f, x] of Object.entries(festivos(a))) if (enRango(f)) lista.push({ fecha: f, texto: x.nombre, icono: x.icono, clase: x.clase });
+      const especiales = festivos(a);
+      // Navidad ya está entre las fechas especiales.
+      for (const [f, x] of Object.entries(feriadosDe(a))) if (enRango(f) && especiales[f]?.nombre !== tr(x.nombre)) lista.push({ fecha: f, texto: tr(x.nombre), icono: Flag, clase: 'text-rose-300' });
+      for (const [f, x] of Object.entries(especiales)) if (enRango(f)) lista.push({ fecha: f, texto: x.nombre, icono: x.icono, clase: x.clase });
     }
-    return lista.sort((a, b) => a.fecha.localeCompare(b.fecha)).slice(0, 8);
+    return lista.sort((a, b) => a.fecha.localeCompare(b.fecha)).slice(0, 10);
   }, [tandas, cumples, hoy, anioHoy]);
 
   const diaElegido = elegido && elegido.startsWith(`${anio}-`) ? elegido
@@ -225,6 +230,7 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
               <li className="flex items-center gap-1.5"><Ghost size={12} className="text-orange-300" />{tr(' Halloween')}</li>
               <li className="flex items-center gap-1.5"><Gift size={12} className="text-red-300" />{tr(' Navidad')}</li>
               <li className="flex items-center gap-1.5"><Sparkles size={12} className="text-purple-300" />{tr(' Aniversario')}</li>
+              <li className="flex items-center gap-1.5"><Flag size={12} className="text-rose-300" />{tr(' Feriado en Chile')}</li>
             </ul>
 
             <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">
@@ -250,7 +256,8 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
                               <img src={tmdb(tanda.items[0].poster, 'w92')} alt="" aria-hidden loading="lazy"
                                 className={`absolute inset-0 w-full h-full object-cover rounded-[5px] ${tanda.planificada ? 'opacity-35 grayscale-[40%]' : 'opacity-55'}`} />
                             )}
-                            <span className={`relative text-[11px] font-semibold ${tanda ? 'text-white drop-shadow' : esHoy ? 'text-white' : 'text-gray-400'}`}>{i + 1}</span>
+                            <span className={`relative text-[11px] font-semibold ${tanda ? 'text-white drop-shadow' : ev?.feriado ? 'text-rose-300' : esHoy ? 'text-white' : 'text-gray-400'}`}>{i + 1}</span>
+                            {ev?.feriado && <Flag size={10} className="absolute top-0.5 left-0.5 text-rose-300" aria-hidden />}
                             {ev?.festivo && <ev.festivo.icono size={10} className={`absolute top-0.5 right-0.5 ${ev.festivo.clase}`} aria-hidden />}
                             {ev && ev.cumples.length > 0 && (
                               <span className="absolute -bottom-1 -right-1 flex">
@@ -263,11 +270,11 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
                         );
                         const clase = `relative aspect-square rounded-md flex items-center justify-center ${marco} ${anillo}`;
                         if (!ev) return <span key={fecha} className={clase}>{contenido}</span>;
-                        const resumen = [...ev.tandas.map(nombreTanda), ...ev.cumples.map(c => trp`Cumpleaños de ${c.nombre}`), ev.festivo?.nombre].filter(Boolean).join(', ');
+                        const resumen = [...ev.tandas.map(nombreTanda), ...ev.cumples.map(c => trp`Cumpleaños de ${c.nombre}`), ev.festivo?.nombre, ev.feriado && trp`Feriado: ${tr(ev.feriado.nombre)}`].filter(Boolean).join(', ');
                         return (
                           <button key={fecha} onClick={() => setElegido(fecha)} aria-pressed={fecha === diaElegido}
                             aria-label={`${fechaLarga(fecha)}: ${resumen}`} title={resumen}
-                            className={`${clase} hover:scale-110 hover:z-10 transition ${!tanda ? 'bg-white/5' : ''}`}>
+                            className={`${clase} hover:scale-110 hover:z-10 transition ${tanda ? '' : ev.feriado ? 'bg-rose-500/15' : 'bg-white/5'}`}>
                             {contenido}
                           </button>
                         );
@@ -291,6 +298,15 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
                     <p className={`flex items-center gap-2 font-semibold ${detalle.festivo.clase}`}>
                       <detalle.festivo.icono size={16} aria-hidden /> {detalle.festivo.nombre}
                     </p>
+                  )}
+                  {detalle.feriado && (
+                    <div className="flex items-start gap-2 text-rose-300">
+                      <Flag size={16} className="mt-0.5 shrink-0" aria-hidden />
+                      <div>
+                        <p className="font-semibold">{trp`Feriado: ${tr(detalle.feriado.nombre)}`}</p>
+                        <p className="text-xs text-gray-400">{tr(detalle.feriado.detalle)}</p>
+                      </div>
+                    </div>
                   )}
                   {detalle.cumples.map(c => {
                     const info = cumplesDelAnio.find(x => x.nombre === c.nombre);
