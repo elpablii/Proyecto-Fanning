@@ -13,7 +13,7 @@ const iso = (f: Date) => f.toISOString().slice(0, 10);
 const mover = (f: Date, dias: number) => new Date(f.getTime() + dias * DIA);
 
 // Domingo de Pascua (algoritmo gregoriano anónimo).
-function pascua(anio: number): Date {
+export function pascua(anio: number): Date {
   const a = anio % 19, b = Math.floor(anio / 100), c = anio % 100;
   const d = Math.floor(b / 4), e = b % 4;
   const g = Math.floor((8 * b + 13) / 25);

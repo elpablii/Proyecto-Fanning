@@ -38,6 +38,7 @@ Para agregar o quitar películas y series, ver el `README.md` de la raíz.
 | `src/lib/formato.ts` | Formato de números (punto de miles) |
 | `src/lib/clima.ts` | El clima de la portada, de donde estás o de la ciudad que busques: se pide solo al tocar el botón, a Open-Meteo y BigDataCloud (sin clave) |
 | `src/lib/feriados.ts` | Los feriados nacionales de Chile, calculados para cada año (calendario y portada) |
+| `src/lib/festividades.ts` | Las demás fechas especiales (San Valentín, Halloween, aniversario del proyecto…) y el recuerdo de la Realeza que partió |
 | `src/types/manifest.ts` | Tipos de los datos de `data/manifest.json` |
 
 ## Idioma y zona horaria

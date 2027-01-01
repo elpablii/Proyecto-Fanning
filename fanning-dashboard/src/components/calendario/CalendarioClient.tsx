@@ -3,9 +3,10 @@
 import { tr, trp } from '@/lib/idioma';
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, Cake, CalendarHeart, Check, Clock, Film, Flag, Ghost, Gift, PartyPopper, Sparkles, type LucideIcon } from 'lucide-react';
+import { ArrowLeft, Cake, CalendarHeart, Check, Clock, Film, Flag, Flower2, Ghost, Gift, PartyPopper, Sparkles, type LucideIcon } from 'lucide-react';
 import { duracion, miles } from '@/lib/formato';
 import { feriadosDe, type Feriado } from '@/lib/feriados';
+import { festividadesDe, partidaEn, textoPartida, type Festividad } from '@/lib/festividades';
 import { tmdb } from '@/lib/tmdb';
 import { hrefArtista, numeroDeDia, type Artista } from '@/lib/realeza';
 import { edad, fechaLarga, useHoy } from '@/components/realeza/Cumpleanos';
@@ -33,11 +34,8 @@ export interface TandaCalendario {
 
 export type CumpleCalendario = Pick<Artista, 'nombre' | 'foto' | 'tipo' | 'rango' | 'fallecimiento'> & { nacimiento: string };
 
-type Festivo = { nombre: string; icono: LucideIcon; clase: string; detalle?: string };
-
 const MESES = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
 const DIAS = ['L', 'M', 'M', 'J', 'V', 'S', 'D'];
-const INICIO = 2023;          // el proyecto empezó formalmente el 15/10/2023
 
 const iso = (a: number, m: number, d: number) => `${a}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
 const diasDelMes = (a: number, m: number) => new Date(Date.UTC(a, m, 0)).getUTCDate();
@@ -48,21 +46,6 @@ const realezaDeTanda = (t: TandaCalendario) => new Set([...t.items.flatMap(i => 
 function cumpleEn(nacimiento: string, anio: number): string {
   const [, m, d] = nacimiento.split('-').map(Number);
   return iso(anio, m, Math.min(d, diasDelMes(anio, m)));
-}
-
-function festivos(anio: number): Record<string, Festivo> {
-  const f: Record<string, Festivo> = {
-    [iso(anio, 10, 31)]: { nombre: tr('Halloween'), icono: Ghost, clase: 'text-orange-300' },
-    [iso(anio, 12, 25)]: { nombre: tr('Navidad'), icono: Gift, clase: 'text-red-300' },
-    [iso(anio, 12, 31)]: { nombre: tr('Fin de Año'), icono: PartyPopper, clase: 'text-yellow-300' },
-  };
-  if (anio >= INICIO) {
-    f[iso(anio, 10, 15)] = {
-      nombre: anio === INICIO ? tr('Inicio del Proyecto Fanning') : trp`${anio - INICIO} ${anio - INICIO === 1 ? tr('año') : tr('años')} del Proyecto Fanning`,
-      icono: Sparkles, clase: 'text-purple-300',
-    };
-  }
-  return f;
 }
 
 // La tanda más cercana a una fecha (Reglas: los cumpleaños y Halloween van en la tanda más cercana).
@@ -129,18 +112,21 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
   const [elegido, setElegido] = useState<string | null>(null);
 
   const delAnio = useMemo(() => tandas.filter(t => t.fecha.startsWith(`${anio}-`)).sort((a, b) => a.fecha.localeCompare(b.fecha)), [tandas, anio]);
-  const fijos = useMemo(() => festivos(anio), [anio]);
 
   // Todo lo que pasa cada día del año.
   const porDia = useMemo(() => {
-    const mapa = new Map<string, { tandas: TandaCalendario[]; cumples: CumpleCalendario[]; festivo?: Festivo; feriado?: Feriado }>();
-    const de = (f: string) => mapa.get(f) ?? (mapa.set(f, { tandas: [], cumples: [] }), mapa.get(f)!);
+    const mapa = new Map<string, { tandas: TandaCalendario[]; cumples: CumpleCalendario[]; partidas: { artista: CumpleCalendario; anios: number }[]; festividades: Festividad[]; feriado?: Feriado }>();
+    const de = (f: string) => mapa.get(f) ?? (mapa.set(f, { tandas: [], cumples: [], partidas: [], festividades: [] }), mapa.get(f)!);
     for (const t of delAnio) de(t.fecha).tandas.push(t);
     for (const c of cumples) de(cumpleEn(c.nacimiento, anio)).cumples.push(c);
-    for (const [f, festivo] of Object.entries(fijos)) de(f).festivo = festivo;
+    for (const c of cumples) {
+      const p = partidaEn(c, anio);
+      if (p) de(p.fecha).partidas.push({ artista: c, anios: p.anios });
+    }
+    for (const [f, lista] of Object.entries(festividadesDe(anio))) de(f).festividades = lista;
     for (const [f, feriado] of Object.entries(feriadosDe(anio))) de(f).feriado = feriado;
     return mapa;
-  }, [delAnio, cumples, fijos, anio]);
+  }, [delAnio, cumples, anio]);
 
   // Cada cumpleaños con la tanda más cercana de ese año y si el artista está en ella.
   const cumplesDelAnio = useMemo(() => cumples
@@ -151,7 +137,7 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
     })
     .sort((a, b) => a.fecha.localeCompare(b.fecha)), [cumples, delAnio, anio]);
 
-  // Lo que viene desde hoy (tandas, cumpleaños, feriados y fechas especiales), mirando hasta un año adelante.
+  // Lo que viene desde hoy (tandas, cumpleaños, partidas, feriados y festividades), mirando hasta un año adelante.
   const proximos = useMemo(() => {
     const lista: { fecha: string; texto: string; icono: LucideIcon; clase: string }[] = [];
     const desde = numeroDeDia(hoy);
@@ -161,13 +147,15 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
       for (const c of cumples) {
         const f = cumpleEn(c.nacimiento, a);
         if (enRango(f)) lista.push({ fecha: f, texto: c.fallecimiento ? trp`Natalicio de ${c.nombre}` : trp`${c.nombre} cumple ${edad(c.nacimiento, f)}`, icono: Cake, clase: 'text-pink-300' });
+        const p = partidaEn(c, a);
+        if (p && enRango(p.fecha)) lista.push({ fecha: p.fecha, texto: trp`En memoria de ${c.nombre}`, icono: Flower2, clase: 'text-slate-300' });
       }
-      const especiales = festivos(a);
-      // Navidad ya está entre las fechas especiales.
-      for (const [f, x] of Object.entries(feriadosDe(a))) if (enRango(f) && especiales[f]?.nombre !== tr(x.nombre)) lista.push({ fecha: f, texto: tr(x.nombre), icono: Flag, clase: 'text-rose-300' });
-      for (const [f, x] of Object.entries(especiales)) if (enRango(f)) lista.push({ fecha: f, texto: x.nombre, icono: x.icono, clase: x.clase });
+      const especiales = festividadesDe(a);
+      // Navidad ya está entre las festividades.
+      for (const [f, x] of Object.entries(feriadosDe(a))) if (enRango(f) && !especiales[f]?.some(e => e.nombre === tr(x.nombre))) lista.push({ fecha: f, texto: tr(x.nombre), icono: Flag, clase: 'text-rose-300' });
+      for (const [f, varias] of Object.entries(especiales)) if (enRango(f)) for (const x of varias) lista.push({ fecha: f, texto: x.nombre, icono: x.icono, clase: x.clase });
     }
-    return lista.sort((a, b) => a.fecha.localeCompare(b.fecha)).slice(0, 10);
+    return lista.sort((a, b) => a.fecha.localeCompare(b.fecha)).slice(0, 12);
   }, [tandas, cumples, hoy, anioHoy]);
 
   const diaElegido = elegido && elegido.startsWith(`${anio}-`) ? elegido
@@ -231,6 +219,8 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
               <li className="flex items-center gap-1.5"><Gift size={12} className="text-red-300" />{tr(' Navidad')}</li>
               <li className="flex items-center gap-1.5"><Sparkles size={12} className="text-purple-300" />{tr(' Aniversario')}</li>
               <li className="flex items-center gap-1.5"><Flag size={12} className="text-rose-300" />{tr(' Feriado en Chile')}</li>
+              <li className="flex items-center gap-1.5"><PartyPopper size={12} className="text-yellow-300" />{tr(' Otras festividades')}</li>
+              <li className="flex items-center gap-1.5"><Flower2 size={12} className="text-slate-300" />{tr(' En memoria')}</li>
             </ul>
 
             <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">
@@ -258,7 +248,12 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
                             )}
                             <span className={`relative text-[11px] font-semibold ${tanda ? 'text-white drop-shadow' : ev?.feriado ? 'text-rose-300' : esHoy ? 'text-white' : 'text-gray-400'}`}>{i + 1}</span>
                             {ev?.feriado && <Flag size={10} className="absolute top-0.5 left-0.5 text-rose-300" aria-hidden />}
-                            {ev?.festivo && <ev.festivo.icono size={10} className={`absolute top-0.5 right-0.5 ${ev.festivo.clase}`} aria-hidden />}
+                            {ev && ev.festividades.length > 0 && (
+                              <span className="absolute top-0.5 right-0.5 flex">
+                                {ev.festividades.map(f => <f.icono key={f.nombre} size={10} className={f.clase} aria-hidden />)}
+                              </span>
+                            )}
+                            {ev && ev.partidas.length > 0 && <Flower2 size={10} className="absolute bottom-0.5 left-0.5 text-slate-300" aria-hidden />}
                             {ev && ev.cumples.length > 0 && (
                               <span className="absolute -bottom-1 -right-1 flex">
                                 {ev.cumples.map((c, j) => c.foto
@@ -270,7 +265,7 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
                         );
                         const clase = `relative aspect-square rounded-md flex items-center justify-center ${marco} ${anillo}`;
                         if (!ev) return <span key={fecha} className={clase}>{contenido}</span>;
-                        const resumen = [...ev.tandas.map(nombreTanda), ...ev.cumples.map(c => trp`Cumpleaños de ${c.nombre}`), ev.festivo?.nombre, ev.feriado && trp`Feriado: ${tr(ev.feriado.nombre)}`].filter(Boolean).join(', ');
+                        const resumen = [...ev.tandas.map(nombreTanda), ...ev.cumples.map(c => trp`Cumpleaños de ${c.nombre}`), ...ev.partidas.map(p => trp`En memoria de ${p.artista.nombre}`), ...ev.festividades.map(f => f.nombre), ev.feriado && trp`Feriado: ${tr(ev.feriado.nombre)}`].filter(Boolean).join(', ');
                         return (
                           <button key={fecha} onClick={() => setElegido(fecha)} aria-pressed={fecha === diaElegido}
                             aria-label={`${fechaLarga(fecha)}: ${resumen}`} title={resumen}
@@ -294,11 +289,15 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
                 <p className="text-sm text-gray-400">{tr('Nada especial este día.')}</p>
               ) : (
                 <div className="space-y-3">
-                  {detalle.festivo && (
-                    <p className={`flex items-center gap-2 font-semibold ${detalle.festivo.clase}`}>
-                      <detalle.festivo.icono size={16} aria-hidden /> {detalle.festivo.nombre}
-                    </p>
-                  )}
+                  {detalle.festividades.map(f => (
+                    <div key={f.nombre} className={`flex items-start gap-2 ${f.clase}`}>
+                      <f.icono size={16} className="mt-0.5 shrink-0" aria-hidden />
+                      <div>
+                        <p className="font-semibold">{f.nombre}</p>
+                        <p className="text-xs text-gray-400">{f.detalle}</p>
+                      </div>
+                    </div>
+                  ))}
                   {detalle.feriado && (
                     <div className="flex items-start gap-2 text-rose-300">
                       <Flag size={16} className="mt-0.5 shrink-0" aria-hidden />
@@ -308,6 +307,16 @@ export default function CalendarioClient({ tandas, cumples, hoy: hoyBuild }: {
                       </div>
                     </div>
                   )}
+                  {detalle.partidas.map(({ artista, anios: n }) => (
+                    <div key={artista.nombre} className="flex items-center gap-3">
+                      <Rostro a={artista} tamano="w-11 h-11 grayscale" />
+                      <div className="text-sm">
+                        <p className="flex items-center gap-1.5 text-xs text-slate-300"><Flower2 size={12} aria-hidden />{tr(' En memoria')}</p>
+                        <Link href={hrefArtista(artista.nombre)} className="font-semibold text-gray-100 hover:underline">{artista.nombre}</Link>
+                        <p className="text-gray-400 text-xs">{textoPartida(n)}</p>
+                      </div>
+                    </div>
+                  ))}
                   {detalle.cumples.map(c => {
                     const info = cumplesDelAnio.find(x => x.nombre === c.nombre);
                     return (
